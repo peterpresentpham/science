@@ -47,7 +47,8 @@
     "timeline": "Timeline",
     "lessons": "Lessons",
     "lab": "Virtual lab",
-    "menu": "Menu"
+    "menu": "Menu",
+    "more": "More"
   },
   "table": {
     "label": "Periodic table of the chemical elements",
@@ -139,7 +140,8 @@
   },
   "footer": {
     "data": "Data: PubChem (NIH) and Bowserinator/Periodic-Table-JSON (CC BY-SA 3.0).",
-    "offline": "Use offline"
+    "offline": "Use offline",
+    "privacy": "Privacy"
   },
   "hero": {
     "eyebrow": "Periodic table · 118 elements",
@@ -173,7 +175,10 @@
     "noPhoto": "No usable photo yet:",
     "link": "Credits",
     "gallery": "Gallery photos",
-    "galleryIntro": "Photos in each element page's gallery, from Wikimedia Commons. Click the author's name to see the original and its licence."
+    "galleryIntro": "Photos in each element page's gallery, from Wikimedia Commons. Click the author's name to see the original and its licence.",
+    "libs": "Open-source libraries",
+    "libsIntro": "The site is built with the libraries below (licence in brackets). Thanks to their authors.",
+    "wiki": "Wikimedia Commons: images in the element page gallery (licence shown on each image)"
   },
   "friendly": {
     "roomTemp": "{phase} at room temperature",
@@ -568,6 +573,10 @@
       "stick": "Stick",
       "sphere": "Space-filling",
       "line": "Wireframe"
+    },
+    "ionic": {
+      "toggle": "Ionic bond",
+      "note": "Blue/red halos are the positive/negative ions; the dashed line is the electrostatic attraction (ionic bond) between them. Inside each ion, atoms are joined by covalent bonds (solid sticks)."
     },
     "labels": "Symbols",
     "spin": "Spin",
@@ -1037,6 +1046,9 @@
     "chargeDirection": "Charge direction",
     "chargePlus": "Add positive charge",
     "chargeMinus": "Add negative charge",
+    "recognized": "Recognised:",
+    "recognizedHint": "In the curated library: open its page for 3D and properties (works offline).",
+    "notInLibrary": "Not in the curated library.",
     "view3d": "View 3D on PubChem",
     "lookingUp": "Looking up PubChem…",
     "notOnPubchem": "PubChem has no compound matching this structure.",
@@ -1189,11 +1201,52 @@
     "ionic": "Net ionic equation",
     "why": "Why",
     "predictResult": "You got {right} of {total} observations right.",
+    "play": "Play",
+    "pause": "Pause",
+    "timeline": "Experiment progress",
+    "speed": "Speed",
+    "narr": {
+      "pour": "Adding {name} to the test tube…",
+      "precipitate": "A precipitate of {name} appears.",
+      "settle": "The precipitate slowly settles to the bottom.",
+      "gas": "{name} gas escapes as bubbles.",
+      "color": "The colour of the solution is changing.",
+      "heat": "The tube warms up: the reaction is exothermic.",
+      "cold": "The tube turns cold: the reaction is endothermic.",
+      "light": "Light is given off!",
+      "solid": "The solid is changing.",
+      "done": "The reaction is finished. See the observations below."
+    },
     "source": "Reference",
     "safety": {
       "safe": "Safe",
       "care": "Handle with care",
       "danger": "Dangerous: only in a lab with a teacher"
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "intro": "This is a static site: there are no accounts and no server of ours that stores anything about you.",
+    "local": {
+      "title": "Data kept on your device",
+      "body": "Study progress, flashcards, recently viewed elements, and your language and theme choices are stored only in your browser (localStorage, IndexedDB). They are never sent anywhere. Clearing the site's data in your browser removes all of it."
+    },
+    "pubchem": {
+      "title": "When you look up a compound on PubChem",
+      "body": "Only the “Look up a compound” page calls PubChem (NIH, USA) directly from your browser, with the search term you typed. Your IP address is then visible to PubChem under their own policy. Results are cached on your device for 30 days. No other page contacts a third party."
+    },
+    "offline": {
+      "title": "Offline use",
+      "body": "The site uses a service worker to keep copies of pages and data on your device so it opens without a connection. You can remove them on the “Use offline” page."
+    },
+    "noTracking": {
+      "title": "No tracking",
+      "body": "The site uses no advertising cookies and no analytics or behaviour-tracking tools."
+    },
+    "report": {
+      "title": "Report a content error",
+      "body": "Spotted wrong science or data? Let us know so we can fix it.",
+      "link": "Send a report →"
     }
   }
 }

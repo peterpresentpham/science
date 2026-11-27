@@ -9,7 +9,9 @@
   - Lighthouse, dưới mọi hình thức
 - Được chạy mà không cần hỏi: `pnpm lint`, `pnpm lint:fix`, `pnpm format`, `pnpm format:check`, `pnpm typecheck`, `pnpm build`, `pnpm data:build`.
 - Khi đã sửa code mà chưa chạy test, nói rõ điều đó trong phần báo cáo. Có thể đề xuất lệnh test nên chạy.
-- **Không commit.** Người dùng tự commit thủ công. Không chạy `git commit`, không hỏi hay nhắc "có muốn commit không".
+- **Commit:** chỉ commit khi người dùng yêu cầu; không tự commit, không hỏi hay nhắc "có muốn commit không".
+  - Mặc định khi được yêu cầu commit: `git add -A` (thêm hết mọi thay đổi) rồi tạo **đúng 1 commit** duy nhất.
+  - Chỉ làm khác (chọn file để add, tách nhiều commit...) khi người dùng xác nhận rõ cách đó; nếu không thì luôn theo mặc định trên.
 
 ## Dự án
 

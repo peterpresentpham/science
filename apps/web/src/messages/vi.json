@@ -47,7 +47,8 @@
     "timeline": "Dòng thời gian",
     "lessons": "Bài học",
     "lab": "Phòng thí nghiệm",
-    "menu": "Menu"
+    "menu": "Menu",
+    "more": "Thêm"
   },
   "table": {
     "label": "Bảng tuần hoàn các nguyên tố hoá học",
@@ -139,7 +140,8 @@
   },
   "footer": {
     "data": "Dữ liệu: PubChem (NIH) và Bowserinator/Periodic-Table-JSON (CC BY-SA 3.0).",
-    "offline": "Dùng offline"
+    "offline": "Dùng offline",
+    "privacy": "Quyền riêng tư"
   },
   "hero": {
     "eyebrow": "Bảng tuần hoàn · 118 nguyên tố",
@@ -173,7 +175,10 @@
     "noPhoto": "Chưa có ảnh dùng được:",
     "link": "Ghi công",
     "gallery": "Ảnh thư viện",
-    "galleryIntro": "Ảnh trong thư viện của trang nguyên tố, lấy từ Wikimedia Commons. Bấm tên tác giả để xem ảnh gốc và giấy phép."
+    "galleryIntro": "Ảnh trong thư viện của trang nguyên tố, lấy từ Wikimedia Commons. Bấm tên tác giả để xem ảnh gốc và giấy phép.",
+    "libs": "Thư viện mã nguồn mở",
+    "libsIntro": "Site được xây dựng với các thư viện dưới đây (giấy phép trong ngoặc). Cảm ơn tác giả của chúng.",
+    "wiki": "Wikimedia Commons: ảnh trong thư viện của trang nguyên tố (giấy phép ghi ở từng ảnh)"
   },
   "friendly": {
     "roomTemp": "{phase} ở nhiệt độ phòng",
@@ -568,6 +573,10 @@
       "stick": "Que",
       "sphere": "Đặc (kích thước thật)",
       "line": "Đường"
+    },
+    "ionic": {
+      "toggle": "Liên kết ion",
+      "note": "Quầng xanh/đỏ là ion dương/âm; nét đứt là lực hút tĩnh điện (liên kết ion) giữa chúng. Trong mỗi ion, các nguyên tử nối nhau bằng liên kết cộng hoá trị (que liền)."
     },
     "labels": "Ký hiệu",
     "spin": "Tự xoay",
@@ -1037,6 +1046,9 @@
     "chargeDirection": "Chiều đổi điện tích",
     "chargePlus": "Thêm điện tích dương",
     "chargeMinus": "Thêm điện tích âm",
+    "recognized": "Nhận ra:",
+    "recognizedHint": "Có trong thư viện đã tuyển, mở trang để xem 3D và tính chất (không cần mạng).",
+    "notInLibrary": "Chưa có trong thư viện đã tuyển.",
     "view3d": "Xem 3D trên PubChem",
     "lookingUp": "Đang tra PubChem…",
     "notOnPubchem": "PubChem không có chất khớp cấu trúc này.",
@@ -1189,11 +1201,52 @@
     "ionic": "Phương trình ion rút gọn",
     "why": "Vì sao",
     "predictResult": "Bạn đoán đúng {right}/{total} mục hiện tượng.",
+    "play": "Phát",
+    "pause": "Tạm dừng",
+    "timeline": "Tiến độ thí nghiệm",
+    "speed": "Tốc độ",
+    "narr": {
+      "pour": "Cho {name} vào ống nghiệm…",
+      "precipitate": "Xuất hiện kết tủa {name}.",
+      "settle": "Kết tủa lắng dần xuống đáy ống.",
+      "gas": "Khí {name} thoát ra thành các bọt khí.",
+      "color": "Màu dung dịch đang thay đổi.",
+      "heat": "Ống nghiệm nóng lên: phản ứng toả nhiệt.",
+      "cold": "Ống nghiệm lạnh đi: phản ứng thu nhiệt.",
+      "light": "Có ánh sáng phát ra!",
+      "solid": "Chất rắn đang biến đổi.",
+      "done": "Phản ứng đã xong. Xem hiện tượng bên dưới."
+    },
     "source": "Nguồn tham khảo",
     "safety": {
       "safe": "An toàn",
       "care": "Cần cẩn thận",
       "danger": "Nguy hiểm: chỉ làm ở phòng thí nghiệm có giáo viên"
+    }
+  },
+  "privacy": {
+    "title": "Quyền riêng tư",
+    "intro": "Site này là trang tĩnh: không có tài khoản, không có máy chủ riêng của chúng tôi để lưu dữ liệu về bạn.",
+    "local": {
+      "title": "Dữ liệu lưu trên máy bạn",
+      "body": "Tiến độ học, thẻ ghi nhớ, nguyên tố đã xem, lựa chọn ngôn ngữ và giao diện chỉ được lưu trong trình duyệt của bạn (localStorage, IndexedDB). Chúng không được gửi đi đâu cả. Xoá dữ liệu trang web trong trình duyệt là xoá hết."
+    },
+    "pubchem": {
+      "title": "Khi bạn tra hợp chất trên PubChem",
+      "body": "Chỉ trang “Tra hợp chất” gọi trực tiếp tới PubChem (NIH, Hoa Kỳ) từ trình duyệt của bạn, kèm từ khoá bạn nhập. Địa chỉ IP của bạn khi đó hiển thị với PubChem theo chính sách của họ. Kết quả được lưu tạm trên máy bạn 30 ngày. Mọi trang khác không gọi bên thứ ba."
+    },
+    "offline": {
+      "title": "Dùng offline",
+      "body": "Trang dùng service worker để lưu bản sao trang và dữ liệu trên máy bạn, giúp mở được khi mất mạng. Bạn có thể xoá chúng ở trang “Dùng offline”."
+    },
+    "noTracking": {
+      "title": "Không theo dõi",
+      "body": "Site không dùng cookie quảng cáo, không dùng công cụ phân tích hay theo dõi hành vi."
+    },
+    "report": {
+      "title": "Báo lỗi nội dung",
+      "body": "Thấy kiến thức hoặc dữ liệu sai? Hãy cho chúng tôi biết để sửa.",
+      "link": "Gửi báo cáo →"
     }
   }
 }

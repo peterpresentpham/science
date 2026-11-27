@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
+    "build:release": "node apps/web/scripts/check-release-env.mjs && pnpm build",
     "data:fetch": "pnpm --filter @chem/data fetch",
     "data:build": "pnpm --filter @chem/data build",
     "data:images": "pnpm --filter @chem/data images",

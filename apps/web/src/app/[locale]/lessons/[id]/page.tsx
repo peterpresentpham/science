@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { LessonBlocks } from '@/components/lesson/LessonBlocks';
+import { articleLd, breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
 import { Link } from '@/i18n/navigation';
 import { readLessons, readQuizzes } from '@/lib/learning.server';
 import { pageMetadata } from '@/lib/seo';
@@ -32,6 +33,7 @@ export default async function LessonPage({ params }: PageProps<'/[locale]/lesson
   setRequestLocale(locale);
   const l = locale === 'vi' ? 'vi' : 'en';
   const t = await getTranslations('lesson');
+  const m = await getTranslations('meta');
   const lessons = await readLessons();
   const index = lessons.findIndex((x) => x.id === id);
   const lesson = lessons[index]!;
@@ -44,6 +46,22 @@ export default async function LessonPage({ params }: PageProps<'/[locale]/lesson
 
   return (
     <article className="mx-auto max-w-3xl space-y-8">
+      <JsonLd
+        data={[
+          breadcrumbLd(locale, [
+            [m('home'), '/'],
+            [t('title'), '/lessons/'],
+            [lesson.title[l], `/lessons/${id}/`],
+          ]),
+          articleLd(
+            locale,
+            `/lessons/${id}/`,
+            lesson.title[l],
+            lesson.goals.map((g) => g[l]).join(' '),
+            lesson.readingMinutes
+          ),
+        ]}
+      />
       <nav aria-label={t('breadcrumb')} className="text-sm text-muted">
         <Link href="/lessons" className="underline underline-offset-2 hover:text-fg">
           {t('title')}

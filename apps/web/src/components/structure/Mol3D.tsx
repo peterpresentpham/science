@@ -6,6 +6,11 @@ import { useEffect, useRef } from 'react';
 
 export type MolStyle = 'ballStick' | 'stick' | 'sphere' | 'line';
 
+export interface IonView {
+  ions: Array<{ center: Vec3; radius: number; charge: number }>;
+  links: Array<{ from: Vec3; to: Vec3 }>;
+}
+
 export interface Mol3DProps {
   data: string;
   format: 'sdf' | 'xyz';
@@ -14,6 +19,8 @@ export interface Mol3DProps {
   selected: number[];
   /** Khung ô mạng (tinh thể) */
   edges?: Array<[Vec3, Vec3]>;
+  /** Hợp chất ion: quầng sáng quanh mỗi ion + nét đứt hút tĩnh điện giữa hai ion trái dấu */
+  ions?: IonView;
   labels: boolean;
   spin: boolean;
   label: string;
@@ -26,6 +33,9 @@ const STYLE: Record<MolStyle, object> = {
   sphere: { sphere: { scale: 1 } },
   line: { line: { linewidth: 2 } },
 };
+
+const CATION = '#3b82f6';
+const ANION = '#ef4444';
 
 const cssVar = (name: string) =>
   getComputedStyle(document.documentElement).getPropertyValue(name).trim() || '#888';
@@ -62,7 +72,7 @@ export default function Mol3D(props: Mol3DProps) {
   }, []);
 
   // Nạp dữ liệu
-  const { data, format, style, selected, edges, labels, spin } = props;
+  const { data, format, style, selected, edges, ions, labels, spin } = props;
   useEffect(() => {
     const v = viewer.current;
     if (!v) return;
@@ -91,6 +101,39 @@ export default function Mol3D(props: Mol3DProps) {
         dashed: false,
       } as never);
     const atoms = v.getModel()?.selectedAtoms({}) ?? [];
+    const at = (c: Vec3) => ({ x: c[0], y: c[1], z: c[2] });
+    for (const ion of ions?.ions ?? []) {
+      const color = ion.charge > 0 ? CATION : ANION;
+      v.addSphere({ center: at(ion.center), radius: ion.radius, color, opacity: 0.16 } as never);
+      v.addLabel(
+        `${Math.abs(ion.charge) > 1 ? Math.abs(ion.charge) : ''}${ion.charge > 0 ? '+' : '−'}`,
+        {
+          position: { x: ion.center[0], y: ion.center[1] + ion.radius, z: ion.center[2] },
+          fontSize: 20,
+          fontColor: color,
+          bold: true,
+          backgroundColor: 'white',
+          backgroundOpacity: 0.85,
+          borderColor: color,
+          borderThickness: 1.5,
+          alignment: 'center',
+          inFront: true,
+        } as never
+      );
+    }
+    for (const l of ions?.links ?? []) {
+      v.addCylinder({
+        start: at(l.from),
+        end: at(l.to),
+        radius: 0.07,
+        color: accent,
+        dashed: true,
+        dashLength: 0.28,
+        gapLength: 0.2,
+        fromCap: 2,
+        toCap: 2,
+      } as never);
+    }
     for (const i of selected) {
       const a = atoms[i];
       if (!a) continue;
@@ -112,7 +155,7 @@ export default function Mol3D(props: Mol3DProps) {
           inFront: true,
         } as never);
     v.render();
-  }, [style, selected, edges, labels, data]);
+  }, [style, selected, edges, ions, labels, data]);
 
   useEffect(() => {
     const v = viewer.current;

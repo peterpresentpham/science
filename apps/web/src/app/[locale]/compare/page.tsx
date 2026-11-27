@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { CompareView } from '@/components/compare/CompareView';
+import { breadcrumbLd, JsonLd, webAppLd } from '@/components/seo/JsonLd';
 import { pageMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
@@ -23,8 +24,18 @@ export default async function ComparePage({ params }: PageProps<'/[locale]/compa
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('compare');
+  const m = await getTranslations('meta');
   return (
     <article className="mx-auto max-w-6xl space-y-6">
+      <JsonLd
+        data={[
+          breadcrumbLd(locale, [
+            [m('home'), '/'],
+            [t('title'), '/compare/'],
+          ]),
+          webAppLd(locale, '/compare/', t('title'), m('compareDescription')),
+        ]}
+      />
       <header className="space-y-2">
         <h1 className="font-display text-4xl font-semibold tracking-tight">{t('title')}</h1>
         <p className="text-muted">{t('intro')}</p>

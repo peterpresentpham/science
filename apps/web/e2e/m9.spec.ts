@@ -115,6 +115,41 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
     await expect(page.getByText(/Bạn đoán đúng \d\/5/)).toBeVisible();
   });
 
+  test('virtual lab: playback controls pause, scrub and narrate', async ({ page }) => {
+    await page.goto('/vi/lab/?r=agno3-nacl');
+    await page.getByRole('button', { name: 'Trộn' }).click();
+    const slider = page.getByRole('slider', { name: 'Tiến độ thí nghiệm' });
+    await expect(slider).toBeVisible();
+    await page.getByRole('button', { name: 'Tạm dừng' }).click();
+    await expect(page.getByRole('button', { name: 'Phát' })).toBeVisible();
+    await slider.fill('0.1');
+    await expect(page.getByText(/Cho NaCl vào ống nghiệm/)).toBeVisible();
+    await slider.fill('0.5');
+    await expect(page.getByText(/Xuất hiện kết tủa AgCl/)).toBeVisible();
+    await page.getByRole('button', { name: '2×' }).click();
+    await expect(page.getByRole('button', { name: '2×' })).toHaveAttribute('aria-pressed', 'true');
+    await slider.fill('1');
+    await expect(page.getByRole('heading', { name: 'Hiện tượng' })).toBeVisible();
+  });
+
+  test('builder: recognises a library compound drawn in any atom order', async ({ page }) => {
+    await page.goto('/vi/builder/');
+    const input = page.locator('#smiles-in');
+    // RDKit (WASM) nạp một lần khi vào trang: chờ nút Vẽ sẵn sàng
+    await input.fill('OCC');
+    await expect(page.getByRole('button', { name: 'Vẽ', exact: true })).toBeEnabled({
+      timeout: 30_000,
+    });
+    await page.getByRole('button', { name: 'Vẽ', exact: true }).click();
+    await expect(page.getByRole('link', { name: /Etanol/ })).toBeVisible();
+    await expect(page.getByText('Chưa có trong thư viện đã tuyển.')).toHaveCount(0);
+
+    await input.fill('CC(C)(C)CC(C)(C)C');
+    await page.getByRole('button', { name: 'Vẽ', exact: true }).click();
+    await expect(page.getByText('Chưa có trong thư viện đã tuyển.')).toBeVisible();
+    await expect(page.getByRole('link', { name: /Etanol/ })).toHaveCount(0);
+  });
+
   test('virtual lab: heat is required and free mode matches reagents', async ({ page }) => {
     await page.goto('/vi/lab/?r=caco3-heat');
     await page.getByRole('button', { name: 'Trộn' }).click();
@@ -137,14 +172,20 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('chosen language is remembered when opening the root', async ({ page }) => {
+    // Trang gốc tự chuyển hướng bằng script ngay khi tải; WebKit báo điều hướng đầu bị "ngắt" dù
+    // kết quả đúng, nên bỏ qua riêng lỗi đó và kiểm URL cuối cùng.
+    const openRoot = () =>
+      page.goto('/').catch((e: unknown) => {
+        if (!/interrupted by another navigation/.test(String(e))) throw e;
+      });
     await page.goto('/vi/');
     await page.getByRole('button', { name: 'en', exact: true }).click();
     await expect(page).toHaveURL(/\/en\/$/);
-    await page.goto('/');
+    await openRoot();
     await expect(page).toHaveURL(/\/en\/$/);
 
     await page.getByRole('button', { name: 'vi', exact: true }).click();
-    await page.goto('/');
+    await openRoot();
     await expect(page).toHaveURL(/\/vi\/$/);
   });
 

@@ -6,6 +6,8 @@ import { REACTION_CATEGORIES } from '@chem/data/reaction';
 import {
   Flame,
   FlaskConical,
+  Pause,
+  Play,
   RotateCcw,
   ShieldAlert,
   ShieldCheck,
@@ -19,7 +21,7 @@ import { FormulaText } from '@/components/tools/FormulaText';
 import { Link } from '@/i18n/navigation';
 import { BY_SLUG } from '@/lib/elements';
 import { cn } from '@/lib/format';
-import { solidColor } from '@/lib/lab/color';
+import { colorsDiffer, solidColor } from '@/lib/lab/color';
 import {
   buildShelf,
   catalystsOf,
@@ -40,6 +42,9 @@ import { TestTube } from './TestTube';
 const frameClock = () => performance.now();
 const MIN_MS = 3000;
 const MAX_MS = 12000;
+const SPEEDS = [0.5, 1, 2] as const;
+/** Phần đầu hoạt cảnh dành cho việc cho chất thứ hai vào ống (khớp TestTube) */
+const POUR_END = 0.22;
 
 type Mode = 'guided' | 'free';
 type Phase = 'idle' | 'running' | 'done';
@@ -78,15 +83,42 @@ export function LabApp() {
     grade: 0,
     q: '',
   });
-  const startedAt = useRef(0);
+  const [paused, setPaused] = useState(false);
+  const [speed, setSpeed] = useState<(typeof SPEEDS)[number]>(1);
+  const pRef = useRef(0);
   const bench = useRef<HTMLDivElement>(null);
 
   const guidedReaction = reactions.find((r) => r.id === rid) ?? null;
   const shown = mode === 'guided' ? guidedReaction : active;
 
+  const narrate = (r: Reaction, p: number): string | null => {
+    if (p <= 0) return null;
+    if (p >= 1) return t('narr.done');
+    const added = r.reactants.length > 1 ? r.reactants[1]! : r.reactants[0]!;
+    if (p < POUR_END) return t('narr.pour', { name: added.formula });
+    const o = r.observations;
+    const steps: string[] = [];
+    if (o.precipitate) steps.push(t('narr.precipitate', { name: o.precipitate.formula }));
+    if (o.precipitate?.settles) steps.push(t('narr.settle'));
+    if (o.gas) steps.push(t('narr.gas', { name: o.gas.formula }));
+    if (colorsDiffer(o.solutionBefore, o.solutionAfter)) steps.push(t('narr.color'));
+    if (o.light) steps.push(t('narr.light'));
+    if (o.heat === 'exo') steps.push(t('narr.heat'));
+    if (o.heat === 'endo') steps.push(t('narr.cold'));
+    if (o.solid) steps.push(t('narr.solid'));
+    if (!steps.length) return null;
+    const k = Math.min(
+      steps.length - 1,
+      Math.floor(((p - POUR_END) / (1 - POUR_END)) * steps.length)
+    );
+    return steps[k]!;
+  };
+
   const reset = () => {
     setPhase('idle');
+    pRef.current = 0;
     setProgress(0);
+    setPaused(false);
     setMessage(null);
     setGuess(new Set());
   };
@@ -95,20 +127,32 @@ export function LabApp() {
   useEffect(() => {
     if (phase !== 'running' || !shown) return;
     const ms = Math.min(Math.max(shown.observations.durationSec * 1000, MIN_MS), MAX_MS);
+    if (paused) return;
     let raf = 0;
+    let last = frameClock();
     const tick = () => {
-      const p = (frameClock() - startedAt.current) / ms;
-      if (p >= 1) {
+      const now = frameClock();
+      pRef.current += ((now - last) * speed) / ms;
+      last = now;
+      if (pRef.current >= 1) {
+        pRef.current = 1;
         setProgress(1);
         setPhase('done');
         return;
       }
-      setProgress(p);
+      setProgress(pRef.current);
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [phase, shown]);
+  }, [phase, shown, paused, speed]);
+
+  const scrub = (v: number) => {
+    pRef.current = v;
+    setProgress(v);
+    setPaused(true);
+    setPhase(v >= 1 ? 'done' : 'running');
+  };
 
   const run = (r: Reaction) => {
     setActive(r);
@@ -118,8 +162,9 @@ export function LabApp() {
       setPhase('done');
       return;
     }
+    pRef.current = 0;
     setProgress(0);
-    startedAt.current = frameClock();
+    setPaused(false);
     setPhase('running');
   };
 
@@ -147,6 +192,7 @@ export function LabApp() {
     if (result.kind === 'match') return run(result.reaction);
     setActive(null);
     setPhase('idle');
+    pRef.current = 0;
     setProgress(0);
     setMessage(
       result.kind === 'needsHeat'
@@ -178,12 +224,19 @@ export function LabApp() {
     });
 
   if (data === 'error') return <p className="text-sm text-muted">{t('loadError')}</p>;
-  if (!data) return <p className="text-sm text-muted">{t('loading')}</p>;
+  // Giữ chỗ gần bằng giao diện thật để chân trang không bị đẩy xuống khi dữ liệu tải xong (CLS)
+  if (!data)
+    return (
+      <div className="min-h-[85dvh]">
+        <p className="text-sm text-muted">{t('loading')}</p>
+      </div>
+    );
 
   const needHeat = mode === 'guided' && !!guidedReaction?.conditions.heat;
   const needCat = mode === 'guided' && guidedReaction ? needsCatalyst(guidedReaction) : null;
   const canPredict = phase === 'idle' && !!shown;
   const result = shown && phase === 'done' ? scorePrediction(guess, actualSigns(shown)) : null;
+  const narration = shown ? narrate(shown, progress) : null;
   const SafetyIcon = shown ? SAFETY[shown.safety.level].icon : ShieldAlert;
 
   const btn =
@@ -385,13 +438,68 @@ export function LabApp() {
             )}
 
             <div className="grid items-start gap-4 sm:grid-cols-[minmax(0,16rem)_minmax(0,1fr)]">
-              <div className="rounded-2xl border border-border bg-surface p-3 shadow-card">
-                {shown ? (
-                  <TestTube reaction={shown} progress={progress} heated={heat} animate={!reduce} />
-                ) : (
-                  <div className="flex h-64 items-center justify-center text-sm text-muted">
-                    <FlaskConical className="mr-2 size-5" aria-hidden />
-                    {mode === 'free' ? t('emptyTube') : ''}
+              <div className="space-y-2">
+                <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#0d1219] to-[#1b2430] p-3 text-[#cbd5e1] shadow-card">
+                  {shown ? (
+                    <TestTube
+                      reaction={shown}
+                      progress={progress}
+                      heated={heat}
+                      animate={!reduce && !paused}
+                    />
+                  ) : (
+                    <div className="flex h-64 items-center justify-center text-sm">
+                      <FlaskConical className="mr-2 size-5" aria-hidden />
+                      {mode === 'free' ? t('emptyTube') : ''}
+                    </div>
+                  )}
+                </div>
+                {shown && phase !== 'idle' && (
+                  <div className="space-y-1.5 rounded-xl border border-border bg-surface p-2">
+                    <p role="status" className="min-h-10 text-sm leading-snug">
+                      {narration}
+                    </p>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        aria-label={paused ? t('play') : t('pause')}
+                        onClick={() => {
+                          if (phase === 'done') return;
+                          setPaused((v) => !v);
+                        }}
+                        disabled={phase === 'done'}
+                        className="grid size-9 shrink-0 place-items-center rounded-full border border-border outline-none hover:border-fg/40 focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-40"
+                      >
+                        {paused ? (
+                          <Play className="size-4" aria-hidden />
+                        ) : (
+                          <Pause className="size-4" aria-hidden />
+                        )}
+                      </button>
+                      <input
+                        type="range"
+                        min={0}
+                        max={1}
+                        step={0.005}
+                        value={progress}
+                        onChange={(e) => scrub(Number(e.target.value))}
+                        aria-label={t('timeline')}
+                        className="h-9 min-w-0 flex-1"
+                      />
+                    </div>
+                    <div className="flex items-center gap-1" role="group" aria-label={t('speed')}>
+                      {SPEEDS.map((v) => (
+                        <button
+                          key={v}
+                          type="button"
+                          aria-pressed={speed === v}
+                          onClick={() => setSpeed(v)}
+                          className="tabular rounded-full border border-border px-2.5 py-1 text-xs aria-pressed:border-fg aria-pressed:bg-fg aria-pressed:text-bg"
+                        >
+                          {v}×
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 )}
               </div>

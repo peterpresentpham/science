@@ -106,6 +106,8 @@ test('Bohr electrons stay on their orbits while animating', async ({ page }) => 
 test('list view on mobile: search without diacritics, filter, open panel', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/vi/');
+  // HTML tĩnh hiện trước, React gắn sự kiện sau: chờ mạng yên để thao tác đầu tiên không rơi vào khoảng trống (WebKit chậm hơn)
+  await page.waitForLoadState('networkidle');
   await expect(page.locator('a[data-z="1"]')).toBeHidden();
   const search = page.getByRole('searchbox', { name: 'Tìm nguyên tố' });
   await expect(search).toBeVisible();
@@ -403,6 +405,8 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
 
   test('colour mode is kept in the URL and restored on reload', async ({ page }) => {
     await page.goto('/vi/');
+    // HTML tĩnh hiện trước, React gắn sự kiện sau: chờ mạng yên để thao tác đầu tiên không rơi vào khoảng trống (WebKit chậm hơn)
+    await page.waitForLoadState('networkidle');
     await page.getByLabel('Thuộc tính').selectOption('en');
     await expect(page).toHaveURL(/color=en/);
     // F có độ âm điện lớn nhất: ô hiện giá trị thay cho tên
@@ -423,8 +427,16 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
 
   test('32-column layout puts lanthanum in period 6', async ({ page }) => {
     await page.goto('/vi/?layout=32');
-    // React gộp gridColumn + gridRow thành grid-area: hàng / cột
-    await expect(page.locator('a[data-z="57"]')).toHaveAttribute('style', /grid-area: 6 \/ 3/);
+    // Đọc giá trị đã tính: mỗi trình duyệt viết thuộc tính style theo một kiểu (grid-area hay từng thuộc tính)
+    const la = page.locator('a[data-z="57"]');
+    await expect
+      .poll(() =>
+        la.evaluate((el) => {
+          const c = getComputedStyle(el);
+          return `${c.gridRowStart}/${c.gridColumnStart}`;
+        })
+      )
+      .toBe('6/3');
   });
 
   test('⌘K opens quick search and goes to the element page', async ({ page }) => {

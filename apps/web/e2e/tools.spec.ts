@@ -9,6 +9,8 @@ test.describe('M5 tools', () => {
 
   test('molar mass shows an understandable error', async ({ page }) => {
     await page.goto('/vi/tools/molar-mass/');
+    // Chờ React gắn sự kiện: nếu gõ khi mới có HTML tĩnh thì ô nhập bị đặt lại sau khi hydrate
+    await page.waitForLoadState('networkidle');
     await page.getByRole('textbox', { name: 'Công thức hoá học' }).fill('co2');
     await expect(page.locator('[role=alert]:not(#__next-route-announcer__)')).toContainText(
       'chữ hoa'

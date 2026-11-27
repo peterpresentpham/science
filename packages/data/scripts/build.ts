@@ -17,6 +17,7 @@ import {
 import { z } from 'zod';
 
 import { COMPOUND_CRYSTALS } from '../curated/compound-crystals.ts';
+import { EN_NAME_FIXES } from '../curated/compound-names-en.ts';
 import { COMPOUNDS } from '../curated/compounds.ts';
 import { FLAME } from '../curated/flame.ts';
 import { GALLERY } from '../curated/gallery.ts';
@@ -142,15 +143,17 @@ for (const file of (await readdir(STORIES_DIR)).filter((f) => f.endsWith('.ts'))
 }
 // Phổ vạch NIST (scripts/fetch-spectra.ts) và hợp chất PubChem (scripts/fetch-compounds.ts), đã commit
 const spectra: Record<string, Array<[number, number]>> = await readJson('spectra.json');
-const compounds = z
-  .array(Compound)
-  .parse(
-    (
-      JSON.parse(await readFile(join(ROOT, 'compounds', 'index.json'), 'utf8')) as Array<
-        Omit<Compound, 'crystal'>
-      >
-    ).map((c) => ({ ...c, crystal: (c.query && COMPOUND_CRYSTALS[c.query]) || null }))
-  );
+const compounds = z.array(Compound).parse(
+  (
+    JSON.parse(await readFile(join(ROOT, 'compounds', 'index.json'), 'utf8')) as Array<
+      Omit<Compound, 'crystal'>
+    >
+  ).map((c) => ({
+    ...c,
+    en: EN_NAME_FIXES[c.formula] ?? c.en,
+    crystal: (c.query && COMPOUND_CRYSTALS[c.query]) || null,
+  }))
+);
 for (const q of Object.keys(COMPOUND_CRYSTALS))
   if (!compounds.some((c) => c.query === q))
     throw new Error(`compound-crystals: không có hợp chất "${q}" trong compounds/index.json`);

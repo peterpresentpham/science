@@ -10,7 +10,6 @@ export const dynamic = 'force-static';
 
 /** sitemap.xml: mọi trang ở cả hai ngôn ngữ, kèm liên kết hreflang giữa các bản dịch. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const lastModified = new Date();
   const paths = [
     ...STATIC_PATHS,
     ...ELEMENTS.map((e) => ({ path: `/element/${e.slug}/`, priority: 0.9 })),
@@ -20,7 +19,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return paths.flatMap(({ path, priority }) =>
     routing.locales.map((locale) => ({
       url: abs(`/${locale}${path}`),
-      lastModified,
       changeFrequency: 'monthly' as const,
       priority,
       alternates: {

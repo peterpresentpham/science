@@ -21,6 +21,22 @@ export async function generateMetadata({
   });
 }
 
+const LIBS = [
+  ['RDKit.js', 'https://github.com/rdkit/rdkit-js', 'BSD-3-Clause'],
+  ['three.js', 'https://threejs.org/', 'MIT'],
+  ['Next.js', 'https://nextjs.org/', 'MIT'],
+  ['React', 'https://react.dev/', 'MIT'],
+  ['next-intl', 'https://next-intl.dev/', 'MIT'],
+  ['next-themes', 'https://github.com/pacocoursey/next-themes', 'MIT'],
+  ['Tailwind CSS', 'https://tailwindcss.com/', 'MIT'],
+  ['Radix UI', 'https://www.radix-ui.com/', 'MIT'],
+  ['dnd kit', 'https://dndkit.com/', 'MIT'],
+  ['Dexie.js', 'https://dexie.org/', 'Apache-2.0'],
+  ['ts-fsrs', 'https://github.com/open-spaced-repetition/ts-fsrs', 'MIT'],
+  ['Zod', 'https://zod.dev/', 'MIT'],
+  ['Lucide', 'https://lucide.dev/', 'ISC'],
+] as const;
+
 /** Ghi công ảnh (yêu cầu của giấy phép CC BY / CC BY-SA) và nguồn dữ liệu. */
 export default async function CreditsPage({ params }: PageProps<'/[locale]/credits'>) {
   const { locale } = await params;
@@ -172,6 +188,11 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
             (NIST, public domain): vạch phổ phát xạ
           </li>
           <li>
+            <a href="https://commons.wikimedia.org/" className="hover:underline">
+              {t('wiki')}
+            </a>
+          </li>
+          <li>
             <a href="https://3dmol.org/" className="hover:underline">
               3Dmol.js
             </a>{' '}
@@ -183,6 +204,21 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
             </a>{' '}
             (SIL OFL 1.1): font chữ trong ảnh chia sẻ
           </li>
+        </ul>
+      </section>
+
+      <section className="space-y-2 text-sm">
+        <h2 className="font-display text-xl font-semibold">{t('libs')}</h2>
+        <p className="text-muted">{t('libsIntro')}</p>
+        <ul className="grid gap-x-6 gap-y-1 text-muted sm:grid-cols-2">
+          {LIBS.map(([name, url, license]) => (
+            <li key={name}>
+              <a href={url} className="hover:underline">
+                {name}
+              </a>{' '}
+              ({license})
+            </li>
+          ))}
         </ul>
       </section>
     </article>

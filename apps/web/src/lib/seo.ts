@@ -83,6 +83,7 @@ export const STATIC_PATHS = [
   { path: '/learn/', priority: 0.6 },
   { path: '/builder/', priority: 0.6 },
   { path: '/credits/', priority: 0.2 },
+  { path: '/privacy/', priority: 0.2 },
 ] as const;
 
 export const iconUrl = (file: string) => `${BASE_PATH}/${file}`;

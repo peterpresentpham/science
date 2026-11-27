@@ -8,6 +8,7 @@ import {
   distance,
   type Molecule,
   parseSDF,
+  type Vec3,
   vsepr,
 } from '@chem/core';
 import { Pause, Play, Ruler, Tags, X } from 'lucide-react';
@@ -17,7 +18,7 @@ import { useEffect, useMemo, useState } from 'react';
 
 import { cn, formatNumber } from '@/lib/format';
 
-import type { MolStyle } from './Mol3D';
+import type { IonView, MolStyle } from './Mol3D';
 
 const Mol3D = dynamic(() => import('./Mol3D'), {
   ssr: false,
@@ -39,6 +40,44 @@ export type StructureSource =
   | { kind: 'crystal'; spec: CrystalSpec; symbols: string[] };
 
 /** Tải SDF một lần cho mỗi URL */
+/**
+ * Hợp chất ion (SDF gồm nhiều mảnh rời, mảnh tích điện dương và âm): mỗi ion được bao một quầng
+ * sáng (xanh = cation, đỏ = anion) kèm điện tích, và nét đứt hút tĩnh điện nối các cặp ion trái dấu.
+ */
+function ionView(mol: Molecule): IonView | null {
+  const n = mol.atoms.length;
+  const comp = Array.from({ length: n }, (_, i) => i);
+  const find = (i: number): number => (comp[i] === i ? i : (comp[i] = find(comp[i]!)));
+  for (const b of mol.bonds) comp[find(b.a)] = find(b.b);
+  const groups = new Map<number, number[]>();
+  for (let i = 0; i < n; i++) {
+    const r = find(i);
+    groups.set(r, [...(groups.get(r) ?? []), i]);
+  }
+  if (groups.size < 2 || groups.size > 8) return null;
+  const ions = [...groups.values()]
+    .map((g) => {
+      const pts = g.map((i) => mol.atoms[i]!.pos);
+      const center = [0, 1, 2].map((k) => pts.reduce((s, p) => s + p[k]!, 0) / pts.length) as Vec3;
+      const radius = Math.max(...pts.map((p) => distance(p, center))) + 0.85;
+      return { center, radius, charge: g.reduce((c, i) => c + (mol.atoms[i]!.charge ?? 0), 0) };
+    })
+    .filter((x) => x.charge !== 0);
+  const links: IonView['links'] = [];
+  for (const c of ions.filter((x) => x.charge > 0))
+    for (const a of ions.filter((x) => x.charge < 0)) {
+      const d = distance(c.center, a.center);
+      if (d < 1e-6) continue;
+      // Đi từ mặt quầng sáng này sang mặt quầng sáng kia; quầng chồng nhau thì nối thẳng tâm
+      const gap = d - c.radius - a.radius;
+      const [t0, t1] = gap > 0.3 ? [c.radius / d, 1 - a.radius / d] : [0.15, 0.85];
+      const lerp = (t: number) =>
+        [0, 1, 2].map((k) => c.center[k]! + (a.center[k]! - c.center[k]!) * t) as Vec3;
+      links.push({ from: lerp(t0), to: lerp(t1) });
+    }
+  return links.length > 0 ? { ions, links } : null;
+}
+
 const sdfCache = new Map<string, Promise<string>>();
 const loadSdf = (url: string) => {
   let p = sdfCache.get(url);
@@ -127,6 +166,11 @@ export function StructureViewer({ source, label }: { source: StructureSource; la
     [model, isCrystal]
   );
   const atoms = model?.mol?.atoms ?? [];
+  const ionInfo = useMemo(
+    () => (model?.mol && !isCrystal ? ionView(model.mol) : null),
+    [model, isCrystal]
+  );
+  const [ionic, setIonic] = useState(true);
   const sel = selected.filter((i) => atoms[i]);
   const measurement =
     sel.length === 2
@@ -178,6 +222,7 @@ export function StructureViewer({ source, label }: { source: StructureSource; la
             style={style}
             selected={sel}
             edges={crystal?.edges}
+            ions={ionic ? (ionInfo ?? undefined) : undefined}
             labels={labels}
             spin={spin}
             label={label}
@@ -234,6 +279,16 @@ export function StructureViewer({ source, label }: { source: StructureSource; la
           )}
           {t('spin')}
         </button>
+        {ionInfo && (
+          <button
+            type="button"
+            aria-pressed={ionic}
+            onClick={() => setIonic((v) => !v)}
+            className={btn(ionic)}
+          >
+            {t('ionic.toggle')}
+          </button>
+        )}
         <button
           type="button"
           aria-pressed={measure}
@@ -273,6 +328,7 @@ export function StructureViewer({ source, label }: { source: StructureSource; la
       </div>
 
       {measure && !measurement && <p className="text-xs text-muted">{t('measure.hint')}</p>}
+      {ionic && ionInfo && <p className="text-xs text-muted">{t('ionic.note')}</p>}
       {flat && !isCrystal && <p className="text-xs text-muted">{t('flat')}</p>}
 
       {crystal && source.kind === 'crystal' && (

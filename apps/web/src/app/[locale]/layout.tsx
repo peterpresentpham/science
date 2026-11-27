@@ -103,6 +103,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
                 <Link href="/offline" className="underline-offset-2 hover:text-fg hover:underline">
                   {t('offline')}
                 </Link>
+                <Link href="/privacy" className="underline-offset-2 hover:text-fg hover:underline">
+                  {t('privacy')}
+                </Link>
                 <Link href="/credits" className="underline-offset-2 hover:text-fg hover:underline">
                   {tc('link')}
                 </Link>

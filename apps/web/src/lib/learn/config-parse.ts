@@ -6,6 +6,7 @@ const CORE: Record<string, number> = { He: 2, Ne: 10, Ar: 18, Kr: 36, Xe: 54, Rn
 const SUP: Record<string, string> = Object.fromEntries(
   '⁰¹²³⁴⁵⁶⁷⁸⁹'.split('').map((c, i) => [c, String(i)])
 );
+const SUP_RUN = /[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g;
 
 const mapOf = (z: number) =>
   new Map(electronConfiguration(z).map((s) => [`${s.n}${L_LETTER[s.l]}`, s.electrons]));
@@ -15,7 +16,9 @@ const mapOf = (z: number) =>
  * Không phân biệt thứ tự phân lớp. Trả về null nếu có phần không hiểu được.
  */
 export function parseConfig(input: string): Map<string, number> | null {
-  let text = [...input].map((c) => SUP[c] ?? c).join('');
+  // Mỗi cụm chỉ số trên là số electron của một phân lớp: đổi thành chữ số rồi ngắt bằng dấu cách,
+  // để "1s²2s²2p⁴" (viết liền) không bị đọc nhầm thành 1s22
+  let text = input.replace(SUP_RUN, (run) => `${[...run].map((c) => SUP[c] ?? c).join('')} `);
   text = text.replace(/[\^{}_]/g, '').replace(/<\/?sup>/gi, '');
   const out = new Map<string, number>();
   const core = /\[\s*([A-Z][a-z]?)\s*\]/.exec(text);

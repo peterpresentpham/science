@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { FormulaText } from '@/components/tools/FormulaText';
-import { useRouter } from '@/i18n/navigation';
+import { Link, useRouter } from '@/i18n/navigation';
 import {
   addRing,
   attachGroup,
@@ -29,6 +29,8 @@ import {
   toMolblock,
   toSvg,
 } from '@/lib/builder/molecule';
+import { buildIndex, canonicalKey } from '@/lib/builder/recognize';
+import { BY_CID, compoundName, COMPOUNDS } from '@/lib/compounds';
 import { cn, formatNumber } from '@/lib/format';
 import { MASSES } from '@/lib/masses';
 import { findCidBySmiles } from '@/lib/pubchem';
@@ -98,6 +100,14 @@ export function MoleculeBuilder() {
   }, []);
 
   const analysis = useMemo(() => (rd && mol.atoms.length > 0 ? analyze(rd, mol) : null), [rd, mol]);
+  // Nhận dạng trong thư viện đã tuyển (offline) trước khi nghĩ tới PubChem
+  const library = useMemo(() => (rd ? buildIndex(rd, COMPOUNDS) : null), [rd]);
+  const known = useMemo(() => {
+    if (!rd || !library || !analysis) return null;
+    const key = canonicalKey(rd, analysis.smiles);
+    const cid = key ? library.get(key) : undefined;
+    return cid ? (BY_CID.get(cid) ?? null) : null;
+  }, [rd, library, analysis]);
   const invalid = rd && mol.atoms.length > 0 && !analysis;
   const parsed = analysis ? parseFormula(analysis.formula) : null;
   const mass = parsed?.ok ? molarMass(parsed.value, MASSES) : null;
@@ -604,6 +614,21 @@ export function MoleculeBuilder() {
                   </button>
                 </dd>
               </div>
+              {known && (
+                <div
+                  role="status"
+                  className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl bg-surface-2 p-3 sm:col-span-2"
+                >
+                  <span className="text-xs text-muted">{t('recognized')}</span>
+                  <Link
+                    href={`/compound/${known.cid}`}
+                    className="font-display text-lg font-semibold underline underline-offset-2 hover:text-muted"
+                  >
+                    {compoundName(known, locale)}
+                  </Link>
+                  <span className="text-xs text-muted">{t('recognizedHint')}</span>
+                </div>
+              )}
               <div className="flex flex-wrap items-center gap-2 sm:col-span-2">
                 <button
                   type="button"
@@ -621,6 +646,7 @@ export function MoleculeBuilder() {
                   <Download className="size-3.5" aria-hidden />
                   PNG
                 </button>
+                {!known && <span className="text-xs text-muted">{t('notInLibrary')}</span>}
                 <button
                   type="button"
                   disabled={pubchem === 'busy' || !navigator.onLine}

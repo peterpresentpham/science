@@ -73,7 +73,7 @@
 - [x] Trang `/compound/[cid]` (SSG 161 chất × 2 ngôn ngữ, JSON-LD `ChemicalSubstance`, có trong sitemap), `/compound` (danh sách, lọc không dấu), `/compound/view?cid=…|q=…` (chất bất kỳ, tải phía client, noindex).
 - [x] `lib/pubchem.ts`: gọi thẳng PubChem, xếp hàng tối đa 4 yêu cầu/giây, cache IndexedDB 30 ngày (có fallback bộ nhớ).
 - [x] Trang nguyên tố: thẻ 03 "Cấu trúc & hợp chất", thẻ 04 "Ánh sáng". Bấm chất trong trang Cân bằng mở trang hợp chất nếu có. Hợp chất tìm được trong ⌘K. Link "Hợp chất" trên header.
-- [ ] Chạy test: `packages/core/test/crystal-molecule.test.ts`, e2e `apps/web/e2e/m4.spec.ts`.
+- [x] Chạy test: `packages/core/test/crystal-molecule.test.ts`, e2e `apps/web/e2e/m4.spec.ts`. (đã chạy 2026-11-26, qua)
 - **DoD:** 30 nguyên tố ưu tiên có ảnh (ảnh chính; chưa có thư viện nhiều ảnh), đơn chất 3D và ≥ 5 hợp chất: **đạt**. 3Dmol chỉ có trong chunk riêng (562 KB, 159 KB gzip), trang chủ, trang nguyên tố và trang hợp chất không tải sẵn: **đã kiểm tra trên bản build**.
 
 ### M5: Công cụ tính toán (≈ 2 tuần)
@@ -90,7 +90,7 @@
 - [x] Bảng tính tan (`/tools/solubility`), dãy hoạt động kim loại (`/tools/activity`): dữ liệu trong `apps/web/src/lib/solubility.ts`. **Bảng tính tan là bản nháp, cần đối chiếu với SGK.**
 - [x] Đồ thị xu hướng (`/tools/trends`): đường theo Z (đứt ở chỗ thiếu dữ liệu, vạch khí hiếm, crosshair), tán xạ 2 thuộc tính (màu khối + hình dạng điểm làm mã hoá phụ, hover theo điểm), cả hai có nút xem dạng bảng.
 - [x] Trang tổng `/tools`, link "Công cụ" trên header, các trang công cụ có trong ⌘K.
-- [ ] Chạy `pnpm --filter @chem/core test` và e2e `apps/web/e2e/tools.spec.ts`.
+- [x] Chạy `pnpm --filter @chem/core test` và e2e `apps/web/e2e/tools.spec.ts`. (đã chạy 2026-11-26, qua)
 - **DoD:** 60 phương trình trong SGK cân bằng đúng (bộ mẫu `packages/core/src/equation/samples.ts` có 72 phương trình, **cần rà lại**); phương trình nhập sai báo lỗi dễ hiểu.
 
 ### M6: Mở rộng hình ảnh hoá (≈ 2 tuần)
@@ -108,7 +108,7 @@
   - **Gói offline do người dùng bấm tải** ở trang `/offline`: nguyên tố (≈ 31 MB mỗi ngôn ngữ), hợp chất (≈ 13 MB), trang công cụ (≈ 1 MB), dữ liệu + ảnh + cấu trúc 3D (≈ 4 MB, dùng chung). Có tiến độ, tiếp tục, xoá.
   - Lý do không tự precache hết: mỗi trang nguyên tố nặng ≈ 270 KB HTML (nhúng toàn bộ thông điệp dịch), tổng cả hai ngôn ngữ ≈ 100 MB chưa nén.
   - Service worker chỉ đăng ký ở bản production và bỏ qua khi trình duyệt do máy điều khiển (Playwright).
-- [ ] Tab Lịch sử: MDX cho 30 nguyên tố + trang `/timeline` (trục thời gian zoom được): chờ dữ liệu.
+- [x] Tab Lịch sử: MDX cho 30 nguyên tố + trang `/timeline` (trục thời gian zoom được): chờ dữ liệu. → **xong theo hướng khác**: dữ liệu lịch sử của GPT (30 nguyên tố, 42 mốc) làm thành mục Lịch sử trên trang nguyên tố và trang `/timeline`, không dùng MDX.
 - **DoD:** chế độ máy bay mở được trang chủ (vỏ ứng dụng tự lưu) và 118 trang nguyên tố cùng cấu trúc (sau khi tải gói): **cần kiểm tra thủ công**, xem hướng dẫn trong báo cáo M6.
 
 ### M7: Học và luyện tập (phần hạ tầng)
@@ -121,11 +121,11 @@
 - [x] Quiz 10 câu, 4 chế độ (ký hiệu, số hiệu, loại, viết cấu hình electron), cộng 2 chế độ ở dòng dưới. Kỷ lục lưu cục bộ, thay cho bảng xếp hạng chung.
 - [x] Chuỗi ngày học và 12 huy hiệu.
 - [x] Quiz **cân bằng phương trình** (tăng/giảm hệ số, bảng đếm nguyên tử hai vế cập nhật tức thì) và quiz **kéo-thả** phân loại nguyên tố (`@dnd-kit/core`; có bàn phím và cách bấm-chọn thay thế).
-- [ ] Quiz và thẻ từ nội dung của GPT (học hoá, phòng thí nghiệm ảo).
+- [x] Quiz và thẻ từ nội dung của GPT (học hoá, phòng thí nghiệm ảo). → xong: quiz theo chủ đề (`TopicQuiz`), 6 bộ thẻ nội dung, 6 bài học.
 
 ### M8 (phần đã làm): Trình dựng phân tử 2D
 
-> Trạng thái (2026-11-10): **xong bản đầu** ở trang `/builder`. Lint, typecheck, build qua; logic RDKit đã chạy thử bằng Node (etanol → C₂H₆O, aspirin → C₉H₈O₄, hoá trị sai bị từ chối); **chưa xem trên trình duyệt, chưa có test**.
+> Trạng thái (2026-11-10): **xong bản đầu** ở trang `/builder`. Lint, typecheck, build qua; logic RDKit đã chạy thử bằng Node (etanol → C₂H₆O, aspirin → C₉H₈O₄, hoá trị sai bị từ chối); ban đầu chưa có test; nay đã có `molecule.test.ts`, `recognize.test.ts` và e2e trong `m9.spec.ts`.
 
 - RDKit.js (`@rdkit/rdkit`, BSD-3) chép vào `public/rdkit` (≈ 7,1 MB, không commit), nạp bằng thẻ script khi vào trang, không nằm trong bundle.
 - Vẽ nguyên tử (C H O N S P F Cl Br I), liên kết đơn/đôi/ba, di chuyển, xoá, hoàn tác/làm lại, "Làm đẹp" (RDKit sắp lại toạ độ).
@@ -133,11 +133,12 @@
 - Nhập SMILES để vẽ (cũng là cách dựng bằng bàn phím) và 6 ví dụ.
 - Gói offline riêng `rdkit` (WASM nặng), service worker dùng cache-first cho `/rdkit/`.
 - Chưa có: điện tích, vòng thơm vẽ tay có sẵn khuôn, xuất ảnh, đồng bộ sang trình xem 3D.
+- **Nhận dạng chất offline:** `lib/builder/recognize.ts` so SMILES chuẩn của RDKit (bỏ H tường minh, bỏ lập thể) với 171 hợp chất đã tuyển; khớp thì hiện tên và link sang trang hợp chất, không cần mạng; không khớp mới gợi ý PubChem. Dùng SMILES chuẩn thay InChIKey vì bản RDKit rút gọn không có InChI. Đã thử bằng Node: 171/171 chất lập chỉ mục không trùng, ethanol vẽ theo `CCO`/`OCC`/`C(C)O`/có H tường minh đều ra CID 702. Có test e2e `m9.spec.ts` và unit test `recognize.test.ts` (đã chạy, qua).
 
 ### M8: Trình dựng phân tử, phòng thí nghiệm ảo (≈ 3.5 tuần)
 
-- [ ] Trình dựng phân tử: canvas 2D (Konva hoặc SVG tự viết), các thao tác thêm nguyên tử/liên kết; RDKit.js để kiểm tra hoá trị, sinh SMILES/InChIKey. Nhận dạng chất: tra bảng InChIKey của thư viện đã tuyển (offline) trước, nếu không có thì gọi PubChem. Dựng 3D: dùng RDKit.js nếu bản WASM hỗ trợ embed 3D, nếu không thì gọi PubChem để lấy SDF 3D theo CID; nếu cả hai đều không được thì chỉ hiện 2D (**không** dùng server riêng)
-- [ ] Phòng thí nghiệm ảo: `reactions.yaml` (chất tham gia, điều kiện, hiện tượng: màu, kết tủa, khí, nhiệt); scene r3f cho ống nghiệm, chất lỏng (shader màu + hiệu ứng trộn), particle bọt khí và kết tủa
+- [x] Trình dựng phân tử: canvas 2D (Konva hoặc SVG tự viết), các thao tác thêm nguyên tử/liên kết; RDKit.js để kiểm tra hoá trị, sinh SMILES/InChIKey. Nhận dạng chất: tra bảng InChIKey của thư viện đã tuyển (offline) trước, nếu không có thì gọi PubChem. Dựng 3D: dùng RDKit.js nếu bản WASM hỗ trợ embed 3D, nếu không thì gọi PubChem để lấy SDF 3D theo CID; nếu cả hai đều không được thì chỉ hiện 2D (**không** dùng server riêng) → xong: SVG tự viết; RDKit kiểm hoá trị, SMILES; nhận dạng offline bằng SMILES chuẩn (thay InChIKey, vì RDKit rút gọn không có InChI); 3D qua PubChem theo CID.
+- [x] Phòng thí nghiệm ảo: `reactions.yaml` (chất tham gia, điều kiện, hiện tượng: màu, kết tủa, khí, nhiệt); scene r3f cho ống nghiệm, chất lỏng (shader màu + hiệu ứng trộn), particle bọt khí và kết tủa → xong theo hướng khác: dữ liệu TypeScript (`curated/reactions/`), hoạt cảnh SVG thay cho r3f (nhẹ bundle hơn).
 - **DoD:** dựng ethanol và nhận dạng đúng (cả khi offline vì ethanol có trong thư viện); 50 phản ứng trong lab chạy đúng hiện tượng.
 
 **Tổng ước tính:** khoảng 19–22 tuần part-time cho M0–M8. MVP công khai được sau **M4** (khoảng 10–11 tuần).
@@ -214,5 +215,9 @@ Bản hiện tại là **web tĩnh 100%**: không backend, không database, khô
 - Trang `/lab` (`LabApp`): hai chế độ. **Thí nghiệm có sẵn**: lọc theo lớp, loại phản ứng, tìm kiếm. **Tự chọn hoá chất**: kệ 1–3 chất, tuỳ chọn đun nóng/xúc tác, ghép đúng phản ứng theo tập chất; thiếu đun nóng hoặc xúc tác thì gợi ý, không ghép được thì báo chưa có.
 - `TestTube` (SVG): màu dung dịch chuyển dần, kết tủa lắng/lơ lửng theo kết cấu, bọt khí theo tốc độ, toả/thu nhiệt, ánh sáng, đèn cồn; giảm chuyển động thì không có bọt và nhấp nháy. Thời gian hoạt cảnh theo `durationSec` (3–12 giây).
 - Có bước dự đoán (5 hiện tượng) rồi chấm điểm sau khi trộn; khung an toàn hiện trước khi trộn; link sang trang hợp chất/nguyên tố; phương trình ion rút gọn và lời giải thích.
-- Logic thuần ở `lib/lab/{color,match,observe}.ts`. Chưa có test (unit/e2e) và chưa kiểm tra bằng mắt.
+- Logic thuần ở `lib/lab/{color,match,observe}.ts`. Có unit test (`apps/web/test/lab-color`, `lab-reactions`).
+- **Làm lại hoạt cảnh** (sau góp ý "không thấy gì xảy ra"):
+  - Bước A: sân khấu tối; thanh kéo tiến độ, tạm dừng, tốc độ 0,5×/1×/2×; lời dẫn theo từng giai đoạn (vi/en).
+  - Bước B: cho chất vào theo dạng (nhỏ giọt, rót, thả rắn kèm bắn nước, sục khí qua ống dẫn); màu mới lan từ mặt xuống theo mép lượn sóng; kết tủa thành mây rồi lắng; Na chạy trên mặt nước; ngọn lửa khi cháy (S, P, Fe, Mg, CH₄); nhiệt kế có số °C (minh hoạ định tính).
+  - Đã kiểm tra bằng ảnh chụp tạm nhiều phản ứng và e2e (71/71, gồm `m9.spec.ts` cho điều khiển phát). Chưa kiểm tra trên điện thoại thật hay Safari.
 

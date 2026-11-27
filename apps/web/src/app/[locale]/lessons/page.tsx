@@ -2,6 +2,7 @@ import { Clock } from 'lucide-react';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
+import { breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
 import { Link } from '@/i18n/navigation';
 import { readLessons } from '@/lib/learning.server';
 import { pageMetadata } from '@/lib/seo';
@@ -25,10 +26,17 @@ export default async function LessonsPage({ params }: PageProps<'/[locale]/lesso
   setRequestLocale(locale);
   const l = locale === 'vi' ? 'vi' : 'en';
   const t = await getTranslations('lesson');
+  const m = await getTranslations('meta');
   const lessons = await readLessons();
 
   return (
     <article className="mx-auto max-w-3xl space-y-6">
+      <JsonLd
+        data={breadcrumbLd(locale, [
+          [m('home'), '/'],
+          [t('title'), '/lessons/'],
+        ])}
+      />
       <header className="space-y-2">
         <h1 className="font-display text-4xl font-semibold tracking-tight">{t('title')}</h1>
         <p className="text-muted">{t('intro')}</p>

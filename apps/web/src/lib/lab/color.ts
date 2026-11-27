@@ -1,8 +1,8 @@
 import type { Color } from '@chem/data/reaction';
 
 /** Màu mặc định của chất lỏng "không màu": vẫn cần thấy được mực nước trong ống. */
-const WATER = { hex: '#cfe8f5', opacity: 0.35 };
-const MIN_OPACITY = 0.18;
+const WATER = { hex: '#cfe8f5', opacity: 0.4 };
+const MIN_OPACITY = 0.3;
 
 const channels = (hex: string): [number, number, number] => [
   parseInt(hex.slice(1, 3), 16),
