@@ -1,7 +1,7 @@
 'use client';
 
-import { balance, parseEquation } from '@chem/core';
-import { SAMPLE_EQUATIONS } from '@chem/core/equation/samples';
+import { balance, parseEquation } from '@science/chem';
+import { SAMPLE_EQUATIONS } from '@science/chem/equation/samples';
 import { Minus, Plus } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { useMemo, useRef, useState } from 'react';

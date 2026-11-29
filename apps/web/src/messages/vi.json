@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Nguyên tố: Bảng tuần hoàn hoá học tương tác, đủ 118 nguyên tố",
+    "title": "Bảng tuần hoàn hoá học tương tác, đủ 118 nguyên tố",
     "description": "Bảng tuần hoàn hoá học tương tác: 118 nguyên tố với cấu hình electron, nguyên tử khối, mô hình nguyên tử 3D. Kèm công cụ cân bằng phương trình, tính khối lượng mol.",
-    "home": "Bảng tuần hoàn",
+    "home": "Trang chủ",
     "elementTitle": "{name} ({symbol}): cấu hình electron, nguyên tử khối, tính chất",
     "elementDescription": "{name} ({symbol}), nguyên tố số {z} ({category}): nguyên tử khối {mass}, cấu hình electron {config}, {protons} proton, {neutrons} nơtron. Ứng dụng, mô hình 3D, tính chất.",
     "compareDescription": "So sánh trực quan tối đa 3 nguyên tố hoá học: độ âm điện, bán kính nguyên tử, năng lượng ion hoá, nhiệt độ nóng chảy, khối lượng riêng.",
@@ -31,9 +31,34 @@
         "description": "Đồ thị độ âm điện, bán kính nguyên tử, năng lượng ion hoá… theo số hiệu nguyên tử, và đồ thị tán xạ giữa hai tính chất của 118 nguyên tố."
       }
     },
-    "timelineDescription": "Dòng thời gian hoá học: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn và năm phát hiện từng nguyên tố.",
+    "timelineDescription": "Dòng thời gian khoa học: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn, năm phát hiện từng nguyên tố và các mốc miễn dịch học.",
     "lessonsDescription": "Sáu bài học Hoá học 10: cấu tạo nguyên tử, bảng tuần hoàn, liên kết, oxi hoá khử, năng lượng, tốc độ phản ứng.",
-    "labDescription": "Phòng thí nghiệm hoá học ảo: 50 phản ứng kết tủa, khí, oxi hoá khử, cháy, phân huỷ, với hoạt cảnh màu sắc, bọt khí, nhiệt và ánh sáng."
+    "labDescription": "Phòng thí nghiệm hoá học ảo: 50 phản ứng kết tủa, khí, oxi hoá khử, cháy, phân huỷ, với hoạt cảnh màu sắc, bọt khí, nhiệt và ánh sáng.",
+    "chemistry": "Hoá học",
+    "physics": "Vật lý",
+    "siteTitle": "Khoa học: hoá học, vật lý và sinh học tương tác",
+    "siteDescription": "Khám phá khoa học tự nhiên bằng hình ảnh tương tác: bảng tuần hoàn 118 nguyên tố, phòng thí nghiệm ảo, Mô hình Chuẩn với 17 hạt cơ bản, và hệ miễn dịch của con người.",
+    "physicsDescription": "Vật lý hạt cơ bản trực quan: bảng Mô hình Chuẩn với 17 hạt, bốn lực cơ bản, thang kích thước từ nguyên tử tới quark.",
+    "particlesDescription": "Bảng Mô hình Chuẩn tương tác: 6 quark, 6 lepton, 4 boson chuẩn và boson Higgs, với khối lượng, điện tích, spin theo số liệu PDG.",
+    "particleTitle": "{name} ({symbol}): khối lượng, điện tích, spin",
+    "particleDescription": "{name} ({symbol}): khối lượng {mass}, điện tích {charge} e, spin {spin}. Lực tham gia, thời gian sống, lịch sử phát hiện.",
+    "biology": "Sinh học",
+    "biologyDescription": "Sinh học trực quan: hệ miễn dịch của con người, hai lớp phòng thủ bẩm sinh và thu được, các tế bào miễn dịch và cách chúng phối hợp.",
+    "immunityDescription": "Chuyện gì xảy ra sau một vết xước? Theo chân bạch cầu trung tính, đại thực bào, tế bào tua, tế bào T, B và kháng thể từ phút đầu tới nhiều năm sau, bằng hình tương tác.",
+    "plantsDescription": "Cây cảnh nhỏ và bình kín: 12 cây mẫu với nhu cầu ánh sáng, nước, độ ẩm, có hợp bình kín không, và lời giải thích khoa học cho màu lá.",
+    "leafColorsDescription": "Vì sao lá xanh, vì sao có lá đỏ, tím, đốm trắng hay ánh lam? Máy quang phổ lá tương tác: chỉnh diệp lục, carotenoid, anthocyanin và xem màu lá thay đổi.",
+    "immuneCellsDescription": "Cây biệt hoá của 13 tế bào miễn dịch: từ tế bào gốc trong tuỷ xương qua dòng tuỷ và dòng lympho. Bấm từng tế bào để xem nó làm gì, sống ở đâu, sống bao lâu.",
+    "memoryDescription": "Vì sao lần thứ hai gặp cùng mầm bệnh bạn thường không ốm, và vaccine dạy hệ miễn dịch thế nào. Mô phỏng kháng thể IgM, IgG và mầm bệnh sau lần 1, lần 2.",
+    "antibodiesDescription": "Kháng thể trông thế nào và vì sao cơ thể làm được hàng tỉ loại: mô hình 3D thật của một kháng thể người, chọn lọc dòng tế bào B, ghép gen V(D)J và năm lớp kháng thể.",
+    "herdDescription": "Vì sao tiêm vaccine bảo vệ cả người không tiêm được: mô phỏng dịch lan trong 400 người với R0 của cúm, COVID-19, bại liệt, sởi và ngưỡng miễn dịch cộng đồng 1 − 1/R0.",
+    "bloodTypesDescription": "Nhóm máu A, B, AB, O và Rh là gì, vì sao truyền nhầm nhóm máu thì hồng cầu bị vón lại. Chọn người cho và người nhận, xem kháng thể phản ứng, kèm bảng tương hợp 8 × 8.",
+    "disordersDescription": "Dị ứng, tự miễn, suy giảm miễn dịch và bão cytokine: bảng tương tác nhắm vào gì, mạnh cỡ nào; ba bước của dị ứng; số tế bào CD4 khi nhiễm HIV có và không có thuốc.",
+    "mythsDescription": "12 câu hay nghe về hệ miễn dịch và vaccine: đoán sự thật hay hiểu lầm, rồi xem giải thích kèm nguồn.",
+    "astronomy": "Thiên văn",
+    "astronomyDescription": "Thiên văn học bằng hình ảnh tương tác: đường đi của Mặt Trời qua các chòm sao, tuế sai, và câu chuyện thật phía sau 12 cung hoàng đạo.",
+    "zodiacDescription": "Vì sao có 12 cung hoàng đạo: Mặt Trời đi qua 13 chòm sao rộng hẹp không đều, người Babylon chia đều 12 × 30°. Kéo ngày để xem Mặt Trời, Mặt Trăng, hành tinh trên nền sao thật.",
+    "zodiacSkyDescription": "Tuế sai làm điểm xuân phân trôi từ Bạch Dương sang Song Ngư và đổi sao Bắc Cực. Nhập ngày sinh để so cung tử vi với chòm sao Mặt Trời thật sự đứng trước, kể cả chòm thứ 13 Xà Phu.",
+    "zodiacTestsDescription": "Chiêm tinh đã được kiểm chứng nhiều lần: thí nghiệm mù đôi của Carlson, cặp song sinh thời gian, hiệu ứng Sao Hoả, tháng sinh và Nam bán cầu, lực hút của bác sĩ so với Sao Hoả, và hiệu ứng Forer."
   },
   "nav": {
     "table": "Bảng tuần hoàn",
@@ -48,7 +73,26 @@
     "lessons": "Bài học",
     "lab": "Phòng thí nghiệm",
     "menu": "Menu",
-    "more": "Thêm"
+    "more": "Thêm",
+    "physicsHome": "Tổng quan",
+    "particles": "Hạt cơ bản",
+    "shared": "Học chung",
+    "domains": "Mảng khoa học",
+    "biologyHome": "Tổng quan",
+    "immunity": "Hệ miễn dịch",
+    "plants": "Cây cảnh",
+    "leafColors": "Màu lá",
+    "immuneCells": "Tế bào miễn dịch",
+    "immuneMemory": "Trí nhớ miễn dịch",
+    "antibodies": "Kháng thể",
+    "herd": "Miễn dịch cộng đồng",
+    "bloodTypes": "Nhóm máu",
+    "disorders": "Khi miễn dịch trục trặc",
+    "myths": "Hiểu lầm hay sự thật",
+    "astronomyHome": "Tổng quan",
+    "zodiac": "12 cung hoàng đạo",
+    "zodiacSky": "Bầu trời đã đổi",
+    "zodiacTests": "Chiêm tinh và khoa học"
   },
   "table": {
     "label": "Bảng tuần hoàn các nguyên tố hoá học",
@@ -139,7 +183,7 @@
     }
   },
   "footer": {
-    "data": "Dữ liệu: PubChem (NIH) và Bowserinator/Periodic-Table-JSON (CC BY-SA 3.0).",
+    "data": "Dữ liệu: PubChem, NIST, Particle Data Group và các nguồn mở khác (xem Ghi công).",
     "offline": "Dùng offline",
     "privacy": "Quyền riêng tư"
   },
@@ -178,7 +222,12 @@
     "galleryIntro": "Ảnh trong thư viện của trang nguyên tố, lấy từ Wikimedia Commons. Bấm tên tác giả để xem ảnh gốc và giấy phép.",
     "libs": "Thư viện mã nguồn mở",
     "libsIntro": "Site được xây dựng với các thư viện dưới đây (giấy phép trong ngoặc). Cảm ơn tác giả của chúng.",
-    "wiki": "Wikimedia Commons: ảnh trong thư viện của trang nguyên tố (giấy phép ghi ở từng ảnh)"
+    "wiki": "Wikimedia Commons: ảnh trong thư viện của trang nguyên tố (giấy phép ghi ở từng ảnh)",
+    "pdg": "khối lượng, điện tích, spin, thời gian sống của hạt cơ bản (S. Navas et al., Phys. Rev. D 110, 030001, 2024); giới hạn khối lượng neutrino theo KATRIN (2025)",
+    "pdb": "mô hình 3D kháng thể",
+    "openstax": "tham khảo cho phần hệ miễn dịch (viết lại, không chép)",
+    "sky": "vị trí sao Hipparcos, đường nối và ranh giới chòm sao IAU",
+    "jpl": "phần tử quỹ đạo gần đúng của các hành tinh"
   },
   "friendly": {
     "roomTemp": "{phase} ở nhiệt độ phòng",
@@ -911,7 +960,8 @@
       "multiHint": "Chọn tất cả đáp án đúng.",
       "numberHint": "Nhập số (dấu . hoặc , đều được) {unit}",
       "elementHint": "Nhập ký hiệu hoặc tên nguyên tố",
-      "correct": "Chính xác!"
+      "correct": "Chính xác!",
+      "biologyTag": "Sinh học"
     },
     "progress": {
       "stats": {
@@ -1081,8 +1131,8 @@
     "toTimeline": "Xem dòng thời gian hoá học"
   },
   "timeline": {
-    "title": "Dòng thời gian hoá học",
-    "intro": "Từ Lavoisier đến nay: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn và năm phát hiện từng nguyên tố.",
+    "title": "Dòng thời gian khoa học",
+    "intro": "Từ vaccine của Jenner và bảng của Lavoisier đến nay: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn, năm phát hiện từng nguyên tố và các mốc của miễn dịch học.",
     "filter": "Lọc theo loại",
     "count": "{count} mốc",
     "century": "Thế kỷ {n}",
@@ -1095,7 +1145,8 @@
       "table": "Bảng tuần hoàn",
       "atom-model": "Mô hình nguyên tử",
       "industry": "Công nghiệp",
-      "naming": "Đặt tên"
+      "naming": "Đặt tên",
+      "immunology": "Miễn dịch học"
     }
   },
   "lesson": {
@@ -1247,6 +1298,1544 @@
       "title": "Báo lỗi nội dung",
       "body": "Thấy kiến thức hoặc dữ liệu sai? Hãy cho chúng tôi biết để sửa.",
       "link": "Gửi báo cáo →"
+    }
+  },
+  "domains": {
+    "chemistry": {
+      "name": "Hoá học",
+      "eyebrow": "118 nguyên tố · phản ứng · phân tử",
+      "blurb": "Bảng tuần hoàn tương tác, hợp chất 3D, phòng thí nghiệm ảo và công cụ tính toán."
+    },
+    "physics": {
+      "name": "Vật lý",
+      "eyebrow": "17 hạt cơ bản · 4 lực",
+      "blurb": "Đi vào bên trong nguyên tử: quark, lepton, các hạt truyền lực và boson Higgs."
+    },
+    "biology": {
+      "name": "Sinh học",
+      "eyebrow": "Hệ miễn dịch · Cây và màu lá",
+      "blurb": "Cơ thể tự bảo vệ mình thế nào, và vì sao có lá không xanh: theo chân tế bào miễn dịch, chỉnh sắc tố của lá."
+    },
+    "astronomy": {
+      "name": "Thiên văn",
+      "eyebrow": "Hoàng đạo · 13 chòm · tuế sai",
+      "blurb": "Câu chuyện thật phía sau 12 cung hoàng đạo: đường đi của Mặt Trời, sao thật, và vì sao bầu trời hôm nay đã khác thời Babylon."
+    }
+  },
+  "home": {
+    "eyebrow": "Khoa học tự nhiên, trực quan",
+    "title": "Từ tế bào tới quark, tự tay khám phá.",
+    "intro": "Những câu hỏi về thế giới tự nhiên, giải thích bằng hình ảnh tương tác thay vì công thức khô khan. Chọn một mảng để bắt đầu.",
+    "scaleTitle": "Thang kích thước",
+    "scaleIntro": "Mỗi bậc nhỏ hơn bậc trước khoảng mười đến hàng nghìn lần. Sinh học sống ở thế giới của tế bào và vi khuẩn, hoá học ở phân tử và nguyên tử, vật lý hạt đi tiếp vào bên trong hạt nhân.",
+    "sharedTitle": "Học và ôn tập",
+    "sharedIntro": "Bài học, thẻ ghi nhớ, quiz và dòng thời gian dùng chung cho mọi mảng.",
+    "shared": {
+      "learn": "Thẻ ghi nhớ lặp lại ngắt quãng và quiz theo chủ đề.",
+      "lessons": "Bài đọc ngắn có hình tương tác và câu hỏi luyện tập.",
+      "timeline": "Các mốc phát hiện và ý tưởng lớn theo thời gian."
+    }
+  },
+  "scale": {
+    "molecule": {
+      "name": "Phân tử",
+      "desc": "Các nguyên tử liên kết với nhau, như nước hay đường."
+    },
+    "atom": {
+      "name": "Nguyên tử",
+      "desc": "Hạt nhân nhỏ xíu ở giữa, electron bao quanh. 118 loại, xếp trong bảng tuần hoàn."
+    },
+    "nucleus": {
+      "name": "Hạt nhân",
+      "desc": "Proton và neutron, nhỏ hơn nguyên tử khoảng 10 000 lần nhưng chứa gần hết khối lượng."
+    },
+    "nucleon": {
+      "name": "Proton và neutron",
+      "desc": "Mỗi hạt gồm ba quark, giữ với nhau bởi gluon."
+    },
+    "quark": {
+      "name": "Quark và electron",
+      "desc": "Hạt cơ bản: chưa thấy cấu trúc bên trong ở mọi thí nghiệm cho tới nay."
+    },
+    "cell": {
+      "name": "Tế bào miễn dịch",
+      "desc": "Bạch cầu trung tính rộng khoảng 10–12 µm, nhỏ hơn bề ngang sợi tóc vài lần."
+    },
+    "bacterium": {
+      "name": "Vi khuẩn",
+      "desc": "Tụ cầu khuẩn chỉ rộng khoảng 1 µm; một đại thực bào nuốt được nhiều con."
+    },
+    "virus": {
+      "name": "Virus",
+      "desc": "Nhỏ hơn vi khuẩn khoảng mười lần; virus cúm rộng khoảng 100 nm."
+    }
+  },
+  "physics": {
+    "hub": {
+      "eyebrow": "Vật lý hạt cơ bản",
+      "title": "Vật chất được làm từ gì?",
+      "intro": "Mọi thứ bạn chạm vào được làm từ ba hạt: quark lên, quark xuống và electron. Mô hình Chuẩn mô tả 17 hạt cơ bản và ba trong bốn lực của tự nhiên, khớp với hầu hết thí nghiệm từng làm.",
+      "smTitle": "Mô hình Chuẩn",
+      "smIntro": "Bấm vào một hạt để xem khối lượng, điện tích, spin và câu chuyện phát hiện ra nó.",
+      "smCta": "Mở bảng đầy đủ",
+      "forcesTitle": "Bốn lực cơ bản",
+      "forcesIntro": "Mọi tương tác trong tự nhiên quy về bốn lực. Ba lực được truyền bởi các boson trong Mô hình Chuẩn; hấp dẫn thì chưa.",
+      "forcesNote": "Độ mạnh tương đối là bậc độ lớn ở khoảng cách cỡ proton, lấy lực mạnh làm 1.",
+      "scaleTitle": "Nằm ở đâu trong nguyên tử?",
+      "scaleIntro": "Đi từ phân tử xuống quark. Ba bậc đầu thuộc mảng Hoá học, hai bậc cuối là vật lý hạt."
+    },
+    "sm": {
+      "title": "Bảng Mô hình Chuẩn",
+      "intro": "17 hạt cơ bản đã biết: 12 hạt vật chất (fermion) xếp thành ba thế hệ, 4 hạt truyền lực và boson Higgs. Mỗi ô ghi khối lượng, điện tích và spin.",
+      "generation": "Thế hệ {n}",
+      "row": {
+        "1": "Quark",
+        "2": "Quark",
+        "3": "Lepton",
+        "4": "Lepton"
+      },
+      "kind": {
+        "quark": "Quark",
+        "lepton": "Lepton",
+        "gauge": "Boson chuẩn",
+        "scalar": "Boson vô hướng"
+      },
+      "legendNote": "Góc trên mỗi ô: khối lượng; điện tích (theo e) · spin (theo ħ).",
+      "fermionsTitle": "Fermion: hạt vật chất",
+      "fermions": "Quark và lepton có spin 1/2. Hai fermion cùng loại không thể ở cùng một trạng thái (nguyên lý loại trừ Pauli), đó là lý do vật chất chiếm chỗ và nguyên tử có các lớp electron.",
+      "bosonsTitle": "Boson: hạt truyền lực",
+      "bosons": "Gluon, photon, W và Z có spin 1 và truyền ba lực của Mô hình Chuẩn. Boson Higgs có spin 0 và gắn với cơ chế tạo khối lượng.",
+      "massTitle": "Khối lượng trải rộng tới mức nào?",
+      "massIntro": "Từ neutrino tới quark đỉnh, khối lượng chênh nhau hơn 10¹¹ lần. Vì vậy thang dưới đây là thang logarit: mỗi đoạn dài như nhau là gấp 10 lần.",
+      "massAxis": "Thang logarit từ 0,1 eV tới 1 TeV (1 GeV ≈ khối lượng một proton). Neutrino: chỉ biết giới hạn trên.",
+      "massless": "Không khối lượng: {list}.",
+      "source": "Số liệu: Particle Data Group, Review of Particle Physics 2024 (CC BY 4.0); khối lượng neutrino: KATRIN 2025."
+    },
+    "particle": {
+      "back": "Bảng Mô hình Chuẩn",
+      "mass": "Khối lượng",
+      "charge": "Điện tích",
+      "spin": "Spin",
+      "kind": "Nhóm",
+      "generation": "Thế hệ",
+      "color": "Tích màu (lực mạnh)",
+      "yes": "Có",
+      "no": "Không",
+      "feels": "Chịu tác dụng của",
+      "feelsNone": "Không lực nào trong Mô hình Chuẩn (trừ hấp dẫn)",
+      "carries": "Truyền lực",
+      "stability": "Độ bền",
+      "stable": "Bền",
+      "confined": "Không tồn tại tự do (bị giam trong hadron)",
+      "lifetime": "Sống trung bình {value} s",
+      "antiparticle": "Phản hạt",
+      "selfAnti": "Chính nó",
+      "fermion": "fermion",
+      "boson": "boson",
+      "vsElectron": "≈ {n} lần khối lượng electron",
+      "vsProton": "≈ {n} lần khối lượng proton",
+      "quarkMassNote": "Quark không tồn tại tự do nên khối lượng được suy gián tiếp; quark nhẹ (u, d, s) dùng khối lượng \"chạy\" ở thang 2 GeV.",
+      "neutrinoMassNote": "Khối lượng neutrino chưa đo được, chỉ biết nhỏ hơn 0,45 eV (KATRIN 2025). Dao động neutrino chứng minh chúng có khối lượng khác 0.",
+      "discovered": "Phát hiện",
+      "hadrons": "Có mặt trong",
+      "hadronsIntro": "Một vài hadron (hạt gồm quark) có chứa quark này hoặc phản quark của nó. Khối lượng hadron lớn hơn nhiều tổng khối lượng quark: phần lớn đến từ năng lượng của gluon.",
+      "baryon": "Baryon",
+      "meson": "Meson"
+    },
+    "force": {
+      "strong": "Lực mạnh",
+      "electromagnetic": "Lực điện từ",
+      "weak": "Lực yếu"
+    },
+    "forces": {
+      "carrier": "Hạt truyền",
+      "strength": "Độ mạnh",
+      "range": "Tầm",
+      "infinite": "Vô hạn",
+      "graviton": "Graviton (giả thuyết)"
+    }
+  },
+  "biology": {
+    "hub": {
+      "eyebrow": "Sinh học",
+      "title": "Sự sống tự bảo vệ mình thế nào?",
+      "intro": "Mỗi ngày bạn hít thở, ăn uống và chạm vào hàng tỉ vi khuẩn, virus mà hầu như không bị ốm. Mảng Sinh học bắt đầu từ hệ thống làm được điều đó: hệ miễn dịch.",
+      "topicsTitle": "Chủ đề",
+      "immunityTitle": "Hệ miễn dịch",
+      "immunityBlurb": "Theo chân các tế bào miễn dịch từ phút đầu sau một vết xước tới nhiều năm sau. Đoán trước, rồi xem điều gì thật sự xảy ra.",
+      "immunityCta": "Bắt đầu hành trình",
+      "branchesTitle": "Hai lớp phòng thủ",
+      "branchesIntro": "Lớp bẩm sinh có sẵn và phản ứng ngay; lớp thu được phải học mất vài ngày nhưng nhắm đúng mục tiêu và nhớ lâu.",
+      "scaleTitle": "Nhỏ cỡ nào?",
+      "scaleIntro": "Tế bào miễn dịch, vi khuẩn và virus nằm ở các bậc lớn nhất của thang kích thước, ngay trên thế giới phân tử của hoá học.",
+      "plantsTitle": "Cây cảnh và màu lá",
+      "plantsBlurb": "Vì sao lá xanh, vì sao có lá đỏ, tím hay ánh lam, và chăm những cây cảnh nhỏ thế nào. Chỉnh sắc tố của lá rồi xem màu đổi theo.",
+      "plantsCta": "Mở máy quang phổ lá"
+    },
+    "immunity": {
+      "eyebrow": "Hệ miễn dịch",
+      "title": "Chuyện gì xảy ra sau một vết xước?",
+      "intro": "Hệ miễn dịch không chỉ là một \"đội quân\". Cốt lõi của nó là phân biệt cái thuộc về cơ thể với cái lạ, phản ứng vừa đủ, và ghi nhớ. Kéo thanh thời gian hoặc bấm Tiếp để xem từng bước.",
+      "twoTitle": "Hai lớp phòng thủ",
+      "twoIntro": "Hai lớp không tách rời: tế bào tua và đại thực bào của lớp bẩm sinh chính là người \"dạy\" cho lớp thu được.",
+      "rowSpeed": "Phản ứng sau",
+      "rowTarget": "Nhận ra",
+      "rowMemory": "Trí nhớ",
+      "rowMembers": "Gồm",
+      "cellsTitle": "Các tế bào miễn dịch",
+      "cellsIntro": "Tất cả đều sinh ra từ tế bào gốc trong tuỷ xương, theo hai dòng: dòng tuỷ và dòng lympho.",
+      "disclaimer": "Trang này giải thích cơ chế để hiểu, không thay thế lời khuyên của nhân viên y tế. Vết thương sưng đỏ lan rộng, chảy mủ nhiều hoặc kèm sốt nên được khám.",
+      "draft": "Nội dung đang ở dạng bản nháp, chờ người có chuyên môn duyệt.",
+      "sourcesTitle": "Nguồn tham khảo",
+      "moreTitle": "Tìm hiểu sâu hơn",
+      "cellsBlurb": "Cây biệt hoá từ tế bào gốc trong tuỷ xương tới 13 tế bào miễn dịch, kèm thẻ chi tiết và bộ lọc.",
+      "memoryBlurb": "Vì sao lần thứ hai thường không ốm: so sánh đáp ứng lần 1 và lần 2, và cách các loại vaccine \"dạy\" hệ miễn dịch.",
+      "antibodiesBlurb": "Mô hình 3D thật của một kháng thể người, trò khoá và chìa của tế bào B, và cách vài trăm đoạn gen ghép ra hàng tỉ kháng thể khác nhau.",
+      "herdBlurb": "Chỉnh tỉ lệ người đã tiêm và xem dịch lan hay tắt trong một cộng đồng 400 người. Vì sao sởi cần tới khoảng 95% người miễn dịch.",
+      "bloodBlurb": "Hồng cầu mang kháng nguyên, huyết tương mang kháng thể. Chọn người cho và người nhận để xem truyền máu hợp hay không.",
+      "disordersBlurb": "Dị ứng, tự miễn, suy giảm miễn dịch: khi phản ứng nhắm sai chỗ hoặc sai mức.",
+      "mythsBlurb": "12 câu hay nghe về miễn dịch và vaccine. Đoán trước, rồi lật thẻ.",
+      "organsTitle": "Hệ miễn dịch nằm ở đâu",
+      "organsIntro": "Không có một cơ quan miễn dịch duy nhất. Tế bào sinh ra ở tuỷ xương, tế bào T được huấn luyện ở tuyến ức, rồi tất cả đi tuần khắp cơ thể qua máu và bạch huyết. Bấm vào một điểm để xem."
+    },
+    "branch": {
+      "innate": {
+        "name": "Miễn dịch bẩm sinh",
+        "speed": "Vài phút đến vài giờ",
+        "target": "\"Kiểu\" chung của mầm bệnh, như vỏ vi khuẩn",
+        "memory": "Hầu như không",
+        "members": "Da, niêm mạc, phản ứng viêm, bạch cầu trung tính, đại thực bào, tế bào NK…"
+      },
+      "adaptive": {
+        "name": "Miễn dịch thu được",
+        "speed": "Vài ngày (lần đầu gặp)",
+        "target": "Đúng từng loại mầm bệnh, tới từng mảnh phân tử",
+        "memory": "Có, nhiều năm",
+        "members": "Tế bào T, tế bào B, kháng thể"
+      }
+    },
+    "lineage": {
+      "myeloid": "Dòng tuỷ",
+      "lymphoid": "Dòng lympho"
+    },
+    "cell": {
+      "size": "Kích thước",
+      "blood": "Trong máu",
+      "bloodValue": "≈ {share}% số bạch cầu",
+      "tissue": "Chủ yếu nằm trong mô",
+      "lifespan": "Sống",
+      "where": "Ở đâu",
+      "source": "Nguồn"
+    },
+    "journey": {
+      "label": "Hành trình một vết xước",
+      "slider": "Thời gian sau khi bị xước",
+      "play": "Phát",
+      "pause": "Tạm dừng",
+      "prev": "Lùi",
+      "next": "Tiếp",
+      "restart": "Xem lại từ đầu",
+      "stageOf": "Mốc {n}/{total}",
+      "scene": {
+        "title": "Hình minh hoạ mặt cắt da tại vết xước ở mốc: {stage}",
+        "air": "Ngoài da",
+        "skin": "Da",
+        "tissue": "Mô dưới da",
+        "vessel": "Mạch máu",
+        "lymph": "Mạch bạch huyết",
+        "node": "Hạch bạch huyết",
+        "bacteria": "Vi khuẩn",
+        "antibody": "Kháng thể",
+        "histamine": "Histamin"
+      },
+      "legend": {
+        "innate": "Bẩm sinh",
+        "adaptive": "Thu được",
+        "germ": "Vi khuẩn"
+      },
+      "cast": "Tế bào ở mốc này",
+      "chart": {
+        "title": "Mức hoạt động theo thời gian",
+        "note": "Minh hoạ định tính, không phải số đo: mỗi đường so với đỉnh của chính nó. Trục thời gian giãn ra ở đầu (vài phút) và nén lại ở cuối (vài tháng).",
+        "bacteria": "Vi khuẩn",
+        "innate": "Bẩm sinh",
+        "antibodies": "Kháng thể",
+        "memory": "Tế bào nhớ",
+        "table": "Xem dạng bảng",
+        "colStage": "Mốc",
+        "seek": "Bấm vào đồ thị để nhảy tới thời điểm đó"
+      },
+      "predict": {
+        "title": "Đoán trước đã",
+        "hint": "Chọn một đáp án, rồi xem giải thích.",
+        "correct": "Chính xác.",
+        "wrong": "Chưa đúng.",
+        "answer": "Đáp án: {answer}."
+      },
+      "stage": {
+        "breach": {
+          "time": "Giây 0",
+          "title": "Hàng rào bị thủng",
+          "body": "Da là bức tường đầu tiên: các lớp tế bào chết xếp chặt, bề mặt hơi axit và có sẵn chất diệt khuẩn tự nhiên. Một vết xước mở ra lối vào, và vi khuẩn trên da hay trong bụi lọt xuống lớp mô bên dưới."
+        },
+        "alarm": {
+          "time": "Vài phút",
+          "title": "Báo động",
+          "body": "Dưỡng bào nằm sẵn dưới da cảm nhận tổn thương và xả histamin. Mạch máu gần đó giãn ra và rỉ dịch, nên vùng xước đỏ lên, sưng và ấm. Cùng lúc, một nhóm protein trong máu gọi là bổ thể bám lên vi khuẩn để đánh dấu chúng."
+        },
+        "neutrophils": {
+          "time": "Vài giờ",
+          "title": "Bạch cầu trung tính ập tới",
+          "body": "Lần theo tín hiệu hoá học, bạch cầu trung tính bám vào thành mạch, lách qua khe giữa các tế bào và bò về vết thương. Chúng nuốt vi khuẩn rồi tiêu huỷ bên trong. Nhiều con chết sau trận chiến: mủ chính là xác của chúng."
+        },
+        "macrophages": {
+          "time": "Ngày 1",
+          "title": "Đại thực bào dọn dẹp",
+          "body": "Bạch cầu đơn nhân từ máu vào mô và lớn lên thành đại thực bào. Chúng ăn vi khuẩn còn sót, dọn xác bạch cầu trung tính và tiết tín hiệu gọi thêm tế bào tới. Với vết xước nhỏ, mọi chuyện thường kết thúc ở đây; các bước sau là khi vi khuẩn vẫn trụ được."
+        },
+        "messengers": {
+          "time": "Ngày 1–2",
+          "title": "Người đưa tin tới hạch",
+          "body": "Tế bào tua giữ lại mảnh vi khuẩn, rời vết thương theo mạch bạch huyết về hạch gần nhất. Ở đó nó trình mảnh vi khuẩn cho các tế bào T. Hạch có thể sưng và hơi đau: dấu hiệu bên trong đang bận rộn."
+        },
+        "matching": {
+          "time": "Ngày 3–5",
+          "title": "Tìm đúng chìa khoá",
+          "body": "Bạn có hàng tỉ tế bào T và B, mỗi tế bào nhận ra một hình dạng khác nhau, có sẵn từ trước khi gặp vi khuẩn này. Chỉ rất ít tế bào khớp. Tế bào T hỗ trợ khớp sẽ bật đèn xanh cho tế bào B khớp, và cả hai nhân lên thành hàng nghìn bản sao."
+        },
+        "antibodies": {
+          "time": "Ngày 7–14",
+          "title": "Kháng thể",
+          "body": "Một phần tế bào B trở thành tương bào, nhà máy làm kháng thể. Kháng thể hình chữ Y bám đúng vào vi khuẩn này: làm chúng dính chùm, vô hiệu hoá độc tố và đánh dấu để đại thực bào dễ ăn. Số vi khuẩn còn lại bị dọn sạch."
+        },
+        "memory": {
+          "time": "Nhiều năm sau",
+          "title": "Trí nhớ",
+          "body": "Phần lớn tế bào chiến đấu chết đi khi xong việc, nhưng một số tế bào B và T ở lại thành tế bào nhớ. Lần sau gặp đúng vi khuẩn này, chúng phản ứng nhanh và mạnh hơn nhiều, thường trước khi bạn kịp thấy triệu chứng. Vaccine tận dụng chính cơ chế này."
+        }
+      },
+      "q": {
+        "alarm": {
+          "q": "Trong vài giờ tới, ai sẽ tới vết thương đầu tiên?",
+          "a": "Bạch cầu trung tính",
+          "b": "Kháng thể",
+          "c": "Tế bào T",
+          "answer": "a",
+          "explain": "Bạch cầu trung tính có sẵn trong máu và không cần \"học\", nên tới chỉ sau vài giờ. Kháng thể và tế bào T cần vài ngày để chuẩn bị."
+        },
+        "messengers": {
+          "q": "Trong hàng tỉ tế bào T của bạn, bao nhiêu tế bào nhận ra đúng loại vi khuẩn này?",
+          "a": "Phần lớn",
+          "b": "Khoảng một nửa",
+          "c": "Rất ít: cỡ một trên hàng chục nghìn đến một triệu",
+          "answer": "c",
+          "explain": "Mỗi tế bào T nhận ra một hình dạng riêng, nên với một loại vi khuẩn cụ thể chỉ có rất ít tế bào khớp. Vì thế cơ thể mất vài ngày để nhân chúng lên đủ đông."
+        },
+        "antibodies": {
+          "q": "Nếu vài năm sau bạn gặp lại đúng vi khuẩn này, cơ thể phản ứng thế nào?",
+          "a": "Chậm như lần đầu",
+          "b": "Nhanh và mạnh hơn",
+          "c": "Không phản ứng nữa vì đã miễn nhiễm",
+          "answer": "b",
+          "explain": "Tế bào nhớ còn đó nên không phải tìm lại chìa khoá từ đầu. \"Miễn nhiễm\" nghĩa là cơ thể dập tắt kịp trước khi bạn ốm, chứ không phải không phản ứng."
+        }
+      }
+    },
+    "cells": {
+      "title": "Các tế bào miễn dịch",
+      "intro": "Mọi tế bào miễn dịch đều sinh ra từ một loại tế bào gốc trong tuỷ xương, rồi rẽ theo hai dòng. Bấm vào một tế bào trên cây để xem đường đi của nó và nó làm gì.",
+      "treeTitle": "Cây biệt hoá",
+      "treeAria": "Cây biệt hoá: từ tế bào gốc tạo máu qua tiền thân dòng tuỷ và dòng lympho tới các tế bào miễn dịch",
+      "treeHint": "Mỗi nút là một loại tế bào; đường sáng là đường đi từ tế bào gốc. Chữ nhỏ trên cạnh là nơi tế bào chín.",
+      "root": "Điểm khởi đầu",
+      "context": "Không thuộc hệ miễn dịch",
+      "site": {
+        "marrow": "tuỷ xương",
+        "thymus": "tuyến ức",
+        "tissue": "trong mô",
+        "activation": "khi gặp kháng nguyên"
+      },
+      "gridTitle": "Thẻ từng tế bào",
+      "gridIntro": "Lọc theo lớp phòng thủ, theo dòng, hoặc theo nơi sống.",
+      "filterBranch": "Lớp",
+      "filterLineage": "Dòng",
+      "filterWhere": "Đếm được",
+      "all": "Tất cả",
+      "whereBlood": "Trong máu",
+      "whereTissue": "Chủ yếu trong mô",
+      "count": "{n} / {total} tế bào"
+    },
+    "memory": {
+      "title": "Vì sao lần thứ hai thường không ốm?",
+      "intro": "Sau lần đầu gặp một mầm bệnh, cơ thể giữ lại tế bào nhớ. Lần sau gặp lại, chúng nhận ra ngay và làm ra kháng thể nhanh hơn, nhiều hơn, thường trước khi mầm bệnh kịp gây triệu chứng. Vaccine dựa đúng vào điều này.",
+      "predictTitle": "Đoán trước đã",
+      "labTitle": "Lần 1, lần 2",
+      "labIntro": "Chọn lần đầu là nhiễm bệnh, tiêm vaccine, hay chưa từng gặp. Lần hai luôn là nhiễm đúng mầm bệnh đó. Kéo thanh để đổi khoảng cách giữa hai lần.",
+      "firstLabel": "Lần đầu",
+      "first": {
+        "infection": "Nhiễm bệnh",
+        "vaccine": "Tiêm vaccine",
+        "none": "Chưa từng gặp"
+      },
+      "kind": {
+        "infection": "nhiễm bệnh",
+        "vaccine": "tiêm vaccine"
+      },
+      "gapLabel": "Lần hai sau",
+      "gap": {
+        "m2": "2 tháng",
+        "m6": "6 tháng",
+        "y1": "1 năm",
+        "y5": "5 năm",
+        "y20": "20 năm"
+      },
+      "summary": {
+        "none": "Chưa gặp mầm bệnh này, nên chưa có kháng thể hay tế bào nhớ.",
+        "vaccine": "Vaccine không chứa mầm bệnh nhân lên được, nên không ốm. Hệ miễn dịch vẫn đáp ứng như lần đầu và giữ lại tế bào nhớ.",
+        "sick": "Có triệu chứng khoảng {days} ngày; mầm bệnh bị dọn sạch sau khoảng {cleared} ngày.",
+        "fine": "Mầm bệnh bị chặn trước khi vượt ngưỡng triệu chứng: không ốm, sạch sau khoảng {cleared} ngày."
+      },
+      "atSecond": "Lúc gặp lần hai ({gap} sau), IgG còn lại khoảng {igg} đơn vị. Kể cả khi con số này nhỏ, tế bào nhớ vẫn làm ra kháng thể rất nhanh.",
+      "chart": {
+        "aria": "Đồ thị lượng kháng thể IgM, IgG và lượng mầm bệnh trong 45 ngày sau lần gặp thứ nhất và thứ hai",
+        "legend": "Chú thích",
+        "germ": "Mầm bệnh",
+        "symptom": "Ngưỡng có triệu chứng",
+        "antibody": "Kháng thể (tương đối)",
+        "germAxis": "Mầm bệnh (thang log)",
+        "panel": "Lần {n}",
+        "empty": "Chưa từng gặp",
+        "noReplication": "Không có mầm bệnh nhân lên",
+        "day": "ngày {d}",
+        "hint": "Rê chuột lên đồ thị để đọc từng ngày.",
+        "readout": "Lần {n}, ngày {day}: IgM {igm} · IgG {igg} · mầm bệnh {germ}",
+        "noGerm": "không có",
+        "note": "Minh hoạ định tính: hình dạng đường cong theo giáo trình (lần 1 chậm và thấp, IgM trước IgG; lần 2 nhanh, cao gấp nhiều lần, chủ yếu IgG), con số chỉ là đơn vị tương đối. Kháng thể ở đây đại diện cho cả đáp ứng thu được, gồm cả tế bào T."
+      },
+      "table": {
+        "show": "Xem dạng bảng",
+        "day": "Ngày"
+      },
+      "q": {
+        "second": {
+          "q": "Gặp lại đúng mầm bệnh cũ, vì sao bạn thường không ốm?",
+          "a": "Mầm bệnh lần hai yếu hơn",
+          "b": "Tế bào nhớ nhận ra ngay, kháng thể lên trước khi mầm bệnh kịp nhân lên",
+          "c": "Kháng thể từ lần một vẫn còn nguyên",
+          "answer": "b",
+          "explain": "Lần đầu, hệ miễn dịch mất khoảng một tuần để tìm ra đúng tế bào B, T khớp với mầm bệnh. Lần sau, tế bào nhớ đã có sẵn với số lượng lớn, nên chỉ trong vài ngày đã có lượng kháng thể gấp nhiều lần."
+        },
+        "fade": {
+          "q": "Vài năm sau khi tiêm, xét nghiệm thấy kháng thể đã giảm nhiều. Như vậy là hết miễn dịch?",
+          "a": "Đúng, kháng thể thấp là hết bảo vệ",
+          "b": "Chưa chắc: tế bào nhớ vẫn còn và làm ra kháng thể nhanh khi gặp lại",
+          "c": "Kháng thể không liên quan gì tới miễn dịch",
+          "answer": "b",
+          "explain": "Kháng thể trong máu giảm dần là bình thường. Trí nhớ nằm ở tế bào B và T nhớ, có loại sống hàng chục năm. Dù vậy, với một số bệnh trí nhớ vẫn phai dần, nên có vaccine cần mũi nhắc lại."
+        }
+      }
+    },
+    "vaccine": {
+      "title": "Vaccine dạy hệ miễn dịch thế nào",
+      "intro": "Mọi vaccine đều làm cùng một việc: cho hệ miễn dịch thấy \"mặt\" của mầm bệnh mà không phải mắc bệnh thật, để nó tạo ra tế bào nhớ. Khác nhau ở chỗ đưa cái gì vào.",
+      "inside": "Bên trong",
+      "teaches": "Hệ miễn dịch học được",
+      "examples": "Ví dụ",
+      "inactivated": {
+        "name": "Bất hoạt",
+        "inside": "Mầm bệnh đã bị giết, không nhân lên được.",
+        "teaches": "Nhận mặt toàn bộ mầm bệnh. Thường cần vài mũi để trí nhớ đủ mạnh.",
+        "examples": "Bại liệt dạng tiêm, viêm gan A, dại, phần lớn vaccine cúm"
+      },
+      "live": {
+        "name": "Sống giảm độc lực",
+        "inside": "Mầm bệnh sống đã bị làm yếu, chỉ nhân lên rất ít.",
+        "teaches": "Gần giống nhiễm thật nhất, nên thường cho miễn dịch mạnh và lâu. Vì vậy không dùng cho một số người có hệ miễn dịch rất yếu.",
+        "examples": "Sởi, quai bị, rubella, thuỷ đậu, lao (BCG), rotavirus"
+      },
+      "subunit": {
+        "name": "Tiểu đơn vị",
+        "inside": "Chỉ một mảnh của mầm bệnh, như một protein hay lớp đường bọc ngoài.",
+        "teaches": "Nhận đúng mảnh quan trọng nhất. Không thể gây bệnh vì không có mầm bệnh.",
+        "examples": "Viêm gan B, HPV, ho gà, phế cầu, Hib"
+      },
+      "toxoid": {
+        "name": "Giải độc tố",
+        "inside": "Độc tố của vi khuẩn đã bị làm mất độc.",
+        "teaches": "Nhận ra và trung hoà độc tố, chính thứ gây bệnh, thay vì bản thân vi khuẩn.",
+        "examples": "Uốn ván, bạch hầu"
+      },
+      "mrna": {
+        "name": "mRNA",
+        "inside": "Bản hướng dẫn (mRNA) để tế bào tự làm một protein của mầm bệnh trong thời gian ngắn. mRNA bị phân huỷ sau vài ngày và không đi vào nhân tế bào.",
+        "teaches": "Nhận protein đó, giống như với vaccine tiểu đơn vị.",
+        "examples": "COVID-19 (dùng rộng rãi từ cuối năm 2020)"
+      },
+      "vector": {
+        "name": "Vector virus",
+        "inside": "Một virus khác, vô hại, chở gen của mầm bệnh vào tế bào.",
+        "teaches": "Tế bào làm ra protein của mầm bệnh, và hệ miễn dịch học nhận protein đó.",
+        "examples": "Ebola, một số vaccine COVID-19"
+      },
+      "note": "Phần này chỉ giải thích cơ chế, không nói nên tiêm gì hay khi nào. Lịch tiêm theo hướng dẫn của cơ quan y tế và nhân viên y tế."
+    },
+    "antibody": {
+      "title": "Kháng thể: chiếc chìa riêng cho từng ổ khoá",
+      "intro": "Kháng thể là một phân tử protein hình chữ Y, rộng chỉ khoảng 10–15 nanomet. Hai đầu chữ Y bám vào đúng một chi tiết trên mầm bệnh; phần đuôi báo cho các tế bào khác đến xử lý. Cơ thể bạn có thể làm ra hàng tỉ loại kháng thể khác nhau, dù chỉ có vài trăm đoạn gen dành cho chúng.",
+      "structureTitle": "Hình dạng thật của một kháng thể",
+      "structureIntro": "Đây là cấu trúc đo bằng tinh thể học tia X của một kháng thể IgG người. Kéo để xoay, cuộn để phóng to; bấm vào một vùng trên mô hình hoặc trên sơ đồ để làm nổi vùng đó.",
+      "modelAria": "Mô hình 3D của kháng thể IgG1 người (PDB 1HZH), dạng ruy băng, tô màu theo lựa chọn",
+      "loading": "Đang tải mô hình 3D…",
+      "loadFailed": "Không tải được mô hình 3D. Sơ đồ bên cạnh vẫn dùng được.",
+      "spin": "Tự xoay",
+      "glycans": "Chuỗi đường",
+      "modelHint": "Kéo để xoay · cuộn để phóng to",
+      "colorBy": "Tô theo",
+      "mode": {
+        "part": "Phần",
+        "chain": "Chuỗi",
+        "region": "Vùng"
+      },
+      "legend": "Chú thích màu",
+      "key": {
+        "heavy": "Chuỗi nặng (2)",
+        "light": "Chuỗi nhẹ (2)",
+        "variable": "Vùng biến đổi",
+        "constant": "Vùng hằng định",
+        "fab": "Fab: hai cánh tay bắt kháng nguyên",
+        "hinge": "Bản lề",
+        "fc": "Fc: phần đuôi",
+        "glycan": "Chuỗi đường"
+      },
+      "diagramAria": "Sơ đồ chữ Y của kháng thể; mỗi khối là một vùng, bấm để chọn",
+      "bindingSite": "vị trí gắn",
+      "hingeLabel": "bản lề",
+      "domain": {
+        "VH": "Vùng biến đổi chuỗi nặng (VH)",
+        "CH1": "Vùng hằng định 1 chuỗi nặng (CH1)",
+        "hinge": "Bản lề",
+        "CH2": "Vùng hằng định 2 (CH2)",
+        "CH3": "Vùng hằng định 3 (CH3)",
+        "VL": "Vùng biến đổi chuỗi nhẹ (VL)",
+        "CL": "Vùng hằng định chuỗi nhẹ (CL)"
+      },
+      "domainInfo": {
+        "VH": "Đầu mút của chuỗi nặng. Cùng với VL, nó tạo thành chỗ lõm vừa khít với một chi tiết trên kháng nguyên. Mỗi tế bào B có một VH khác nhau.",
+        "CH1": "Nối vùng biến đổi với bản lề và giữ chuỗi nhẹ bám vào chuỗi nặng. Giống nhau ở mọi IgG.",
+        "hinge": "Một đoạn ngắn, mềm, có cầu nối lưu huỳnh giữa hai chuỗi nặng. Nhờ nó hai cánh tay mở rộng hay khép lại được để bắt hai kháng nguyên ở khoảng cách khác nhau.",
+        "CH2": "Phần trên của đuôi. Mang một chuỗi đường, và là chỗ protein bổ thể bám vào để chọc thủng vi khuẩn.",
+        "CH3": "Phần cuối của đuôi. Cùng với CH2, nó là chỗ đại thực bào và bạch cầu trung tính nhận ra: \"thứ này đã bị đánh dấu, hãy nuốt nó\".",
+        "VL": "Đầu mút của chuỗi nhẹ, cùng VH tạo ra vị trí gắn kháng nguyên.",
+        "CL": "Phần hằng định của chuỗi nhẹ, bám vào CH1."
+      },
+      "modeInfo": {
+        "part": "Hai cánh tay Fab bắt kháng nguyên; phần đuôi Fc làm \"tín hiệu\" cho các tế bào và protein khác; bản lề ở giữa cho cánh tay cử động.",
+        "chain": "Kháng thể gồm bốn chuỗi protein: hai chuỗi nặng dài và hai chuỗi nhẹ ngắn, giữ với nhau bằng cầu nối lưu huỳnh.",
+        "region": "Chỉ phần đầu mút của mỗi cánh tay là thay đổi giữa các kháng thể; phần còn lại gần như giống hệt nhau. Vì vậy cơ thể chỉ cần \"chế\" đầu mút."
+      },
+      "structureNote": "Cấu trúc PDB 1HZH (Saphire et al. 2001): kháng thể b12 của người, nhận ra virus HIV. Mô hình chỉ giữ khung xương protein và chuỗi đường để tải nhanh. Dữ liệu PDB thuộc phạm vi công cộng (CC0).",
+      "predictTitle": "Đoán trước đã",
+      "q": {
+        "genes": {
+          "q": "Để làm ra hàng tỉ loại kháng thể khác nhau, cơ thể cần bao nhiêu gen?",
+          "a": "Hàng tỉ gen, mỗi gen một kháng thể",
+          "b": "Vài trăm đoạn gen, ghép ngẫu nhiên với nhau",
+          "c": "Một gen duy nhất, kháng thể tự đổi hình",
+          "answer": "b",
+          "explain": "Cả bộ gen người chỉ có khoảng 20 000 gen làm protein. Mỗi tế bào B tự ghép một đoạn V, một đoạn D và một đoạn J thành gen chuỗi nặng, cộng thêm sai lệch ngẫu nhiên ở chỗ nối. Thử ở phần V(D)J bên dưới."
+        },
+        "selection": {
+          "q": "Gặp một mầm bệnh chưa từng thấy, cơ thể làm ra kháng thể vừa với nó bằng cách nào?",
+          "a": "Đo hình dạng mầm bệnh rồi đúc kháng thể vừa khít",
+          "b": "Tìm trong số tế bào B có sẵn cái nào tình cờ khớp, rồi cho nó nhân lên",
+          "c": "Mọi tế bào B cùng đổi sang làm kháng thể mới",
+          "answer": "b",
+          "explain": "Kháng thể không được \"thiết kế\" theo mầm bệnh. Cơ thể đã làm sẵn hàng tỉ tế bào B, mỗi cái một kiểu thụ thể. Mầm bệnh chỉ chọn ra vài cái khớp; đó là thuyết chọn lọc dòng, Burnet đề xuất năm 1957."
+        }
+      },
+      "clonalTitle": "Khoá và chìa: chọn lọc dòng",
+      "clonalIntro": "Mỗi tế bào B mang trên bề mặt một kiểu thụ thể (chính là kháng thể của nó). Chọn một kháng nguyên, xem những tế bào nào tình cờ khớp, rồi kéo thanh thời gian để xem dòng tế bào đó nhân lên.",
+      "clonal": {
+        "title": "Chọn lọc dòng",
+        "step1": "1 · Chọn kháng nguyên",
+        "antigen": "Kháng nguyên {n}",
+        "step2": "2 · Tìm tế bào B khớp",
+        "gridAria": "{total} tế bào B, mỗi tế bào một kiểu thụ thể",
+        "gridAriaMatch": "{total} tế bào B; {n} tế bào khớp với kháng nguyên được làm nổi",
+        "found": "Chỉ {n} trong {total} tế bào B khớp. Trong cơ thể thật, tỉ lệ còn nhỏ hơn rất nhiều: khoảng một trên hàng chục nghìn tới một trên một triệu.",
+        "pickFirst": "Chọn một kháng nguyên để bắt đầu.",
+        "compareEmpty": "Chọn kháng nguyên để xem nó khớp với thụ thể thế nào.",
+        "compareAria": "Kháng nguyên đặt lên hai thụ thể: một khớp khít, một không khớp",
+        "fit": "Khớp",
+        "noFit": "Không khớp",
+        "fitNote": "Thụ thể khớp có chỗ lõm đúng bằng chỗ nhô của kháng nguyên. Chỉ khi khớp, tế bào B mới được đánh thức.",
+        "step3": "3 · Nhân dòng",
+        "day": "ngày {d}",
+        "cloneAria": "Dòng tế bào B đã nhân lên: {n} tế bào",
+        "cloneSize": "Số tế bào cùng dòng",
+        "plasma": "Tương bào (làm kháng thể)",
+        "memory": "Tế bào nhớ",
+        "perDot": "Mỗi chấm ≈ {n} tế bào",
+        "lag": "Ngày đầu: tế bào B khớp được đánh thức, cần thêm tín hiệu từ tế bào T hỗ trợ rồi mới bắt đầu phân chia.",
+        "expanded": "Từ {from} tế bào khớp, sau vài ngày đã có khoảng {n} tế bào cùng dòng. Phần lớn thành tương bào xả kháng thể; một phần nhỏ ở lại làm tế bào nhớ.",
+        "note": "Mô hình đồ chơi: thật ra mặt khớp là hình dạng 3D và lực hút giữa các nguyên tử, có hàng tỉ kiểu chứ không phải 27; tốc độ phân chia (khoảng hai lần mỗi ngày) là giá trị gần đúng."
+      },
+      "vdjTitle": "Ghép gen V(D)J: vài trăm đoạn, hàng tỉ kháng thể",
+      "vdjIntro": "Trong tuỷ xương, mỗi tế bào B non chọn ngẫu nhiên một đoạn V, một đoạn D và một đoạn J rồi cắt bỏ phần ở giữa để có gen chuỗi nặng; chuỗi nhẹ làm tương tự với V và J. Bấm để ghép một tế bào B.",
+      "vdj": {
+        "title": "Ghép gen V(D)J",
+        "heavy": "Chuỗi nặng (nhiễm sắc thể 14)",
+        "light": "Chuỗi nhẹ {locus}",
+        "locus": {
+          "kappa": "kappa (nhiễm sắc thể 2)",
+          "lambda": "lambda (nhiễm sắc thể 22)"
+        },
+        "build": "Ghép một tế bào B",
+        "again": "Ghép tế bào khác",
+        "count": "Đã ghép {n} tế bào B, mỗi cái gần như chắc chắn khác nhau.",
+        "hint": "Mỗi vạch là một đoạn gen.",
+        "result": "Gen đã ghép",
+        "heavyShort": "Chuỗi nặng",
+        "lightShort": "Chuỗi nhẹ",
+        "junctionNote": "Các vạch xám ở chỗ nối là vài nucleotide được thêm hoặc bớt ngẫu nhiên khi ghép, tạo thêm rất nhiều khác biệt.",
+        "mathTitle": "Đếm số khả năng",
+        "heavyCombos": "Chuỗi nặng: V × D × J",
+        "lightCombos": "Chuỗi nhẹ: kappa + lambda",
+        "pairs": "Ghép cặp nặng với nhẹ",
+        "million": "triệu",
+        "withJunction": "Tính cả chỗ nối ngẫu nhiên",
+        "withJunctionText": "kháng thể khả dĩ, nhiều hơn số tế bào B bạn có cùng lúc (cỡ vài tỉ đến chục tỉ).",
+        "genes": "Tất cả chỉ từ khoảng {n} đoạn gen.",
+        "note": "Số đoạn gen là giá trị điển hình ở người (khác nhau giữa người với người và giữa các tài liệu). Phát hiện của Susumu Tonegawa năm 1976, giải Nobel Sinh lý học hoặc Y học 1987."
+      },
+      "classesTitle": "Năm lớp kháng thể",
+      "classesIntro": "Cùng một đầu bắt kháng nguyên có thể gắn với các phần đuôi khác nhau. Đuôi quyết định kháng thể đi đâu và làm gì.",
+      "classes": {
+        "shape": {
+          "1": "Một chữ Y",
+          "2": "Hai chữ Y nối đuôi (khi tiết ra niêm mạc)",
+          "5": "Năm chữ Y ghép thành hình sao"
+        },
+        "where": "Ở đâu",
+        "share": "Trong máu",
+        "tiny": "< 0,01%",
+        "halfLife": "Bán huỷ",
+        "days": "khoảng {n} ngày"
+      }
+    },
+    "herd": {
+      "title": "Miễn dịch cộng đồng: khi đủ nhiều người được bảo vệ",
+      "intro": "Một bệnh lây lan được là nhờ mỗi người bệnh tìm được người mới để lây. Khi đủ nhiều người xung quanh đã miễn dịch, mầm bệnh hết đường đi, và cả những người chưa tiêm cũng được che chắn.",
+      "labTitle": "Một cộng đồng 400 người",
+      "labIntro": "Chọn một bệnh và tỉ lệ người đã tiêm, rồi bấm Chạy. Ba người mang mầm bệnh từ nơi khác tới; mỗi ô là một người.",
+      "disease": "Bệnh",
+      "presetNote": "R0 thường được trích: {range}. {note}.",
+      "r0Hint": "Trong cộng đồng chưa ai miễn dịch, mỗi người bệnh lây cho trung bình {r0} người.",
+      "coverage": "Đã tiêm",
+      "aboveThreshold": "Trên ngưỡng miễn dịch cộng đồng (≈ {pct}%): dịch khó lan.",
+      "belowThreshold": "Dưới ngưỡng miễn dịch cộng đồng (≈ {pct}%): dịch còn lan được.",
+      "noThreshold": "R0 dưới 1: mỗi người lây cho chưa tới một người, dịch tự tắt.",
+      "gridAria": "Ngày {day}: {s} người chưa miễn dịch, {v} đã tiêm, {i} đang mắc, {r} đã khỏi",
+      "play": "Chạy",
+      "pause": "Dừng",
+      "replay": "Chạy lại",
+      "skip": "Tới cuối",
+      "reset": "Về ngày 0",
+      "reseed": "Ngẫu nhiên khác",
+      "state": {
+        "S": "Chưa miễn dịch",
+        "V": "Đã tiêm",
+        "I": "Đang mắc",
+        "R": "Đã khỏi"
+      },
+      "dayLabel": "Ngày {day} / {days}",
+      "timelineAria": "Đồ thị số người đang mắc và tổng số người đã mắc theo ngày",
+      "now": "Đang mắc",
+      "total": "Tổng đã mắc",
+      "summary": "Đợt dịch kéo dài {days} ngày. {infected} trong {unvax} người chưa tiêm đã mắc bệnh; {spared} người chưa tiêm không bị lây nhờ những người xung quanh.",
+      "running": "Bấm Chạy để xem dịch lan theo từng ngày, hoặc Tới cuối để xem kết quả.",
+      "curve": {
+        "title": "Dịch lớn cỡ nào khi tiêm x%?",
+        "intro": "Trung bình của 12 lần chạy cho mỗi mức tiêm, với R0 đang chọn. Phần người chưa tiêm bị lây giảm vọt quanh ngưỡng chứ không giảm đều. Bấm vào đồ thị để chọn mức tiêm.",
+        "aria": "Đồ thị phần người chưa tiêm bị lây theo tỉ lệ đã tiêm, có vạch ngưỡng miễn dịch cộng đồng",
+        "threshold": "ngưỡng {pct}",
+        "readout": "Tiêm {coverage}: trung bình {share} người chưa tiêm bị lây"
+      },
+      "note": "Mô hình đơn giản: ai cũng có thể gặp ai, mỗi người lây trong 5 ngày, vaccine bảo vệ 100% và không phai. Thực tế vaccine không bảo vệ tuyệt đối và người ta tiếp xúc theo nhóm (gia đình, trường học), nên cần tỉ lệ tiêm cao hơn ngưỡng lý thuyết.",
+      "moreTitle": "Vì sao điều này quan trọng",
+      "more1": "Có những người không tiêm được hoặc tiêm mà không tạo được miễn dịch: em bé chưa đến tuổi tiêm, người đang điều trị ung thư, người có hệ miễn dịch rất yếu. Họ được bảo vệ chủ yếu nhờ những người xung quanh.",
+      "more2": "Ngưỡng 1 − 1/R0 cho thấy bệnh càng lây mạnh thì càng cần nhiều người miễn dịch: cúm mùa khoảng một phần tư, sởi hơn chín phần mười. Vì vậy khi tỉ lệ tiêm sởi giảm, sởi là bệnh quay lại sớm nhất.",
+      "q": {
+        "measles": {
+          "q": "Sởi lây rất mạnh: một người bệnh lây cho khoảng 12–18 người. Cần bao nhiêu phần cộng đồng miễn dịch để chặn được dịch?",
+          "a": "Khoảng một nửa",
+          "b": "Khoảng ba phần tư",
+          "c": "Hơn chín phần mười",
+          "answer": "c",
+          "explain": "Dịch tắt khi mỗi người bệnh lây cho chưa tới một người. Với R0 = 15, cần chặn 14 trên 15 lần lây, tức 1 − 1/15 ≈ 93% người miễn dịch. Thử với sởi trong mô phỏng bên dưới."
+        }
+      }
+    },
+    "blood": {
+      "title": "Nhóm máu: vì sao không truyền máu tuỳ ý được?",
+      "intro": "Hồng cầu của bạn mang trên bề mặt một số kháng nguyên (A, B, Rh). Huyết tương của bạn lại có sẵn kháng thể chống những kháng nguyên mình không có. Truyền nhầm nhóm thì kháng thể của người nhận bám vào hồng cầu người cho và làm chúng vón lại.",
+      "labTitle": "Thử truyền máu",
+      "labIntro": "Chọn nhóm máu của người cho (hồng cầu) và người nhận. Xem kháng thể trong huyết tương người nhận có nhận ra hồng cầu người cho không.",
+      "donor": "Người cho (hồng cầu)",
+      "recipient": "Người nhận",
+      "legend": "Chú thích",
+      "antigen": {
+        "A": "Kháng nguyên A",
+        "B": "Kháng nguyên B",
+        "D": "Kháng nguyên Rh (D)"
+      },
+      "antibodyKey": "Kháng thể (màu, dấu cho biết nó bám vào gì)",
+      "donorCells": "Hồng cầu người cho {type}",
+      "recipientPlasma": "Huyết tương người nhận {type}",
+      "mixed": "Khi truyền vào",
+      "noAntibodies": "Không có kháng thể chống A, B",
+      "sceneAria": {
+        "ok": "Hồng cầu người cho trôi tự do trong huyết tương người nhận: hợp",
+        "agglutinate": "Kháng thể người nhận bám vào hồng cầu người cho, kéo chúng vón thành cụm",
+        "sensitize": "Hồng cầu chưa vón ngay, nhưng người nhận Rh âm sẽ tạo kháng thể chống Rh"
+      },
+      "result": {
+        "ok": "{donor} → {recipient}: hợp",
+        "agglutinate": "{donor} → {recipient}: không hợp, hồng cầu bị vón",
+        "sensitize": "{donor} → {recipient}: nên tránh (lệch Rh)"
+      },
+      "carries": "Hồng cầu {donor} mang: {antigens}.",
+      "has": "Huyết tương {recipient} có sẵn: {antibodies}.",
+      "antigenShort": {
+        "A": "A",
+        "B": "B",
+        "D": "Rh"
+      },
+      "antiShort": {
+        "A": "chống A",
+        "B": "chống B"
+      },
+      "none": "không có",
+      "why": {
+        "ok": "Người nhận không có kháng thể nào nhận ra hồng cầu người cho, nên hồng cầu trôi tự do và làm việc bình thường.",
+        "agglutinate": "Kháng thể {clash} của người nhận bám vào hồng cầu người cho, mỗi kháng thể nối nhiều hồng cầu lại với nhau thành cụm, rồi hồng cầu bị phá vỡ. Đây là phản ứng truyền máu nguy hiểm.",
+        "sensitize": "Người Rh âm không có sẵn kháng thể chống Rh, nên lần đầu thường chưa vón ngay. Nhưng cơ thể sẽ học cách nhận ra Rh và tạo kháng thể; lần sau gặp lại thì phản ứng. Vì vậy người Rh âm được truyền máu Rh âm."
+      },
+      "tableTitle": "Bảng tương hợp hồng cầu",
+      "tableIntro": "Hàng là người nhận, cột là người cho. Bấm một ô để xem cặp đó ở trên.",
+      "tableCaption": "Tương hợp khi truyền hồng cầu: hàng là nhóm máu người nhận, cột là nhóm máu người cho",
+      "tableCorner": "Nhận ↓ / Cho →",
+      "cellAria": "Cho {donor}, nhận {recipient}: {result}",
+      "short": {
+        "ok": "Hợp",
+        "agglutinate": "Vón (không hợp)",
+        "sensitize": "Lệch Rh (nên tránh)"
+      },
+      "moreTitle": "Thêm một chút",
+      "more1": "Karl Landsteiner tìm ra các nhóm A, B, O năm 1901 (giải Nobel 1930). Kháng thể chống A, chống B hình thành từ nhỏ, có lẽ do gặp vi khuẩn đường ruột mang phân tử giống A và B, nên ai cũng có sẵn mà không cần từng được truyền máu.",
+      "more2": "Với huyết tương, quy tắc ngược lại: AB cho được huyết tương cho mọi nhóm vì không có kháng thể chống A, B. Trong thực tế, bệnh viện còn xét nghiệm chéo máu người cho với người nhận trước mỗi lần truyền, vì ngoài ABO và Rh còn nhiều nhóm kháng nguyên khác. Ở người Việt, Rh âm rất hiếm (dưới 0,1%).",
+      "q": {
+        "universal": {
+          "q": "Người nhóm máu nào nhận được hồng cầu của mọi nhóm?",
+          "a": "O−",
+          "b": "AB+",
+          "c": "A+",
+          "answer": "b",
+          "explain": "Hồng cầu AB+ có đủ A, B và Rh, nên huyết tương AB+ không có kháng thể chống A hay chống B: không có gì để \"tấn công\" hồng cầu người cho. Ngược lại, O− là người cho hồng cầu được cho mọi nhóm, vì hồng cầu không mang kháng nguyên nào trong ba loại."
+        }
+      }
+    },
+    "organs": {
+      "title": "Bản đồ cơ quan miễn dịch",
+      "mapAria": "Hình người với vị trí các cơ quan miễn dịch",
+      "cellsHere": "Tế bào hay gặp ở đây",
+      "kind": {
+        "primary": "Nơi sinh ra và huấn luyện",
+        "secondary": "Nơi gặp mầm bệnh",
+        "barrier": "Hàng rào"
+      },
+      "marrow": {
+        "name": "Tuỷ xương",
+        "text": "Nằm trong lòng xương ức, xương chậu và đầu các xương dài. Mọi tế bào máu, kể cả mọi loại bạch cầu, đều sinh ra ở đây từ tế bào gốc tạo máu. Tế bào B cũng trưởng thành ngay tại tuỷ.",
+        "fact": "Mỗi ngày tuỷ xương tạo ra hàng trăm tỉ tế bào máu mới."
+      },
+      "thymus": {
+        "name": "Tuyến ức",
+        "text": "Nằm sau xương ức, phía trên tim. Tế bào T non từ tuỷ xương tới đây để được sàng lọc: chỉ những tế bào nhận ra dấu hiệu của cơ thể mà không tấn công nó mới được ra ngoài.",
+        "fact": "Chỉ vài phần trăm tế bào T non qua được kỳ sàng lọc. Tuyến ức lớn nhất quanh tuổi dậy thì rồi teo dần, thay bằng mỡ."
+      },
+      "nodes": {
+        "name": "Hạch bạch huyết",
+        "text": "Vài trăm hạch nhỏ cỡ hạt đậu nằm dọc mạch bạch huyết, nhiều nhất ở cổ, nách, bẹn và bụng. Tế bào tua mang kháng nguyên từ mô về đây để trình cho tế bào T và B.",
+        "fact": "Hạch sưng đau khi bị nhiễm trùng là vì tế bào đang nhân lên bên trong."
+      },
+      "spleen": {
+        "name": "Lách",
+        "text": "Nằm bên trái bụng, dưới xương sườn. Lách lọc máu như hạch lọc bạch huyết: bắt vi khuẩn lẫn trong máu và dọn hồng cầu già.",
+        "fact": "Người đã cắt lách dễ bị nhiễm khuẩn máu nặng hơn, nên thường được tiêm thêm một số vaccine."
+      },
+      "tonsils": {
+        "name": "Amidan",
+        "text": "Hai khối mô bạch huyết hai bên họng, cùng với VA ở sau mũi. Chúng canh cửa đường ăn và đường thở, lấy mẫu những gì ta hít và nuốt vào.",
+        "fact": "Amidan sưng to khi viêm họng là vì đang làm việc."
+      },
+      "gut": {
+        "name": "Ruột",
+        "text": "Thành ruột có các đám mô bạch huyết (mảng Peyer) lấy mẫu những gì có trong lòng ruột. Ở đây hệ miễn dịch phải phân biệt hàng nghìn tỉ vi khuẩn có lợi với số ít mầm bệnh.",
+        "fact": "Mỗi ngày tương bào ở ruột tiết ra vài gam kháng thể IgA, nhiều hơn mọi loại kháng thể khác cộng lại."
+      },
+      "skin": {
+        "name": "Da và niêm mạc",
+        "text": "Hàng rào đầu tiên: lớp tế bào chết xếp chặt, mồ hôi hơi axit và vi khuẩn có lợi chiếm chỗ. Ngay dưới da có tế bào tua và tế bào mast canh gác.",
+        "fact": "Da người lớn rộng khoảng 1,5–2 m²."
+      }
+    },
+    "disorders": {
+      "title": "Khi hệ miễn dịch trục trặc",
+      "intro": "Hệ miễn dịch phải phản ứng đủ mạnh để dọn mầm bệnh, nhưng không được đụng tới thứ vô hại hay chính cơ thể. Lệch về phía nào cũng thành bệnh: dị ứng, tự miễn, suy giảm miễn dịch, hay phản ứng quá tay.",
+      "q": {
+        "allergy": {
+          "q": "Người dị ứng phấn hoa hắt hơi liên tục mỗi mùa xuân. Hệ miễn dịch của họ đang thế nào?",
+          "a": "Quá yếu, không chống nổi phấn hoa",
+          "b": "Phản ứng mạnh với một thứ vô hại",
+          "c": "Đang bị phấn hoa làm tổn thương",
+          "answer": "b",
+          "explain": "Phấn hoa không gây hại gì. Mọi triệu chứng đến từ chính phản ứng của hệ miễn dịch, nên thuốc chống dị ứng làm dịu phản ứng chứ không diệt phấn hoa."
+        }
+      },
+      "matrixTitle": "Nhắm vào gì, mạnh cỡ nào",
+      "matrixIntro": "Mỗi lần gặp một thứ lạ, hệ miễn dịch phải trả lời đúng hai câu: thứ này có hại không, và cần phản ứng mạnh tới đâu. Sai một trong hai là thành bệnh. Bấm từng ô để xem.",
+      "matrixAria": "Bảng kết quả theo đối tượng và mức phản ứng",
+      "matrixHint": "Mỗi hàng chỉ có một ô khoẻ mạnh: với mầm bệnh cần phản ứng vừa đủ; với thứ vô hại và với chính cơ thể thì không phản ứng mới đúng.",
+      "cellAria": "{target}, phản ứng {level}: {outcome}",
+      "targetHead": "Nhắm vào",
+      "levelHead": "Mức",
+      "target": {
+        "germ": "Mầm bệnh",
+        "harmless": "Thứ vô hại",
+        "self": "Chính cơ thể"
+      },
+      "level": {
+        "none": "Không có",
+        "moderate": "Vừa đủ",
+        "strong": "Rất mạnh"
+      },
+      "harmful": "Có hại",
+      "healthy": "Khoẻ mạnh",
+      "pairing": "Nhắm vào: {target}. Mức phản ứng: {level}.",
+      "cellsInvolved": "Tế bào liên quan",
+      "readMore": "Đọc thêm: {name}",
+      "healthyNote": "Không phản ứng không có nghĩa là không làm gì: dung nạp là việc chủ động, được tế bào T điều hoà giữ gìn hằng ngày.",
+      "outcome": {
+        "cleared": {
+          "name": "Dọn sạch mầm bệnh",
+          "text": "Phản ứng vừa đủ: viêm tại chỗ, có thể sốt vài ngày, mầm bệnh bị dọn sạch và để lại tế bào nhớ. Đây chính là việc của hệ miễn dịch."
+        },
+        "deficiency": {
+          "name": "Suy giảm miễn dịch",
+          "text": "Không đủ sức chống lại: mầm bệnh nhân lên mà không bị cản. Cả những vi khuẩn, nấm vốn vô hại với người khoẻ cũng gây bệnh, gọi là nhiễm trùng cơ hội."
+        },
+        "storm": {
+          "name": "Phản ứng quá tay",
+          "text": "Tín hiệu viêm (cytokine) tràn khắp cơ thể, mạch máu rò rỉ, huyết áp tụt, nhiều cơ quan bị tổn thương. Lúc này chính phản ứng gây hại nhiều hơn mầm bệnh."
+        },
+        "tolerance": {
+          "name": "Dung nạp",
+          "text": "Phấn hoa, thức ăn, vi khuẩn có lợi trong ruột được bỏ qua. Không phản ứng là đúng."
+        },
+        "allergy": {
+          "name": "Dị ứng",
+          "text": "Phản ứng nhầm với thứ vô hại: hắt hơi, ngứa mắt, nổi mề đay, khò khè. Phấn hoa không gây hại gì; mọi triệu chứng là do chính phản ứng."
+        },
+        "anaphylaxis": {
+          "name": "Sốc phản vệ",
+          "text": "Dị ứng dữ dội toàn thân: sưng họng, khó thở, tụt huyết áp chỉ trong vài phút. Cần cấp cứu ngay bằng tiêm adrenaline."
+        },
+        "self-tolerance": {
+          "name": "Dung nạp bản thân",
+          "text": "Tế bào T có thể tấn công cơ thể phần lớn đã bị loại ở tuyến ức; tế bào T điều hoà giữ số còn lại trong vòng kiểm soát."
+        },
+        "autoimmunity": {
+          "name": "Tự miễn",
+          "text": "Kháng thể hoặc tế bào T nhắm vào một mô của chính mình, như tế bào tiết insulin, khớp hay vỏ bọc dây thần kinh. Bệnh thường kéo dài suốt đời."
+        }
+      },
+      "allergyTitle": "Dị ứng: báo động nhầm",
+      "allergyIntro": "Vì sao lần đầu ăn tôm không sao mà lần sau lại nổi mẩn? Dị ứng cần hai lần gặp.",
+      "allergySteps": {
+        "title": "Ba bước của dị ứng",
+        "stepsAria": "Các bước",
+        "prev": "Trước",
+        "next": "Tiếp",
+        "first": {
+          "short": "Lần gặp đầu",
+          "title": "Lần đầu gặp phấn hoa",
+          "text": "Ở người dễ dị ứng, tế bào B nhầm phấn hoa là kẻ xâm nhập và tạo ra một loại kháng thể riêng: IgE.",
+          "feel": "Lúc này chưa có triệu chứng gì. Cơ thể đã mẫn cảm mà không hề biết."
+        },
+        "arm": {
+          "short": "IgE chờ sẵn",
+          "title": "IgE bám lên tế bào mast",
+          "text": "IgE gắn lên bề mặt tế bào mast nằm ở da, mũi, phổi và ruột. Tế bào mast chứa đầy hạt histamine, như một quả mìn đã gài.",
+          "feel": "Vẫn chưa có triệu chứng. IgE có thể nằm chờ trên tế bào mast nhiều tháng."
+        },
+        "again": {
+          "short": "Lần gặp sau",
+          "title": "Lần sau: tế bào mast xả histamine",
+          "text": "Khi phấn hoa quay lại, nó bám cùng lúc vào hai IgE cạnh nhau. Tín hiệu đó làm tế bào mast xả histamine chỉ trong vài phút: mạch máu giãn và rò, cơ trơn co lại, dây thần kinh bị kích thích.",
+          "feel": "Đây là lúc hắt hơi, chảy nước mũi, ngứa mắt, nổi mề đay. Thuốc kháng histamine chặn đúng bước này."
+        }
+      },
+      "hivTitle": "HIV: khi tế bào chỉ huy bị tấn công",
+      "hivIntro": "HIV xâm nhập và giết chính tế bào T hỗ trợ (CD4), loại tế bào điều phối cả tế bào B lẫn tế bào T độc. Người khoẻ có 500–1.500 tế bào CD4 trong mỗi microlit máu. Chọn năm bắt đầu uống thuốc để xem diễn biến thay đổi thế nào.",
+      "hiv": {
+        "title": "Số tế bào CD4 sau khi nhiễm HIV",
+        "untreated": "Không điều trị",
+        "treated": "Có thuốc kháng virus",
+        "startAt": "Bắt đầu thuốc ở năm {y}",
+        "chartAria": "Đồ thị số tế bào CD4 trong mỗi microlit máu theo số năm sau khi nhiễm HIV",
+        "normalZone": "Mức bình thường",
+        "aidsZone": "Dưới 200: AIDS",
+        "yearsAxis": "{n} năm",
+        "artMark": "Bắt đầu thuốc",
+        "legend": "Chú thích",
+        "readout": "Năm {y}: {n} tế bào/µL",
+        "readoutHint": "Rê chuột trên đồ thị để đọc số.",
+        "summaryUntreated": "Không điều trị, số CD4 tụt nhanh trong vài tuần đầu, hồi lại một phần, rồi giảm dần qua nhiều năm không triệu chứng. Khoảng năm thứ {y}, số CD4 xuống dưới 200: đó là AIDS, khi các nhiễm trùng cơ hội trở nên nguy hiểm.",
+        "summaryEarly": "Bắt đầu thuốc ở năm {y}: virus bị kìm lại, số CD4 hồi phục và không bao giờ xuống tới ngưỡng AIDS. Người được điều trị sớm có tuổi thọ gần như người không nhiễm.",
+        "summaryLate": "Bắt đầu thuốc muộn, ở năm {y}: số CD4 đã xuống dưới 200 từ năm {aids}, nhưng thuốc vẫn giúp hồi lại trên ngưỡng vào khoảng năm {back}. Điều trị càng sớm càng tốt.",
+        "note": "Đường cong minh hoạ theo diễn biến điển hình; mỗi người một khác. Thuốc không loại hết HIV nên phải uống suốt đời. Khi virus bị kìm tới mức không phát hiện được thì không lây qua quan hệ tình dục."
+      },
+      "familiesTitle": "Bốn nhóm trục trặc",
+      "familiesIntro": "Mỗi nhóm ứng với một kiểu sai trong bảng ở trên. Đây là kiến thức phổ thông, không dùng để tự chẩn đoán.",
+      "examplesTitle": "Ví dụ",
+      "treatTitle": "Điều trị",
+      "allergy": {
+        "title": "Dị ứng",
+        "what": "Phản ứng quá mức với thứ vô hại như phấn hoa, mạt bụi, lông thú, thức ăn hay nọc côn trùng. Kháng thể IgE và tế bào mast là nhân vật chính.",
+        "treat": "Tránh tác nhân; thuốc kháng histamine, corticoid xịt mũi; liệu pháp giải mẫn cảm (cho tiếp xúc liều nhỏ tăng dần để cơ thể quen). Sốc phản vệ cần tiêm adrenaline ngay.",
+        "examples": {
+          "hayFever": "Viêm mũi dị ứng: hắt hơi, ngạt mũi theo mùa phấn hoa hoặc do mạt bụi nhà.",
+          "food": "Dị ứng thức ăn: hay gặp với đậu phộng, tôm cua, sữa bò, trứng.",
+          "asthma": "Hen suyễn dị ứng: đường thở co thắt và tiết nhầy khi gặp tác nhân.",
+          "anaphylaxis": "Sốc phản vệ: phản ứng toàn thân trong vài phút, có thể tử vong nếu không cấp cứu."
+        }
+      },
+      "autoimmunity": {
+        "title": "Tự miễn",
+        "what": "Hệ miễn dịch nhận nhầm một phần của cơ thể là kẻ lạ. Có hơn 80 bệnh tự miễn; phần lớn người bệnh là nữ.",
+        "treat": "Thuốc ức chế hoặc điều chỉnh miễn dịch, corticoid, thuốc sinh học chặn một tín hiệu viêm cụ thể; bù lại thứ bị mất, như tiêm insulin cho đái tháo đường type 1.",
+        "examples": {
+          "type1": "Đái tháo đường type 1: tế bào T độc phá huỷ tế bào beta tiết insulin ở tuỵ.",
+          "rheumatoid": "Viêm khớp dạng thấp: màng khớp bị viêm kéo dài, sưng đau rồi biến dạng khớp.",
+          "lupus": "Lupus ban đỏ hệ thống: kháng thể chống lại chính nhân tế bào, ảnh hưởng da, khớp, thận.",
+          "ms": "Đa xơ cứng: lớp vỏ myelin bọc dây thần kinh ở não và tuỷ sống bị tấn công."
+        }
+      },
+      "deficiency": {
+        "title": "Suy giảm miễn dịch",
+        "what": "Một phần hệ miễn dịch thiếu hoặc yếu, có thể do bẩm sinh hay mắc phải. Người bệnh dễ nhiễm trùng, nhiễm lâu khỏi và nhiễm cả những thứ người khoẻ không sao.",
+        "treat": "Tuỳ nguyên nhân: thuốc kháng virus cho HIV, ghép tuỷ hoặc liệu pháp gen cho thể bẩm sinh nặng, truyền kháng thể (globulin miễn dịch), phòng và chữa sớm nhiễm trùng.",
+        "examples": {
+          "hiv": "HIV/AIDS: virus giết tế bào T hỗ trợ CD4 (xem đồ thị ở trên).",
+          "scid": "Suy giảm miễn dịch kết hợp nặng (SCID): trẻ sinh ra gần như không có tế bào T và B, từng được gọi là bệnh em bé trong bong bóng.",
+          "drugs": "Do thuốc: hoá trị ung thư, thuốc chống thải ghép làm giảm bạch cầu hoặc kìm tế bào T.",
+          "age": "Tuổi già và suy dinh dưỡng: hệ miễn dịch phản ứng chậm và yếu hơn."
+        }
+      },
+      "storm": {
+        "title": "Phản ứng quá tay",
+        "what": "Phản ứng với mầm bệnh thật nhưng mất kiểm soát: tín hiệu viêm lan khắp cơ thể và chính nó làm hỏng các cơ quan.",
+        "treat": "Cấp cứu: kháng sinh sớm, truyền dịch, hỗ trợ tim, phổi, thận. Một số thuốc chặn tín hiệu viêm hoặc corticoid giúp làm dịu phản ứng.",
+        "examples": {
+          "sepsis": "Nhiễm khuẩn huyết (sepsis): phản ứng mất điều hoà với nhiễm trùng làm suy nhiều cơ quan, là một trong những nguyên nhân tử vong hàng đầu ở bệnh viện.",
+          "cytokine": "Bão cytokine: gặp trong một số ca cúm nặng, COVID-19 nặng và sau một số liệu pháp miễn dịch chữa ung thư."
+        }
+      }
+    },
+    "myths": {
+      "title": "Hiểu lầm hay sự thật?",
+      "intro": "12 câu hay nghe về hệ miễn dịch và vaccine. Đoán trước câu nào đúng, rồi lật thẻ để xem giải thích và nguồn.",
+      "cardsAria": "Thẻ hiểu lầm hay sự thật",
+      "guessAria": "Câu này là sự thật hay hiểu lầm?",
+      "fact": "Sự thật",
+      "myth": "Hiểu lầm",
+      "isFact": "Sự thật",
+      "isMyth": "Hiểu lầm",
+      "youRight": "Bạn đoán đúng.",
+      "youWrong": "Bạn đoán chưa đúng.",
+      "scoreEmpty": "Chưa đoán câu nào trong {total} câu.",
+      "score": "Đã đoán {done}/{total} câu, đúng {right}.",
+      "scoreDone": "Xong cả {total} câu: bạn đoán đúng {right}.",
+      "reset": "Làm lại",
+      "moreTitle": "Tự kiểm tra một tin đồn",
+      "more1": "Vài câu hỏi giúp lọc tin sức khoẻ: ai nói, dựa trên nghiên cứu nào, nghiên cứu có bao nhiêu người, các tổ chức y tế lớn nói gì? Một câu chuyện cá nhân hay một bài báo đơn lẻ chưa đủ để kết luận.",
+      "more2": "Một hiểu lầm nghe hợp lý thường vì nó có một phần sự thật: sốt đúng là khó chịu, vaccine đúng là có tác dụng phụ. Câu hỏi đúng là so sánh: rủi ro của việc làm so với rủi ro của việc không làm.",
+      "items": {
+        "antibiotics": {
+          "claim": "Uống kháng sinh giúp mau khỏi cảm cúm.",
+          "explain": "Cảm và cúm do virus, còn kháng sinh chỉ diệt vi khuẩn. Dùng kháng sinh khi không cần còn giúp vi khuẩn kháng thuốc lan rộng, mà WHO coi là một trong những mối đe doạ lớn nhất với sức khoẻ toàn cầu."
+        },
+        "fever": {
+          "claim": "Sốt là một phần của cuộc chiến chống nhiễm trùng.",
+          "explain": "Thân nhiệt cao làm nhiều mầm bệnh nhân lên chậm hơn và giúp bạch cầu hoạt động mạnh hơn. Vẫn nên hạ sốt khi quá mệt; sốt rất cao, sốt ở trẻ nhỏ hoặc sốt kéo dài cần đi khám."
+        },
+        "autism": {
+          "claim": "Vaccine gây tự kỷ.",
+          "explain": "Bài báo năm 1998 khơi lên tin đồn này đã bị tạp chí Lancet rút lại vì gian lận, tác giả bị tước giấy phép hành nghề. Một phân tích gộp trên hơn 1,2 triệu trẻ không thấy liên hệ nào giữa vaccine và tự kỷ."
+        },
+        "pus": {
+          "claim": "Mủ chủ yếu là xác bạch cầu.",
+          "explain": "Mủ gồm bạch cầu trung tính đã chết sau khi nuốt vi khuẩn, cùng mảnh mô và dịch. Có mủ nghĩa là ở đó vừa có một trận chiến."
+        },
+        "overload": {
+          "claim": "Tiêm nhiều vaccine một lúc làm quá tải hệ miễn dịch của trẻ.",
+          "explain": "Mỗi ngày trẻ gặp hàng nghìn kháng nguyên từ thức ăn, đồ chơi và vi khuẩn xung quanh. Cả lịch tiêm chủng chỉ chứa vài trăm kháng nguyên, một phần rất nhỏ so với khả năng đáp ứng của trẻ."
+        },
+        "memory": {
+          "claim": "Cơ thể có thể nhớ một mầm bệnh hàng chục năm.",
+          "explain": "Người tiêm vaccine đậu mùa từ hàng chục năm trước, có người tới 75 năm, vẫn còn kháng thể chống virus. Đó là nhờ tế bào nhớ và tương bào sống lâu trong tuỷ xương."
+        },
+        "naturalBetter": {
+          "claim": "Mắc bệnh tự nhiên để có miễn dịch thì tốt hơn tiêm vaccine.",
+          "explain": "Bệnh thật cũng để lại miễn dịch, nhưng phải trả giá: sởi có thể gây viêm phổi, viêm não, và còn xoá một phần trí nhớ miễn dịch đã có. Vaccine cho miễn dịch mà không phải mắc bệnh."
+        },
+        "mother": {
+          "claim": "Trẻ sơ sinh được kháng thể của mẹ bảo vệ.",
+          "explain": "Kháng thể IgG đi qua nhau thai trước khi sinh, và sữa mẹ có IgA phủ lên ruột của bé. Sự bảo vệ này mờ dần trong vài tháng đầu, nên trẻ vẫn cần tiêm chủng."
+        },
+        "vitaminC": {
+          "claim": "Uống thật nhiều vitamin C thì không bị cảm.",
+          "explain": "Tổng hợp hàng chục thử nghiệm cho thấy uống vitamin C đều đặn không làm người bình thường ít bị cảm hơn, chỉ rút ngắn thời gian cảm một chút (khoảng 8% ở người lớn). Ngoại lệ là người vận động rất nặng, như vận động viên marathon."
+        },
+        "cancer": {
+          "claim": "Hệ miễn dịch có thể tiêu diệt tế bào ung thư.",
+          "explain": "Tế bào NK và tế bào T độc nhận ra và giết nhiều tế bào bất thường. Thuốc gỡ phanh cho tế bào T, được giải Nobel năm 2018, đã giúp nhiều người bệnh ung thư sống lâu hơn."
+        },
+        "allergyWeak": {
+          "claim": "Bị dị ứng nghĩa là hệ miễn dịch yếu.",
+          "explain": "Ngược lại: dị ứng là hệ miễn dịch phản ứng quá mức với thứ vô hại như phấn hoa hay đậu phộng. Xem trang Khi hệ miễn dịch trục trặc."
+        },
+        "brain": {
+          "claim": "Trong não cũng có tế bào miễn dịch.",
+          "explain": "Vi bào đệm (microglia) là đại thực bào riêng của não. Chúng dọn tế bào chết, nuốt mầm bệnh và cắt tỉa các khớp nối thần kinh không dùng tới."
+        }
+      }
+    }
+  },
+  "plants": {
+    "hub": {
+      "eyebrow": "Cây cảnh",
+      "title": "Cây cảnh nhỏ: hiểu rồi mới chăm",
+      "intro": "Mỗi lời khuyên chăm cây đều có lý do sinh học phía sau. Phần A giải thích lá dùng ánh sáng và có màu thế nào; phần B là các cây mẫu kèm cách chăm, mỗi cây nối về lời giải thích.",
+      "partA": "Sinh học của cây",
+      "partABlurb": "Chỉnh lượng diệp lục, carotenoid, anthocyanin trong lá và xem phổ ánh sáng cùng màu lá thay đổi. Năm cơ chế tạo màu, từ lá đốm tới lá ánh lam.",
+      "partB": "Chăm cây cảnh",
+      "plantsTitle": "Cây mẫu",
+      "partBBlurb": "12 cây cảnh nhỏ dễ mua: cần bao nhiêu sáng, tưới thế nào, có hợp bình kín không, và vì sao lá có màu đó.",
+      "plantsIntro": "Nhu cầu ghi ở đây là mức chung; cây thật tuỳ giống và điều kiện nhà bạn. Lá minh hoạ được tô bằng màu tính từ sắc tố, không phải ảnh chụp."
+    },
+    "light": {
+      "low": "Chịu được ít sáng (góc phòng, xa cửa sổ)",
+      "medium": "Sáng vừa, không nắng trực tiếp",
+      "bright": "Sáng nhiều, gián tiếp (gần cửa sổ)",
+      "sun": "Cần nắng trực tiếp vài giờ mỗi ngày"
+    },
+    "humidity": {
+      "normal": "Độ ẩm trong nhà bình thường",
+      "high": "Cần không khí ẩm"
+    },
+    "terrarium": {
+      "closed": "Hợp bình kín",
+      "open": "Hợp bình hở hoặc chậu",
+      "none": "Chỉ nên trồng chậu, không cho vào bình"
+    },
+    "care": {
+      "light": "Ánh sáng",
+      "water": "Tưới",
+      "humidity": "Độ ẩm",
+      "terrarium": "Bình"
+    },
+    "whyColor": "Vì sao lá màu này?",
+    "source": "Nguồn",
+    "draft": "Nội dung đang ở dạng bản nháp, chờ duyệt. Màu lá là kết quả của một mô hình gần đúng.",
+    "sourcesTitle": "Nguồn tham khảo",
+    "leaf": {
+      "eyebrow": "Sinh học của cây",
+      "title": "Vì sao có lá không xanh?",
+      "intro": "Ánh sáng trắng là hỗn hợp mọi màu. Lá nuốt một phần để quang hợp và hắt lại phần còn lại; phần hắt lại là màu ta nhìn thấy. Đổi sắc tố trong lá là đổi phần bị nuốt, và màu lá đổi theo.",
+      "labTitle": "Máy quang phổ lá",
+      "labIntro": "Chọn một chiếc lá, chọn một vùng trên lá, rồi kéo lượng từng sắc tố. Đồ thị trên là ánh sáng lá hắt lại, đồ thị dưới là ánh sáng mỗi sắc tố nuốt vào.",
+      "pick": "Chọn một chiếc lá",
+      "region": "Vùng trên lá",
+      "underside": "Mặt dưới",
+      "colorLabel": "Màu tính ra",
+      "absorbed": "Lá nuốt {pct} ánh sáng nhìn thấy",
+      "reset": "Về màu của cây",
+      "pigmentsHint": "Lượng sắc tố là đơn vị tương đối, không phải số đo.",
+      "pigment": {
+        "chlorophyllA": "Diệp lục a",
+        "chlorophyllB": "Diệp lục b",
+        "carotenoid": "Carotenoid",
+        "anthocyanin": "Anthocyanin",
+        "structural": "Màu cấu trúc"
+      },
+      "chart": {
+        "aria": "Đồ thị phổ: ánh sáng lá hắt lại và độ hấp thụ của từng sắc tố theo bước sóng từ 400 đến 700 nm",
+        "reflect": "Ánh sáng lá hắt lại",
+        "absorb": "Sắc tố nuốt vào",
+        "readout": "{nm} nm: lá hắt lại {pct}",
+        "hint": "Rê chuột lên đồ thị để đọc từng bước sóng.",
+        "note": "Mô hình gần đúng: phổ hấp thụ dựng từ vị trí các đỉnh đã biết của từng sắc tố trong lá sống; ánh sáng ban ngày ~6500 K. Màu thật còn phụ thuộc độ dày lá, bề mặt và ánh sáng trong nhà bạn."
+      },
+      "predictTitle": "Đoán trước đã",
+      "mechTitle": "Năm cách một chiếc lá có màu",
+      "mechIntro": "Bấm vào một cây ví dụ để mở nó trong máy quang phổ lá phía trên.",
+      "examples": "Ví dụ:",
+      "mech": {
+        "green": {
+          "title": "Lá xanh: diệp lục",
+          "body": "Diệp lục a và b nuốt mạnh ánh sáng đỏ và xanh lam để quang hợp. Ánh sáng lục được dùng ít hơn và một phần bị hắt lại, nên mắt ta thấy lá màu xanh. Vì sao cây không \"chọn\" màu đen để nuốt hết ánh sáng thì vẫn đang được tranh luận."
+        },
+        "masked": {
+          "title": "Sắc tố khác che diệp lục",
+          "body": "Anthocyanin, sắc tố đỏ tím của bắp cải tím, nuốt ánh sáng lục và để lọt đỏ, tím. Diệp lục vẫn ở bên dưới và lá vẫn quang hợp. Vai trò của anthocyanin trong lá (như chắn bớt nắng) vẫn đang được nghiên cứu."
+        },
+        "missing": {
+          "title": "Thiếu diệp lục: lá đốm, viền vàng",
+          "body": "Ở vùng trắng hay vàng, tế bào thiếu diệp lục, thường do một lớp tế bào khác về di truyền. Không còn sắc tố thì mọi màu bị hắt lại thành trắng; còn carotenoid thì ra vàng. Vùng này không quang hợp, nên cây lá đốm lớn chậm hơn và cần sáng hơn."
+        },
+        "structural": {
+          "title": "Màu cấu trúc: ánh lam",
+          "body": "Giống bong bóng xà phòng hay cánh bướm: các lớp mỏng cỡ bước sóng ánh sáng làm ánh sáng giao thoa và tăng cường màu lam. Màu đổi khi nhìn nghiêng, và không chiết ra được như chất màu."
+        },
+        "condition": {
+          "title": "Màu đổi theo điều kiện",
+          "body": "Cùng một cây, màu đổi theo ánh sáng, nhiệt độ và nước. Nắng gắt hay lạnh làm nhiều cây tích thêm anthocyanin và ửng đỏ; thiếu sáng làm màu nhạt và lá xanh hơn. Đây là manh mối để chỉnh chỗ đặt cây."
+        }
+      },
+      "q": {
+        "red": {
+          "q": "Lá me tím đỏ rượu gần như không thấy màu xanh. Nó có quang hợp không?",
+          "a": "Không, vì không có màu xanh",
+          "b": "Có: diệp lục vẫn ở đó, chỉ bị che",
+          "c": "Chỉ quang hợp vào ban đêm",
+          "answer": "b",
+          "explain": "Anthocyanin ở lớp tế bào ngoài nuốt ánh sáng lục nên che màu xanh, nhưng diệp lục bên dưới vẫn nhận ánh sáng đỏ và lam để quang hợp."
+        },
+        "white": {
+          "q": "Mảng trắng trên lá trầu bà cẩm thạch có tự làm ra đường không?",
+          "a": "Có, như phần xanh",
+          "b": "Không: nó sống nhờ đường từ phần xanh gửi sang",
+          "c": "Có, nhờ phản xạ ánh sáng trắng",
+          "answer": "b",
+          "explain": "Không có diệp lục thì không quang hợp được. Phần trắng sống nhờ phần xanh, nên cây lá đốm lớn chậm hơn và cần chỗ sáng hơn cây lá xanh cùng loài."
+        },
+        "blue": {
+          "q": "Đưa thu hải đường công từ chỗ tối ra chỗ sáng, ánh lam trên lá sẽ thế nào?",
+          "a": "Đậm hơn",
+          "b": "Nhạt dần, lá xanh lại",
+          "c": "Không đổi",
+          "answer": "b",
+          "explain": "Các nhà nghiên cứu thấy ánh lam chỉ hiện khi cây sống gần như trong tối và nhạt dần ngoài sáng: cấu trúc này giúp thu ánh sáng yếu, ở chỗ sáng thì không cần nữa."
+        }
+      }
+    }
+  },
+  "astronomy": {
+    "predict": {
+      "title": "Đoán trước đã",
+      "hint": "Chọn một đáp án, rồi xem giải thích.",
+      "correct": "Chính xác.",
+      "wrong": "Chưa đúng.",
+      "answer": "Đáp án: {answer}."
+    },
+    "hub": {
+      "eyebrow": "Thiên văn",
+      "title": "Thiên văn",
+      "intro": "Bầu trời là chiếc đồng hồ và cuốn lịch đầu tiên của loài người. Mảng này bắt đầu từ một thứ ai cũng biết tên mà ít ai biết gốc: 12 cung hoàng đạo.",
+      "zodiacBlurb": "Mặt Trời đi qua dải sao nào trong năm, vì sao người Babylon chia thành 12 phần, và những thứ trên trời thật sự nằm ở đâu.",
+      "skyBlurb": "Trục Trái Đất lắc rất chậm: điểm xuân phân đã trôi sang chòm khác, sao Bắc Cực cũng đổi. Nhập ngày sinh để xem bầu trời hôm đó.",
+      "comingTitle": "Sắp có",
+      "coming": "Lịch sử 12 cung qua hiện vật thật (bảng đất sét Babylon, hoàng đạo Dendera…) và các biến thể ở Ấn Độ, Trung Hoa, Việt Nam.",
+      "testsBlurb": "Các phép thử khoa học với chiêm tinh: thí nghiệm mù đôi, song sinh thời gian, tháng sinh, lực hút của bác sĩ và hiệu ứng Forer."
+    },
+    "con": {
+      "Ari": "Bạch Dương",
+      "Tau": "Kim Ngưu",
+      "Gem": "Song Tử",
+      "Cnc": "Cự Giải",
+      "Leo": "Sư Tử",
+      "Vir": "Xử Nữ",
+      "Lib": "Thiên Bình",
+      "Sco": "Thiên Yết",
+      "Oph": "Xà Phu",
+      "Sgr": "Nhân Mã",
+      "Cap": "Ma Kết",
+      "Aqr": "Bảo Bình",
+      "Psc": "Song Ngư"
+    },
+    "sign": {
+      "aries": "Bạch Dương",
+      "taurus": "Kim Ngưu",
+      "gemini": "Song Tử",
+      "cancer": "Cự Giải",
+      "leo": "Sư Tử",
+      "virgo": "Xử Nữ",
+      "libra": "Thiên Bình",
+      "scorpio": "Thiên Yết",
+      "sagittarius": "Nhân Mã",
+      "capricorn": "Ma Kết",
+      "aquarius": "Bảo Bình",
+      "pisces": "Song Ngư"
+    },
+    "body": {
+      "sun": "Mặt Trời",
+      "moon": "Mặt Trăng",
+      "earth": "Trái Đất",
+      "mercury": "Sao Thuỷ",
+      "venus": "Sao Kim",
+      "mars": "Sao Hoả",
+      "jupiter": "Sao Mộc",
+      "saturn": "Sao Thổ"
+    },
+    "strip": {
+      "east": "Đông",
+      "west": "Tây",
+      "signLabel": "cung {sign}"
+    },
+    "footer": {
+      "sourcesTitle": "Nguồn",
+      "data": "Vị trí sao: catalogue Hipparcos; đường nối và ranh giới chòm: IAU; cả hai qua bộ dữ liệu d3-celestial (BSD). Mặt Trời, Mặt Trăng theo thuật toán của Meeus; hành tinh theo phần tử quỹ đạo gần đúng của JPL.",
+      "draft": "Nội dung do AI soạn nháp, đang chờ người có chuyên môn duyệt."
+    },
+    "zodiac": {
+      "title": "12 cung hoàng đạo: chuyện thật trên bầu trời",
+      "intro": "Trước khi là tử vi, 12 cung hoàng đạo là một cách đo bầu trời: con đường Mặt Trời đi qua các chòm sao trong một năm, được người Babylon chia thành 12 phần bằng nhau. Trang này kể phần thiên văn đó.",
+      "q": {
+        "jan1": {
+          "q": "Theo tử vi, người sinh ngày 1/1 thuộc cung Ma Kết. Hôm đó Mặt Trời thật sự đứng trước chòm sao nào?",
+          "a": "Ma Kết",
+          "b": "Nhân Mã",
+          "c": "Bảo Bình",
+          "answer": "b",
+          "explain": "Ngày 1/1, Mặt Trời nằm trước chòm Nhân Mã và phải tới khoảng 20/1 mới sang chòm Ma Kết. Cung và chòm lệch nhau gần một tháng; trang Bầu trời đã đổi giải thích vì sao."
+        }
+      },
+      "skyTitle": "Mặt Trời đi qua đâu trong năm",
+      "skyIntro": "Ban ngày không thấy sao, nhưng sao vẫn ở đó, phía sau Mặt Trời. Kéo ngày để xem Trái Đất ở đâu trên quỹ đạo và Mặt Trời đứng trước chòm nào. Dải bên phải vẽ từ sao thật, nhìn như khi ngửa mặt về phía Nam.",
+      "play": "Chạy một năm",
+      "pause": "Dừng",
+      "today": "Hôm nay",
+      "dayAria": "Ngày trong năm",
+      "showBodies": "Hiện Mặt Trăng và hành tinh",
+      "orbitAria": "Nhìn từ trên: ngày {date}, Trái Đất ở phía đối diện chòm {con} qua Mặt Trời",
+      "stripAria": "Dải trời quanh hoàng đạo, Mặt Trời đang ở chòm {con}",
+      "sunIn": "Mặt Trời đứng trước chòm",
+      "signIs": "Theo tử vi, ngày này thuộc cung",
+      "mismatch": "(khác chòm thật)",
+      "midnight": "Lúc nửa đêm",
+      "midnightText": "Nhìn về phía Nam thấy chòm {con}, ở phía đối diện Mặt Trời. Muốn ngắm một chòm hoàng đạo, hãy chờ khoảng sáu tháng sau \"tháng của nó\".",
+      "legend": "Chú thích",
+      "nearSun": "gần Mặt Trời, khó thấy",
+      "skyNote": "Vị trí tính cho 12:00 giờ quốc tế (UTC); Mặt Trăng sai số cỡ nửa độ. Dải trời vẽ sao tới cấp sáng 5,5; nét đứt là ranh giới chòm do IAU định năm 1930.",
+      "whyTitle": "Vì sao là 12",
+      "whyIntro": "Bầu trời không tự chia thành 12. Con số đó đến từ Mặt Trăng và từ cách đếm của người Babylon. Bật từng lớp để xem.",
+      "layers": "Lớp hiển thị",
+      "layer": {
+        "moons": "Trăng tròn trong năm",
+        "signs": "12 cung đều nhau",
+        "cons": "13 chòm sao thật"
+      },
+      "layerNone": "Bật một lớp để xem giải thích.",
+      "layerText": {
+        "moons": "Mỗi chấm là chỗ Mặt Trời đứng vào một lần trăng tròn năm {year}: có {moons} lần. Một năm có khoảng 12,4 tháng Mặt Trăng, nên chia đường đi của Mặt Trời thành 12 chặng là cách tự nhiên để ghép lịch Mặt Trăng với năm.",
+        "signs": "Người Babylon đếm theo cơ số 60 và chia vòng tròn thành 360 độ, gần bằng số ngày trong năm. 360 chia hết cho 12, nên khoảng thế kỷ 5 TCN họ chia hoàng đạo thành 12 cung đều nhau, mỗi cung 30°, đặt tên theo chòm sao nằm gần đó lúc bấy giờ.",
+        "cons": "Còn chòm sao thật thì rộng hẹp tuỳ ý. Theo ranh giới IAU, Mặt Trời đi qua 13 chòm: chòm Xử Nữ rộng gấp sáu lần chòm Thiên Yết, và chòm Xà Phu (Ophiuchus) chen giữa Thiên Yết và Nhân Mã mà không có cung nào."
+      },
+      "wheelAria": "Vòng hoàng đạo với {moons} lần trăng tròn, 12 cung đều nhau và 13 chòm sao",
+      "widthTitle": "Bề rộng mỗi chòm dọc hoàng đạo",
+      "widthNote": "Vạch dọc là 30°, bề rộng của mỗi cung. Ranh giới IAU (1930) chia cả bầu trời thành 88 chòm không chồng lên nhau.",
+      "factsTitle": "Điều ít ai biết",
+      "facts": {
+        "eclipse": {
+          "title": "Hoàng đạo là \"đường của thực\"",
+          "text": "Tên tiếng Anh ecliptic có gốc từ eclipse (thực). Nhật thực và nguyệt thực chỉ xảy ra khi Mặt Trăng đi ngang con đường này, nên người xưa theo dõi nó rất kỹ."
+        },
+        "golden": {
+          "title": "\"Hoàng đạo\" nghĩa là đường vàng",
+          "text": "Trong thiên văn Trung Hoa, hoàng đạo (黃道) là con đường màu vàng của Mặt Trời. Tên tiếng Việt mượn từ đó, còn chữ zodiac của châu Âu lại có gốc Hy Lạp, nghĩa là \"vòng những con vật nhỏ\"."
+        },
+        "flat": {
+          "title": "Hành tinh đều đi trong dải này",
+          "text": "Hệ Mặt Trời gần như phẳng: quỹ đạo các hành tinh nghiêng không quá 7° so với Trái Đất. Vì thế Mặt Trăng và các hành tinh luôn hiện trong dải hoàng đạo; bật chúng lên ở mô phỏng phía trên để thấy."
+        },
+        "light": {
+          "title": "Ánh sáng hoàng đạo",
+          "text": "Ở nơi trời thật tối, ngay sau hoàng hôn có thể thấy một vệt sáng mờ hình nón dọc hoàng đạo. Đó là ánh Mặt Trời hắt lên lớp bụi mịn nằm trong mặt phẳng hệ Mặt Trời."
+        }
+      },
+      "nextTitle": "Đọc tiếp",
+      "nextText": "Vì sao ngày 1/1 không còn là Ma Kết? Bầu trời đã đổi từ thời người Babylon đặt tên cung."
+    },
+    "sky": {
+      "title": "Bầu trời đã đổi từ thời Babylon",
+      "intro": "Khi người Babylon đặt tên 12 cung, vào ngày xuân phân Mặt Trời đứng trước chòm Bạch Dương. Ngày nay hôm đó nó đứng trước chòm Song Ngư. Nguyên nhân là tuế sai: trục Trái Đất lắc như con quay sắp đổ, mỗi vòng mất khoảng 25.800 năm.",
+      "q": {
+        "equinox": {
+          "q": "Thời Hipparchus (thế kỷ 2 TCN), điểm xuân phân nằm trong chòm Bạch Dương. Nay nó nằm trong chòm nào?",
+          "a": "Vẫn ở Bạch Dương",
+          "b": "Song Ngư",
+          "c": "Kim Ngưu",
+          "answer": "b",
+          "explain": "Điểm xuân phân lùi khoảng 1° sau mỗi 72 năm, ngược chiều với thứ tự các cung. Nó đã rời Bạch Dương sang Song Ngư từ khoảng năm 68 TCN, và sẽ vào chòm Bảo Bình khoảng năm 2600."
+        }
+      },
+      "precessionTitle": "Tuế sai: kéo thời gian",
+      "precessionIntro": "Kéo năm để thấy hai hệ quả của tuế sai: cực Bắc của bầu trời vẽ một vòng tròn lớn giữa các sao, và điểm xuân phân, nơi cung Bạch Dương bắt đầu, trôi qua các chòm.",
+      "year": "Năm",
+      "presets": "Các mốc",
+      "preset": {
+        "pyramids": "Kim tự tháp Giza",
+        "babylon": "Babylon chia 12 cung",
+        "hipparchus": "Hipparchus",
+        "today": "Hôm nay",
+        "aquarius": "Sang Bảo Bình",
+        "vega": "Vega làm sao Bắc Cực"
+      },
+      "poleTitle": "Cực Bắc của bầu trời",
+      "poleAria": "Bản đồ quanh cực Bắc hoàng đạo năm {year}, vòng đứt là đường đi của cực Bắc thiên cầu",
+      "poleMapLegend": "Dấu chữ thập: cực Bắc thiên cầu. Sao gần nhất: {star}",
+      "equinoxTitle": "Điểm xuân phân giữa các chòm",
+      "equinoxMark": "Xuân phân",
+      "equinoxAria": "Dải trời quanh điểm xuân phân năm {year}, đang ở chòm {con}",
+      "equinoxIn": "Điểm xuân phân nằm trong chòm",
+      "poleStar": "Sao sáng gần cực Bắc nhất",
+      "poleStarNear": "cách cực {d}°, dùng làm sao Bắc Cực được",
+      "poleStarFar": "cách cực {d}°, không có sao Bắc Cực thật sự",
+      "tilt": "Độ nghiêng trục Trái Đất",
+      "tiltText": "{e}°. Độ nghiêng này cũng thay đổi chậm, từ khoảng 22,1° tới 24,5° trong chu kỳ 41.000 năm.",
+      "eraText": {
+        "aries": "Thời này điểm xuân phân còn ở chòm Bạch Dương, nên tên cung và tên chòm khớp nhau. Đó là lý do cung đầu tiên là Bạch Dương.",
+        "pisces": "Điểm xuân phân đang ở chòm Song Ngư. Cung Bạch Dương của tử vi vẫn bắt đầu từ điểm xuân phân, nên giờ nó nằm gần như trọn trong chòm Song Ngư.",
+        "aquarius": "Điểm xuân phân đã vào chòm Bảo Bình. \"Kỷ nguyên Bảo Bình\" mà người ta hay nói bắt nguồn từ hiện tượng thiên văn này, dù không ai thống nhất được nó bắt đầu năm nào.",
+        "other": "Điểm xuân phân đang ở chòm {con}, rất xa chòm Bạch Dương nơi tên cung đầu tiên ra đời."
+      },
+      "precessionNote": "Tuế sai tính tuyến tính 50,29″ mỗi năm, độ nghiêng trục theo Laskar (1986); bỏ qua chuyển động riêng của các sao, nên vị trí sao ở các năm rất xa chỉ gần đúng.",
+      "birthdayTitle": "Ngày sinh của bạn trên bầu trời",
+      "birthdayIntro": "Câu hỏi \"tôi thuộc cung nào?\" có ba câu trả lời khác nhau, tuỳ bạn chia bầu trời theo cách nào.",
+      "birthday": "Ngày sinh",
+      "card": {
+        "tropical": "Tử vi phương Tây",
+        "sidereal": "Chiêm tinh Ấn Độ",
+        "iau": "Chòm sao thật (IAU)"
+      },
+      "tropicalNote": "Chia 12 phần từ điểm xuân phân, nên gắn với mùa chứ không với sao.",
+      "siderealNote": "Chia 12 phần theo sao cố định, nên hiện lệch với phương Tây khoảng 24°.",
+      "iauNote": "Mặt Trời thật sự đứng trước chòm này, theo ranh giới IAU năm 1930.",
+      "sameText": "Ngày {date}, cung tử vi và chòm sao thật trùng nhau: {con}.",
+      "diffText": "Ngày {date}, tử vi gọi là cung {sign}, nhưng Mặt Trời thật sự đứng trước chòm {con}.",
+      "ophText": "Đây là chòm Xà Phu, chòm thứ 13 mà Mặt Trời đi qua nhưng không có cung nào mang tên.",
+      "birthdayAria": "Dải trời ngày {date}: Mặt Trời ở chòm {con}",
+      "birthdayNote": "Tính cho 12:00 UTC; ngày gần ranh giới có thể lệch một ngày tuỳ giờ sinh. Cung Ấn Độ dùng độ lệch Lahiri gần đúng.",
+      "daysTitle": "Mặt Trời ở mỗi chòm bao lâu",
+      "daysIntro": "Mỗi cung tử vi dài khoảng một tháng. Còn thời gian Mặt Trời ở trong từng chòm thật thì chênh nhau rất xa.",
+      "daysAria": "Số ngày Mặt Trời ở mỗi chòm trong năm {year}",
+      "daysWithSign": "Chòm có cung trùng tên",
+      "daysNoSign": "Xà Phu (không có cung)",
+      "daysAvg": "Một cung: {n} ngày",
+      "factsTitle": "Điều ít ai biết",
+      "facts": {
+        "ophiuchus": {
+          "title": "\"Chòm thứ 13\" không phải tin mới",
+          "text": "Năm 2016, nhiều báo đưa tin NASA \"thêm cung Xà Phu\". NASA phải giải thích: họ chỉ nhắc lại phép tính đã biết từ lâu, và chẳng đổi cung nào. Mặt Trời đã đi qua Xà Phu từ khi có ranh giới IAU năm 1930."
+        },
+        "hipparchus": {
+          "title": "Hipparchus phát hiện tuế sai từ 2.100 năm trước",
+          "text": "So vị trí sao Spica với số đo của người đi trước khoảng 150 năm, Hipparchus thấy các sao như đã trôi khoảng 2°. Ông ước tính ít nhất 1° mỗi thế kỷ; con số thật là khoảng 1,4°."
+        },
+        "thuban": {
+          "title": "Kim tự tháp nhìn về một sao Bắc Cực khác",
+          "text": "Khoảng năm 2600 TCN, sao gần cực Bắc nhất là Thuban trong chòm Thiên Long, không phải Polaris. Khoảng năm 14.000, Vega sẽ làm sao Bắc Cực, sáng hơn Polaris nhiều."
+        },
+        "seasons": {
+          "title": "Cung tử vi gắn với mùa, không với sao",
+          "text": "Vì chia từ điểm xuân phân, cung Bạch Dương luôn bắt đầu quanh 21/3 dù sao có trôi đi đâu. Lịch Gregory cũng bám xuân phân theo cách tương tự, nên mùa không bị trôi theo năm tháng."
+        }
+      },
+      "nextText": "Nếu cung không khớp với sao, chiêm tinh còn đứng vững không? Các phép thử khoa học trả lời."
+    },
+    "tests": {
+      "title": "Chiêm tinh dưới góc nhìn khoa học",
+      "intro": "Chiêm tinh đưa ra những khẳng định kiểm chứng được: vị trí Mặt Trời, Mặt Trăng và các hành tinh lúc sinh gắn với tính cách và số phận. Từ thập niên 1950, các nhà khoa học (có cả nhà chiêm tinh) đã thử những khẳng định đó bằng dữ liệu. Trang này kể lại các phép thử, chứ không phán xét người đọc tử vi cho vui.",
+      "q": {
+        "doctor": {
+          "q": "Lúc một em bé chào đời, thứ nào tạo lực thuỷ triều lên cơ thể em mạnh hơn: Sao Hoả hay bác sĩ đỡ đẻ đứng cạnh?",
+          "a": "Sao Hoả, vì nó nặng hơn rất nhiều",
+          "b": "Bác sĩ đỡ đẻ",
+          "c": "Ngang nhau",
+          "answer": "b",
+          "explain": "Bác sĩ, và hơn rất nhiều bậc. Lực thuỷ triều giảm theo lập phương khoảng cách. Sao Hoả nặng gấp khoảng 10²² lần bác sĩ, nhưng ở xa gấp khoảng 10¹¹–10¹² lần, nên riêng phần khoảng cách đã làm nó yếu đi hơn 10³⁴ lần. Tính chung, lực thuỷ triều của bác sĩ mạnh hơn Sao Hoả khoảng 10¹¹–10¹⁴ lần, tuỳ ngày. Phần 4 cho bạn tự tính."
+        }
+      },
+      "toc": "Năm phần",
+      "claims": {
+        "title": "1. Chiêm tinh nói gì",
+        "intro": "Có nhiều trường phái, nhưng phần lớn chung ba khẳng định. Mỗi khẳng định đều có thể đem ra kiểm chứng.",
+        "items": {
+          "sun": {
+            "title": "Cung Mặt Trời quyết định tính cách",
+            "text": "Đây là phần quen nhất: cung theo ngày sinh. Nếu đúng, những người cùng cung phải giống nhau về tính cách nhiều hơn mức ngẫu nhiên."
+          },
+          "chart": {
+            "title": "Lá số đầy đủ chính xác hơn",
+            "text": "Nhà chiêm tinh chuyên nghiệp dùng cả giờ và nơi sinh để dựng lá số với 12 nhà và các góc chiếu. Nếu đúng, họ phải nhận ra được chủ nhân của lá số tốt hơn đoán mò."
+          },
+          "transit": {
+            "title": "Hành tinh hiện tại ảnh hưởng tới vận hạn",
+            "text": "Ví dụ \"Sao Thuỷ nghịch hành\". Nếu đúng, các sự kiện đời sống phải dồn vào những thời điểm đó."
+          }
+        },
+        "note": "Khoa học không cần biết cơ chế trước mới kiểm được: chỉ cần so dự đoán với kết quả, có nhóm đối chứng và không để người chấm biết đáp án."
+      },
+      "studies": {
+        "title": "2. Các phép thử",
+        "intro": "Năm nghiên cứu hay được trích dẫn, từ thí nghiệm mù đôi tới dữ liệu hàng nghìn người.",
+        "method": "Cách làm",
+        "result": "Kết quả",
+        "items": {
+          "carlson": {
+            "title": "Carlson 1985: thí nghiệm mù đôi",
+            "where": "Nature 318, tr. 419–425",
+            "method": "28 nhà chiêm tinh được các hội chiêm tinh giới thiệu, đồng ý trước với cách làm. Với hơn 100 lá số, mỗi lá số kèm ba hồ sơ tính cách (trắc nghiệm CPI): một của chủ nhân thật, hai của người khác. Nhà chiêm tinh chọn hồ sơ khớp nhất. Cả người đưa đề lẫn người chấm đều không biết đáp án.",
+            "result": "Số lần chọn đúng không hơn đoán mò (một phần ba). Người tham gia cũng không nhận ra được hồ sơ của chính mình từ bản luận giải lá số."
+          },
+          "twins": {
+            "title": "Dean & Kelly 2003: \"song sinh thời gian\"",
+            "where": "Journal of Consciousness Studies 10 (6–7)",
+            "method": "Dùng dữ liệu theo dõi suốt đời của hơn 2.000 người sinh ở London tháng 3 năm 1958, nhiều người chào đời cách nhau chỉ vài phút, nên có lá số gần như y hệt. So hơn 100 đặc điểm: trí tuệ, tính cách, nghề nghiệp, sức khoẻ, hôn nhân…",
+            "result": "Những người sinh gần nhau không giống nhau hơn người sinh cách xa. Geoffrey Dean từng là nhà chiêm tinh trước khi làm nghiên cứu này."
+          },
+          "hartmann": {
+            "title": "Hartmann và cộng sự 2006: hơn 15.000 người",
+            "where": "Personality and Individual Differences 40 (7)",
+            "method": "Lấy dữ liệu trắc nghiệm tính cách và trí tuệ của hơn 15.000 người, xét theo ngày sinh hai cách: theo thời gian thường và theo cung hoàng đạo.",
+            "result": "Không tìm thấy liên hệ nào giữa cung với tính cách hay trí tuệ."
+          },
+          "selfattr": {
+            "title": "Eysenck: khi người ta biết cung của mình",
+            "where": "Mayo, White & Eysenck 1978; Eysenck & Nias 1982",
+            "method": "Nghiên cứu đầu tiên với khoảng 2.000 người thấy người sinh cung \"dương\" hướng ngoại hơn một chút, đúng như chiêm tinh nói. Các nghiên cứu sau tách người biết chiêm tinh khỏi người không biết.",
+            "result": "Liên hệ chỉ xuất hiện ở người biết đặc điểm \"của cung mình\". Họ vô tình tự mô tả cho khớp. Đây gọi là tự quy gán: chiêm tinh có tác động thật, nhưng qua niềm tin chứ không qua hành tinh."
+          },
+          "mars": {
+            "title": "Gauquelin: \"hiệu ứng Sao Hoả\"",
+            "where": "Gauquelin 1955; CSICOP 1979; CFEPP 1990s",
+            "method": "Michel Gauquelin thống kê hàng nghìn giờ sinh và báo rằng vận động viên vô địch hay sinh khi Sao Hoả vừa mọc hoặc vừa lên đỉnh trời (khoảng 22% so với 17% mong đợi). Đây là khẳng định chiêm tinh hiếm hoi có số liệu đáng kể.",
+            "result": "Các lần kiểm lại cho kết quả trái ngược. Thử nghiệm ở Mỹ (1979) và ở Pháp với hơn 1.000 vận động viên không thấy hiệu ứng. Các giải thích được bàn nhiều: cách chọn ai được tính là \"vô địch\", và việc cha mẹ khai lệch giờ sinh (chỉ cần khoảng 3% là đủ tạo ra kết quả). Hiệu ứng này cũng không khớp với chiêm tinh truyền thống."
+          }
+        },
+        "chanceTitle": "Đoán mò được bao nhiêu?",
+        "chanceIntro": "Ở thí nghiệm Carlson, chọn 1 trong 3 thì đoán mò trúng khoảng một phần ba. Nhưng đoán mò cũng dao động: tự bấm thử để thấy \"vùng may rủi\" rộng tới đâu."
+      },
+      "chance": {
+        "title": "Mô phỏng đoán mò",
+        "size": "Số lá số",
+        "sizeN": "{n} lá số",
+        "guess": "Đoán mò một lượt",
+        "aria": "Phân phối số lần trúng khi đoán mò {n} lần, chọn 1 trong 3; 95% kết quả nằm từ {lo} tới {hi}",
+        "range": "Đoán mò {n} lá số, 95% số lần sẽ trúng từ {lo} tới {hi} lá ({loP}%–{hiP}%).",
+        "yours": "Lượt vừa rồi trúng {k} lá ({p}%).",
+        "note": "Cột màu nhấn là vùng 95%. Một kết quả chỉ đáng chú ý khi nằm ngoài vùng đó, và cần được lặp lại bởi nhóm khác. Mỗi chấm là một lượt bạn đã bấm."
+      },
+      "season": {
+        "title": "3. Tháng sinh có ảnh hưởng thật, nhưng không phải cung",
+        "intro": "Một số thứ thật sự khác nhau theo tháng sinh. Câu hỏi là do cung hay do điều gì khác đi cùng tháng sinh.",
+        "boland": {
+          "title": "1,7 triệu hồ sơ bệnh án",
+          "text": "Boland và cộng sự (2015) xét hồ sơ của khoảng 1,7 triệu bệnh nhân ở New York và thấy 55 bệnh có liên hệ với tháng sinh. Nhiều liên hệ khớp với điều kiện lúc mang thai và sơ sinh: ánh nắng, phấn hoa, mùa cúm."
+        },
+        "rae": {
+          "title": "Hiệu ứng tuổi tương đối",
+          "text": "Ở các lò đào tạo bóng đá trẻ, trẻ sinh ngay sau ngày chốt lứa tuổi (thường là 1/1) đông hơn hẳn: chúng lớn hơn bạn cùng lứa gần một năm. Khi đổi ngày chốt, nhóm được lợi cũng đổi theo, dù cung không đổi."
+        },
+        "testTitle": "Phép thử bằng hai bán cầu",
+        "testIntro": "Cung chỉ theo ngày trong năm nên ở Hà Nội hay Sydney đều như nhau. Mùa thì ngược lại. Bấm từng tháng để so.",
+        "north": "Bắc bán cầu",
+        "south": "Nam bán cầu",
+        "signRow": "Cung",
+        "tableCaption": "Mùa ở hai bán cầu và cung tử vi theo từng tháng sinh",
+        "s": {
+          "spring": "Xuân",
+          "summer": "Hạ",
+          "autumn": "Thu",
+          "winter": "Đông"
+        },
+        "msMark": "tháng sinh có nguy cơ đa xơ cứng cao nhất",
+        "readout": "Sinh tháng {m}: cung {signs} ở cả hai bán cầu, nhưng là mùa {north} ở Bắc bán cầu và mùa {south} ở Nam bán cầu.",
+        "msText": "Ví dụ thật: nguy cơ đa xơ cứng cao nhất ở người sinh tháng 5 tại Bắc bán cầu (Willer và cộng sự 2005) và ở người sinh tháng 11–12 tại Úc (Staples và cộng sự 2010). Cung khác nhau, nhưng đều sinh sau một mùa đông ít nắng khi mẹ mang thai. Thứ đi theo bán cầu là mùa, không phải cung."
+      },
+      "gravity": {
+        "title": "4. Bác sĩ đỡ đẻ hay Sao Hoả?",
+        "intro": "Nếu hành tinh tác động lên em bé lúc chào đời, lực hấp dẫn là ứng viên duy nhất đã biết. Hãy tính nó.",
+        "date": "Ngày sinh",
+        "doctor": "Bác sĩ đứng cách",
+        "mode": "Đại lượng",
+        "modes": {
+          "tidal": "Lực thuỷ triều",
+          "pull": "Lực hút"
+        },
+        "unit": {
+          "tidal": "m/s² (chênh lệch giữa hai đầu em bé)",
+          "pull": "N (newton)"
+        },
+        "colBody": "Vật",
+        "colBar": "Độ lớn (thang log)",
+        "body": {
+          "doctor": "Bác sĩ (70 kg)",
+          "building": "Toà bệnh viện",
+          "moon": "Mặt Trăng",
+          "sun": "Mặt Trời",
+          "venus": "Sao Kim",
+          "mars": "Sao Hoả",
+          "jupiter": "Sao Mộc",
+          "saturn": "Sao Thổ"
+        },
+        "axis": "Trục log: mỗi khấc là gấp 10 lần, từ {bottom} tới {top} {unit}.",
+        "vsMars": "Tính {mode}, bác sĩ mạnh hơn Sao Hoả khoảng {r} lần.",
+        "pullText": "Tính lực hút, Sao Mộc còn mạnh hơn bác sĩ. Nhưng toà bệnh viện quanh em bé hút mạnh hơn Sao Mộc khoảng {building} lần, và Mặt Trời mạnh hơn tất cả. Lực hút đều này không làm gì cơ thể: Trái Đất và em bé cùng rơi quanh Mặt Trời như nhau.",
+        "tidalText": "Thứ thật sự kéo giãn cơ thể là lực thuỷ triều, chênh lệch lực hút giữa hai đầu em bé. Ở đại lượng này, bác sĩ mạnh hơn Mặt Trăng khoảng {moon} lần và hơn Sao Mộc khoảng {jupiter} lần.",
+        "note": "Em bé 3,5 kg dài 50 cm; toà nhà 10.000 tấn cách 30 m, coi như một điểm; Mặt Trăng ở khoảng cách trung bình. Khoảng cách tới hành tinh tính theo phần tử quỹ đạo JPL cho ngày đã chọn."
+      },
+      "forer": {
+        "title": "5. Bản mô tả dành riêng cho bạn",
+        "intro": "Năm 1948, nhà tâm lý Bertram Forer phát cho 39 sinh viên một \"bản phân tích tính cách\" và nhờ chấm độ chính xác. Bạn thử làm người thứ 40.",
+        "step1": "Bước 1: chọn cung của bạn",
+        "readingTitle": "Bản mô tả dành cho cung {sign}",
+        "lines": {
+          "l1": "Bạn rất cần người khác quý mến và ngưỡng mộ mình.",
+          "l2": "Bạn có xu hướng hay tự phê bình bản thân.",
+          "l3": "Bạn còn nhiều khả năng chưa dùng tới để làm lợi cho mình.",
+          "l4": "Bạn có vài điểm yếu trong tính cách, nhưng nhìn chung biết cách bù đắp.",
+          "l6": "Bên ngoài kỷ luật và tự chủ, bên trong bạn hay lo lắng và bất an.",
+          "l7": "Có lúc bạn rất nghi ngờ liệu mình đã quyết định đúng hay làm đúng chưa.",
+          "l8": "Bạn thích một chút thay đổi và mới mẻ, và thấy khó chịu khi bị gò bó.",
+          "l9": "Bạn tự hào là người suy nghĩ độc lập, không tin lời người khác khi chưa có bằng chứng thoả đáng.",
+          "l10": "Bạn thấy không nên quá cởi mở khi bộc lộ bản thân với người khác.",
+          "l11": "Có lúc bạn hướng ngoại, dễ gần, hoà đồng; lúc khác lại hướng nội, dè dặt, kín đáo.",
+          "l12": "Một vài mong muốn của bạn khá thiếu thực tế.",
+          "l13": "An toàn, ổn định là một trong những mục tiêu lớn trong đời bạn."
+        },
+        "step2": "Bước 2: đoạn trên đúng với bạn tới đâu?",
+        "scale": "0 = hoàn toàn sai, 5 = rất đúng",
+        "revealTitle": "Mọi cung đều nhận cùng một đoạn",
+        "reveal": "Bạn chấm {score}/5. Chọn cung khác, bạn sẽ thấy y hệt. Sinh viên của Forer cũng nhận cùng một đoạn, và chấm trung bình 4,30/5. Các câu này Forer ghép từ một cuốn sách tử vi bán ở sạp báo.",
+        "why": "Mỗi câu đều đúng với gần như ai cũng được, hoặc nói cả hai phía (\"có lúc hướng ngoại, có lúc hướng nội\"). Ta nhớ những câu trúng và quên câu trật. Hiện tượng này gọi là hiệu ứng Forer hay hiệu ứng Barnum. Câu thứ năm của Forer (về đời sống tình dục) được lược bớt ở đây.",
+        "again": "Làm lại"
+      },
+      "summaryTitle": "Tóm lại",
+      "summary": "Qua các phép thử có kiểm soát, cung và lá số không dự đoán được tính cách hay số phận tốt hơn đoán mò. Những tác động thật mà người ta gán cho cung đến từ mùa sinh, ngày chốt lứa tuổi, hoặc từ chính niềm tin của người đọc. Điều đó không làm 12 cung kém thú vị: chúng là một trong những hệ đo bầu trời lâu đời nhất của loài người.",
+      "sources": "Nguồn"
     }
   }
 }

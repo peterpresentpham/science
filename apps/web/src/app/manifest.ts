@@ -7,14 +7,14 @@ export const dynamic = 'force-static';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE_NAME.vi}: Bảng tuần hoàn tương tác`,
+    name: `${SITE_NAME.vi}: hoá học, vật lý và sinh học tương tác`,
     short_name: SITE_NAME.vi,
     description:
-      'Bảng tuần hoàn hoá học tương tác: 118 nguyên tố, mô hình nguyên tử 3D, công cụ tính toán.',
+      'Khoa học tự nhiên tương tác: bảng tuần hoàn 118 nguyên tố, phòng thí nghiệm ảo, Mô hình Chuẩn, các hạt cơ bản và hệ miễn dịch.',
     start_url: `${BASE_PATH}/vi/`,
     scope: `${BASE_PATH}/`,
     display: 'standalone',
-    background_color: '#f9f6f2',
+    background_color: '#0b0f1c',
     theme_color: THEME_COLOR,
     lang: 'vi',
     categories: ['education', 'science'],

@@ -1,5 +1,5 @@
-import type { ElementLite } from '@chem/data';
-import { PHOTO_WIDTHS } from '@chem/data/photo';
+import type { ElementLite } from '@science/data';
+import { PHOTO_WIDTHS } from '@science/data/photo';
 
 import { photoSrcSet, photoUrl } from '@/lib/elements';
 import { cn } from '@/lib/format';

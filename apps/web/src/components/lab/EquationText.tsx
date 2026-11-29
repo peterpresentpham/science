@@ -1,4 +1,4 @@
-import { parseEquation } from '@chem/core';
+import { parseEquation } from '@science/chem';
 
 import { FormulaText } from '@/components/tools/FormulaText';
 

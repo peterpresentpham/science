@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { electronConfiguration, humanScale, shells, toNotation } from '@chem/core';
+import { electronConfiguration, humanScale, shells, toNotation } from '@science/chem';
 import { describe, expect, it } from 'vitest';
 
 import { parseAttribution, PHOTO_LICENSES, photoFile } from '../src/photo';
@@ -30,7 +30,7 @@ describe('dist data integrity', () => {
     expect(new Set(lite.map((e) => `${e.grid32.x},${e.grid32.y}`)).size).toBe(118);
   });
 
-  it('electron configuration and shells agree with @chem/core', () => {
+  it('electron configuration and shells agree with @science/chem', () => {
     for (const e of full) {
       const cfg = electronConfiguration(e.z);
       expect(e.electronConfiguration).toBe(toNotation(cfg, { nobleGasCore: true }));

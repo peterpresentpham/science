@@ -1,5 +1,5 @@
-import type { Lesson } from '@chem/data/lesson';
-import type { Question } from '@chem/data/quiz';
+import type { Lesson } from '@science/data/lesson';
+import type { Question } from '@science/data/quiz';
 import { Lightbulb } from 'lucide-react';
 import { NextIntlClientProvider, useLocale, useTranslations } from 'next-intl';
 

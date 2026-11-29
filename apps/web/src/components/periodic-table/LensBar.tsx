@@ -1,6 +1,6 @@
 'use client';
 
-import { LENS_IDS, LENS_SOURCES, type LensId } from '@chem/data/lenses';
+import { LENS_IDS, LENS_SOURCES, type LensId } from '@science/data/lenses';
 import {
   CookingPot,
   Droplet,

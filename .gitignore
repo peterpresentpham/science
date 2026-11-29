@@ -13,3 +13,5 @@ test-results
 apps/web/public/data
 apps/web/public/images/elements
 apps/web/public/rdkit
+
+.data/

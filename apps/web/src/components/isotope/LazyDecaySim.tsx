@@ -1,6 +1,6 @@
 'use client';
 
-import type { ElementFull } from '@chem/data';
+import type { ElementFull } from '@science/data';
 
 import { useNearScreen } from '@/lib/use-near-screen';
 

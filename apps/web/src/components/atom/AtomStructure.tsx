@@ -1,6 +1,6 @@
 'use client';
 
-import { isRadioactive, nucleonCounts } from '@chem/core';
+import { isRadioactive, nucleonCounts } from '@science/chem';
 import { Atom, Orbit, Pause, Play } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { useTranslations } from 'next-intl';

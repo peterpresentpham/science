@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { ElementSymbol, Grade, LearningId, learningText as text } from './learning.ts';
+import { Domain, ElementSymbol, Grade, LearningId, learningText as text } from './learning.ts';
 
 export const QUIZ_TOPICS = [
   'atom-structure',
@@ -13,9 +13,10 @@ export const QUIZ_TOPICS = [
   'everyday',
   'energy',
   'reaction-rate',
+  'immunity',
 ] as const;
 
-/** Dữ kiện độc lập để script tính lại đáp án bằng @chem/core. */
+/** Dữ kiện độc lập để script tính lại đáp án bằng @science/chem. */
 export const NumberCalculation = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('atom-count'), formula: z.string().min(1), element: ElementSymbol }),
   z.object({
@@ -97,6 +98,7 @@ export type Question = z.infer<typeof Question>;
 export const Quiz = z.object({
   id: z.enum(QUIZ_TOPICS),
   title: text(80),
+  domain: Domain.default('chemistry'),
   questions: z.array(Question).min(20).max(40),
 });
 export type Quiz = z.infer<typeof Quiz>;

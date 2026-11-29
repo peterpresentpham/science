@@ -1,7 +1,7 @@
 'use client';
 
-import { parseFormula } from '@chem/core';
-import { normalizeSearch } from '@chem/data/lenses';
+import { parseFormula } from '@science/chem';
+import { normalizeSearch } from '@science/data/lenses';
 import { Search } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { useMemo, useState } from 'react';
@@ -39,7 +39,7 @@ export function CompoundIndex({ items }: { items: IndexItem[] }) {
         onSubmit={(e) => {
           e.preventDefault();
           if (q.trim() && list.length === 0)
-            router.push(`/compound/view?q=${encodeURIComponent(q.trim())}`);
+            router.push(`/chemistry/compound/view?q=${encodeURIComponent(q.trim())}`);
         }}
         className="flex items-center gap-2 rounded-2xl border border-border bg-surface px-4 shadow-card focus-within:ring-2 focus-within:ring-ring"
       >
@@ -56,7 +56,7 @@ export function CompoundIndex({ items }: { items: IndexItem[] }) {
         {t('count', { count: list.length })}{' '}
         {q.trim() && (
           <Link
-            href={`/compound/view?q=${encodeURIComponent(q.trim())}`}
+            href={`/chemistry/compound/view?q=${encodeURIComponent(q.trim())}`}
             className="text-accent hover:underline"
           >
             {t('searchPubchem', { q: q.trim() })}
@@ -69,7 +69,7 @@ export function CompoundIndex({ items }: { items: IndexItem[] }) {
           return (
             <li key={c.cid}>
               <Link
-                href={`/compound/${c.cid}`}
+                href={`/chemistry/compound/${c.cid}`}
                 className="flex h-full items-baseline gap-2 rounded-xl border border-border bg-surface px-3 py-2 hover:border-fg/40"
               >
                 <span className="min-w-20 font-mono font-semibold">

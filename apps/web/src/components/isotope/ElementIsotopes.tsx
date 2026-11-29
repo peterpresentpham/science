@@ -1,4 +1,4 @@
-import type { ElementFull } from '@chem/data';
+import type { ElementFull } from '@science/data';
 import { useLocale, useTranslations } from 'next-intl';
 
 import { canSimulate } from '@/lib/isotopes';

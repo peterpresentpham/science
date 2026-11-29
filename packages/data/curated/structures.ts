@@ -1,7 +1,7 @@
 /**
  * Cấu trúc của đơn chất để xem 3D.
  * - crystal: mạng tinh thể dựng từ kiểu mạng + hằng số mạng (Å, ở nhiệt độ phòng, theo các bảng
- *   tinh thể học phổ biến). Dựng bằng @chem/core/crystal, không cần tải file CIF.
+ *   tinh thể học phổ biến). Dựng bằng @science/chem/crystal, không cần tải file CIF.
  * - molecule: phân tử, cấu trúc 3D lấy từ PubChem theo CID (tải bằng fetch-compounds).
  * Nguyên tố không có ở đây: khí đơn nguyên tử (khí hiếm) hoặc chưa tuyển.
  * Bo, Mn, Hg có cấu trúc thật quá phức tạp hoặc lỏng ở nhiệt độ phòng: dùng dạng gần đúng, ghi rõ trên nhãn.

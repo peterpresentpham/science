@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import type { Category } from '@chem/data';
+import type { Category } from '@science/data';
 
 import { ELEMENTS } from './elements';
 

@@ -10,7 +10,7 @@ import {
   parseSDF,
   type Vec3,
   vsepr,
-} from '@chem/core';
+} from '@science/chem';
 import { Pause, Play, Ruler, Tags, X } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { useLocale, useTranslations } from 'next-intl';

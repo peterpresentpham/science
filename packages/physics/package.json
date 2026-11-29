@@ -1,0 +1,20 @@
+{
+  "name": "@science/physics",
+  "version": "0.1.0",
+  "description": "Physics data and logic: Standard Model particles, hadrons, fundamental forces and eV units (PDG 2024).",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

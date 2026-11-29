@@ -1,5 +1,5 @@
-/** Kiểm tra bài đọc, liên kết quiz/hợp chất và dữ liệu widget bằng @chem/core. */
-import { balance, parseFormula } from '@chem/core';
+/** Kiểm tra bài đọc, liên kết quiz/hợp chất và dữ liệu widget bằng @science/chem. */
+import { balance, parseFormula } from '@science/chem';
 
 import { Lesson } from '../src/lesson.ts';
 import { Quiz } from '../src/quiz.ts';

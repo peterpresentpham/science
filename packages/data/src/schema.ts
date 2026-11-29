@@ -89,7 +89,7 @@ export const LATTICES = [
 ] as const;
 const Label = z.object({ vi: z.string(), en: z.string() });
 
-/** Cấu trúc đơn chất: mạng tinh thể (dựng bằng @chem/core/crystal) hoặc phân tử PubChem */
+/** Cấu trúc đơn chất: mạng tinh thể (dựng bằng @science/chem/crystal) hoặc phân tử PubChem */
 export const ElementStructure = z.discriminatedUnion('kind', [
   z.object({
     kind: z.literal('crystal'),

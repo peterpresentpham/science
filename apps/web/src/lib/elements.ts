@@ -1,7 +1,7 @@
-import type { Category, ElementLite } from '@chem/data';
-import elementsJson from '@chem/data/elements.json';
-import { type GALLERY_WIDTHS, galleryFile } from '@chem/data/gallery';
-import { PHOTO_WIDTHS, photoFile } from '@chem/data/photo';
+import type { Category, ElementLite } from '@science/data';
+import elementsJson from '@science/data/elements.json';
+import { type GALLERY_WIDTHS, galleryFile } from '@science/data/gallery';
+import { PHOTO_WIDTHS, photoFile } from '@science/data/photo';
 
 export const ELEMENTS = elementsJson as ElementLite[];
 

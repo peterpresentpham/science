@@ -19,7 +19,13 @@ const config: NextConfig = {
   basePath,
   trailingSlash: true,
   images: { unoptimized: true },
-  transpilePackages: ['@chem/core', '@chem/data'],
+  transpilePackages: [
+    '@science/astro',
+    '@science/bio',
+    '@science/chem',
+    '@science/data',
+    '@science/physics',
+  ],
   reactStrictMode: true,
 };
 

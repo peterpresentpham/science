@@ -14,6 +14,7 @@ export const TIMELINE_KINDS = [
   'atom-model',
   'industry',
   'naming',
+  'immunology',
 ] as const;
 export type TimelineKind = (typeof TIMELINE_KINDS)[number];
 
@@ -25,6 +26,8 @@ export interface TimelineItem {
   text?: string;
   /** Có thì tiêu đề là link sang trang nguyên tố */
   slug?: string;
+  /** Trang trong site nói về mốc này (khi không phải nguyên tố) */
+  page?: string;
   symbol?: string;
   source?: string;
   /** Năm đã định dạng sẵn ở server (ví dụ "1811") */
@@ -77,15 +80,19 @@ export function TimelineView({ items }: { items: TimelineItem[] }) {
                   aria-hidden
                   className={cn(
                     'absolute top-1.5 -left-[1.7rem] size-3 rounded-full border-2 border-bg',
-                    i.kind === 'element' ? 'bg-[var(--series-1)]' : 'bg-fg'
+                    i.kind === 'element'
+                      ? 'bg-[var(--series-1)]'
+                      : i.kind === 'immunology'
+                        ? 'bg-[var(--series-3)]'
+                        : 'bg-fg'
                   )}
                 />
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
                   <span className="tabular font-mono text-sm text-muted">{i.yearLabel}</span>
                   <h3 className="font-medium">
-                    {i.slug ? (
+                    {i.slug || i.page ? (
                       <Link
-                        href={`/element/${i.slug}`}
+                        href={i.slug ? `/chemistry/element/${i.slug}` : i.page!}
                         className="underline-offset-2 hover:underline"
                       >
                         {i.title}

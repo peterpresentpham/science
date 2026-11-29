@@ -1,4 +1,4 @@
-import type { Isotope } from '@chem/data';
+import type { Isotope } from '@science/data';
 
 import { BASE_PATH } from './elements';
 import { formatNumber } from './format';

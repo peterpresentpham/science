@@ -1,6 +1,6 @@
 /**
  * Tải dữ liệu nguồn về raw/. Snapshot được commit để build không phụ thuộc mạng.
- * Chạy: pnpm --filter @chem/data fetch
+ * Chạy: pnpm --filter @science/data fetch
  */
 import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';

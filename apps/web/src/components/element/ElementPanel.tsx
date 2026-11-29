@@ -1,7 +1,7 @@
 'use client';
 
-import type { ElementFull } from '@chem/data';
 import * as Dialog from '@radix-ui/react-dialog';
+import type { ElementFull } from '@science/data';
 import { ExternalLink, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -84,7 +84,10 @@ export function useElementPanel() {
     });
   }, []);
 
-  const urlFor = useCallback((s: string) => `${BASE_PATH}/${locale}/element/${s}/`, [locale]);
+  const urlFor = useCallback(
+    (s: string) => `${BASE_PATH}/${locale}/chemistry/element/${s}/`,
+    [locale]
+  );
 
   useEffect(() => {
     homeUrl.current = window.location.pathname + window.location.search;

@@ -1,8 +1,8 @@
 /**
  * Tải ảnh nguyên tố (URL + ghi công từ raw/bowserinator.json), lọc giấy phép, nén WebP 2 cỡ.
  * Kết quả (images/*.webp + images/manifest.json) được commit vào git, nên chỉ chạy lại khi cần:
- *   pnpm --filter @chem/data images            # chỉ tải ảnh còn thiếu
- *   pnpm --filter @chem/data images --force    # tải lại tất cả
+ *   pnpm --filter @science/data images            # chỉ tải ảnh còn thiếu
+ *   pnpm --filter @science/data images --force    # tải lại tất cả
  */
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';

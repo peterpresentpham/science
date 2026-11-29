@@ -1,8 +1,8 @@
 /**
  * Tải ảnh thư viện (curated/gallery.ts) từ Wikimedia Commons, nén WebP 2 cỡ.
  * Kết quả (images/gallery/*.webp + manifest.json) được commit, nên chỉ chạy lại khi đổi danh sách:
- *   pnpm --filter @chem/data exec tsx scripts/gallery-images.ts          # chỉ ảnh còn thiếu
- *   pnpm --filter @chem/data exec tsx scripts/gallery-images.ts --force  # tải lại tất cả
+ *   pnpm --filter @science/data exec tsx scripts/gallery-images.ts          # chỉ ảnh còn thiếu
+ *   pnpm --filter @science/data exec tsx scripts/gallery-images.ts --force  # tải lại tất cả
  * Cần mạng. Commons giới hạn tốc độ: giữ khoảng cách giữa các yêu cầu.
  */
 import { existsSync } from 'node:fs';

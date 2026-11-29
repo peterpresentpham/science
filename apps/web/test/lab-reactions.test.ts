@@ -1,5 +1,5 @@
-import reactionsJson from '@chem/data/learning/reactions.json';
-import type { Reaction } from '@chem/data/reaction';
+import reactionsJson from '@science/data/learning/reactions.json';
+import type { Reaction } from '@science/data/reaction';
 import { describe, expect, it } from 'vitest';
 
 import {

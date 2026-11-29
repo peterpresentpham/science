@@ -6,34 +6,34 @@ test('root redirects to a locale', async ({ page }) => {
 });
 
 test('table renders all 118 elements', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await expect(page.locator('a[data-z]')).toHaveCount(118);
   await expect(page.locator('a[data-z="26"]')).toContainText('Sắt');
 });
 
 test('hover shows preview', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await page.locator('a[data-z="79"]').hover();
   await expect(page.getByText('Vàng', { exact: true }).first()).toBeVisible();
   await expect(page.getByText('Gold', { exact: true })).toBeVisible();
 });
 
 test('click opens panel, URL changes, back closes, refresh shows full page', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await page.locator('a[data-z="26"]').click();
   const dialog = page.getByRole('dialog');
   await expect(dialog).toBeVisible();
   await expect(dialog.getByRole('heading', { level: 1 })).toHaveText('Sắt');
-  await expect(page).toHaveURL(/\/vi\/element\/fe\/$/);
+  await expect(page).toHaveURL(/\/vi\/chemistry\/element\/fe\/$/);
 
   // Chuyển sang nguyên tố kế tiếp ngay trong panel
   await dialog.getByRole('button', { name: /27 Co/ }).click();
   await expect(dialog.getByRole('heading', { level: 1 })).toHaveText('Coban');
-  await expect(page).toHaveURL(/\/vi\/element\/co\/$/);
+  await expect(page).toHaveURL(/\/vi\/chemistry\/element\/co\/$/);
 
   await page.goBack();
   await expect(dialog).toBeHidden();
-  await expect(page).toHaveURL(/\/vi\/$/);
+  await expect(page).toHaveURL(/\/vi\/chemistry\/$/);
 
   await page.goForward();
   await expect(page.getByRole('dialog')).toBeVisible();
@@ -44,16 +44,16 @@ test('click opens panel, URL changes, back closes, refresh shows full page', asy
 });
 
 test('Escape closes the panel', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await page.locator('a[data-z="8"]').click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toBeHidden();
-  await expect(page).toHaveURL(/\/vi\/$/);
+  await expect(page).toHaveURL(/\/vi\/chemistry\/$/);
 });
 
 test('arrow keys move focus across the grid', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await page.locator('a[data-z="1"]').focus();
   await page.keyboard.press('ArrowRight'); // H → He
   await expect(page.locator('a[data-z="2"]')).toBeFocused();
@@ -64,7 +64,7 @@ test('arrow keys move focus across the grid', async ({ page }) => {
 });
 
 test('element page is statically rendered with data', async ({ page }) => {
-  const res = await page.goto('/en/element/cr/');
+  const res = await page.goto('/en/chemistry/element/cr/');
   expect(res?.status()).toBe(200);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Chromium');
   // Phần học thuật có sẵn trong HTML tĩnh dù đang thu gọn
@@ -74,14 +74,14 @@ test('element page is statically rendered with data', async ({ page }) => {
 });
 
 test('locale switch keeps the path', async ({ page }) => {
-  await page.goto('/vi/element/na/');
+  await page.goto('/vi/chemistry/element/na/');
   await page.getByRole('button', { name: 'en', exact: true }).click();
-  await expect(page).toHaveURL(/\/en\/element\/na\/$/);
+  await expect(page).toHaveURL(/\/en\/chemistry\/element\/na\/$/);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sodium');
 });
 
 test('Bohr electrons stay on their orbits while animating', async ({ page }) => {
-  await page.goto('/vi/element/os/#hoc-hoa');
+  await page.goto('/vi/chemistry/element/os/#hoc-hoa');
   const svg = page.getByRole('img', { name: /2, 8, 18, 32, 14, 2/ });
   await expect(svg).toBeVisible();
   for (const wait of [0, 700, 1500]) {
@@ -105,7 +105,7 @@ test('Bohr electrons stay on their orbits while animating', async ({ page }) => 
 
 test('list view on mobile: search without diacritics, filter, open panel', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   // HTML tĩnh hiện trước, React gắn sự kiện sau: chờ mạng yên để thao tác đầu tiên không rơi vào khoảng trống (WebKit chậm hơn)
   await page.waitForLoadState('networkidle');
   await expect(page.locator('a[data-z="1"]')).toBeHidden();
@@ -124,7 +124,7 @@ test('list view on mobile: search without diacritics, filter, open panel', async
 });
 
 test('view switch toggles between table and list on desktop', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   await expect(page.locator('a[data-z="26"]')).toBeVisible();
   await page.getByRole('button', { name: 'Danh sách' }).first().click();
   await expect(page.locator('a[data-z="26"]')).toBeHidden();
@@ -134,7 +134,7 @@ test('view switch toggles between table and list on desktop', async ({ page }) =
 });
 
 test('opening the panel uses a view transition when supported', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   const names = await page.evaluate(async () => {
     const seen: string[] = [];
     const orig = document.startViewTransition.bind(document);
@@ -162,7 +162,7 @@ test.describe('photos', () => {
     img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0);
 
   test('element page hero shows a real photo with alt text and credit', async ({ page }) => {
-    await page.goto('/vi/element/fe/');
+    await page.goto('/vi/chemistry/element/fe/');
     const img = page.locator('header img');
     await expect(img).toHaveAttribute('alt', 'Ảnh Sắt');
     await expect(img).toHaveAttribute('fetchpriority', 'high');
@@ -171,13 +171,13 @@ test.describe('photos', () => {
   });
 
   test('superheavy element without a photo falls back to the symbol tile', async ({ page }) => {
-    await page.goto('/vi/element/og/');
+    await page.goto('/vi/chemistry/element/og/');
     await expect(page.locator('header img')).toHaveCount(0);
     await expect(page.getByText('Chưa ai từng thu được đủ lượng')).toBeVisible();
   });
 
   test('hover preview and panel show the photo', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.locator('a[data-z="29"]').hover();
     await expect.poll(() => loaded(page.locator('img[src*="/cu-640.webp"]').first())).toBe(true);
     await page.locator('a[data-z="29"]').click();
@@ -188,7 +188,7 @@ test.describe('photos', () => {
 
   test('list rows have thumbnails on mobile', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     const thumb = page.locator('a[data-row-z="1"] img');
     await expect(thumb).toHaveAttribute('src', /h-96\.webp$/);
     await expect.poll(() => loaded(thumb)).toBe(true);
@@ -198,14 +198,14 @@ test.describe('photos', () => {
     await page.goto('/en/credits/');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Credits');
     expect(await page.locator('main li img').count()).toBeGreaterThanOrEqual(100);
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.getByRole('link', { name: 'Ghi công' }).click();
     await expect(page).toHaveURL(/\/vi\/credits\/$/);
   });
 });
 
 test('lanthanide/actinide placeholders highlight their series and jump to it', async ({ page }) => {
-  await page.goto('/vi/');
+  await page.goto('/vi/chemistry/');
   const placeholder = page.getByRole('button', { name: /^Họ Lanthan \(số hiệu 57–71\)/ });
   await expect(placeholder).toBeVisible();
 
@@ -220,7 +220,7 @@ test('lanthanide/actinide placeholders highlight their series and jump to it', a
 
 test.describe('academic corner', () => {
   test('is collapsed by default, opens on click and is remembered', async ({ page }) => {
-    await page.goto('/vi/element/fe/');
+    await page.goto('/vi/chemistry/element/fe/');
     const corner = page.locator('details#hoc-hoa');
     await expect(corner).not.toHaveAttribute('open', '');
     await expect(page.getByText('Cấu hình electron', { exact: true })).toBeHidden();
@@ -235,17 +235,17 @@ test.describe('academic corner', () => {
   });
 
   test('opens from the #hoc-hoa link', async ({ page }) => {
-    await page.goto('/en/element/au/#hoc-hoa');
+    await page.goto('/en/chemistry/element/au/#hoc-hoa');
     await expect(page.getByText('Electron configuration', { exact: true })).toBeVisible();
   });
 
   test('hero shows everyday labels, including radioactivity', async ({ page }) => {
-    await page.goto('/vi/element/u/');
+    await page.goto('/vi/chemistry/element/u/');
     const header = page.locator('article header');
     await expect(header).toContainText('Rắn ở nhiệt độ phòng');
     await expect(header).toContainText('Phóng xạ');
     await expect(header).toContainText('Tìm ra năm 1789');
-    await page.goto('/vi/element/au/');
+    await page.goto('/vi/chemistry/element/au/');
     await expect(page.locator('article header')).toContainText('Biết đến từ thời cổ đại');
     await expect(page.locator('article header')).not.toContainText('Phóng xạ');
   });
@@ -253,7 +253,7 @@ test.describe('academic corner', () => {
 
 test.describe('human scale', () => {
   test('turns numbers into everyday comparisons', async ({ page }) => {
-    await page.goto('/vi/element/fe/');
+    await page.goto('/vi/chemistry/element/fe/');
     const section = page.getByRole('region', { name: 'Nói cho dễ hình dung' });
     await expect(section).toContainText('Nặng gấp 7,9 lần nước');
     await expect(section).toContainText('Chỉ nóng chảy khi nóng hơn dung nham núi lửa');
@@ -261,20 +261,20 @@ test.describe('human scale', () => {
   });
 
   test('gallium melts in your hand, helium is lighter than air', async ({ page }) => {
-    await page.goto('/vi/element/ga/');
+    await page.goto('/vi/chemistry/element/ga/');
     await expect(page.getByText('Tan chảy trong lòng bàn tay bạn')).toBeVisible();
-    await page.goto('/en/element/he/');
+    await page.goto('/en/chemistry/element/he/');
     await expect(page.getByText('6.9 times lighter than air')).toBeVisible();
   });
 
   test('superheavy elements say nobody has made a gram', async ({ page }) => {
-    await page.goto('/vi/element/og/');
+    await page.goto('/vi/chemistry/element/og/');
     await expect(page.getByText('Chưa ai từng tạo ra đủ lượng để cân được')).toBeVisible();
     await expect(page.getByText('Mọi nguyên tử Oganesson rồi sẽ tự phân rã')).toBeVisible();
   });
 
   test('also shows in the panel', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.locator('a[data-z="80"]').click();
     await expect(
       page.getByRole('dialog').getByText('Chỉ đông cứng khi lạnh hơn ngăn đá tủ lạnh')
@@ -284,7 +284,7 @@ test.describe('human scale', () => {
 
 test.describe('lenses', () => {
   test('body lens highlights body elements with their share', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.getByRole('button', { name: 'Trong cơ thể bạn' }).first().click();
     await expect(page).toHaveURL(/\?lens=body$/);
     await expect(page.locator('a[data-z="8"]')).toHaveAttribute('data-dimmed', 'false');
@@ -297,7 +297,7 @@ test.describe('lenses', () => {
   });
 
   test('a shared ?lens= link opens that lens', async ({ page }) => {
-    await page.goto('/en/?lens=precious');
+    await page.goto('/en/chemistry/?lens=precious');
     await expect(page.getByRole('button', { name: 'Precious' }).first()).toHaveAttribute(
       'aria-pressed',
       'true'
@@ -307,22 +307,22 @@ test.describe('lenses', () => {
   });
 
   test('clicking the active lens again clears it', async ({ page }) => {
-    await page.goto('/vi/?lens=radioactive');
+    await page.goto('/vi/chemistry/?lens=radioactive');
     await page.getByRole('button', { name: 'Phóng xạ' }).first().click();
-    await expect(page).toHaveURL(/\/vi\/$/);
+    await expect(page).toHaveURL(/\/vi\/chemistry\/$/);
     await expect(page.locator('a[data-z="26"]')).toHaveAttribute('data-dimmed', 'false');
   });
 
   test('list view filters by lens on mobile', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/vi/?lens=liquid');
+    await page.goto('/vi/chemistry/?lens=liquid');
     await expect(page.locator('a[data-row-z]')).toHaveCount(6);
   });
 });
 
 test.describe('stories', () => {
   test('element with a story shows hook, uses, facts and safety', async ({ page }) => {
-    await page.goto('/vi/element/fe/');
+    await page.goto('/vi/chemistry/element/fe/');
     await expect(page.locator('article header')).toContainText('khoảng 4 gam sắt');
     await expect(page.getByRole('region', { name: 'Bạn gặp nó ở đâu' })).toContainText('Chảo gang');
     const facts = page.getByRole('region', { name: 'Có thể bạn chưa biết' });
@@ -334,7 +334,7 @@ test.describe('stories', () => {
   });
 
   test('english page shows the english story', async ({ page }) => {
-    await page.goto('/en/element/hg/');
+    await page.goto('/en/chemistry/element/hg/');
     await expect(
       page.getByText('The only metal that is liquid at room temperature.')
     ).toBeVisible();
@@ -343,7 +343,7 @@ test.describe('stories', () => {
 
   test('sections without content are not rendered', async ({ page }) => {
     // Og có câu chuyện nhưng không có hỏi–đáp: không được hiện mục "Có thể bạn chưa biết" rỗng
-    await page.goto('/vi/element/og/');
+    await page.goto('/vi/chemistry/element/og/');
     await expect(page.getByRole('region', { name: 'Bạn gặp nó ở đâu' })).toContainText(
       'Chỉ dùng trong nghiên cứu'
     );
@@ -351,19 +351,19 @@ test.describe('stories', () => {
   });
 
   test('radioactive element gets an automatic safety warning', async ({ page }) => {
-    await page.goto('/vi/element/pu/');
+    await page.goto('/vi/chemistry/element/pu/');
     await expect(page.getByRole('region', { name: /An toàn/ })).toContainText('phóng xạ');
   });
 
   test('hook shows in the hover preview and the mobile list', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.locator('a[data-z="79"]').hover();
     // Danh sách mobile (ẩn bằng CSS) cũng chứa câu này, nên chỉ lấy phần đang hiển thị
     await expect(
       page.getByText('khối lập phương cạnh khoảng 22 mét').filter({ visible: true })
     ).toBeVisible();
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await expect(page.locator('a[data-row-z="80"]')).toContainText('Kim loại duy nhất ở thể lỏng');
   });
 });
@@ -371,7 +371,7 @@ test.describe('stories', () => {
 test.describe('step 6: search by use, kitchen lens, did you know', () => {
   test('search finds elements by everyday use and lens name', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     const search = page.getByRole('searchbox');
     await search.fill('muoi');
     for (const z of [11, 17, 53]) await expect(page.locator(`a[data-row-z="${z}"]`)).toBeVisible();
@@ -381,14 +381,14 @@ test.describe('step 6: search by use, kitchen lens, did you know', () => {
   });
 
   test('kitchen lens highlights kitchen elements', async ({ page }) => {
-    await page.goto('/vi/?lens=kitchen');
+    await page.goto('/vi/chemistry/?lens=kitchen');
     await expect(page.locator('a[data-z="11"]')).toHaveAttribute('data-dimmed', 'false');
     await expect(page.locator('a[data-z="24"]')).toHaveAttribute('data-dimmed', 'false');
     await expect(page.locator('a[data-z="79"]')).toHaveAttribute('data-dimmed', 'true');
   });
 
   test('did you know shows a random hook and can shuffle', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     const card = page.getByText('Bạn có biết?').filter({ visible: true });
     await expect(card).toBeVisible();
     const box = card.locator('xpath=..');
@@ -404,7 +404,7 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
   test.use({ viewport: { width: 1440, height: 900 } });
 
   test('colour mode is kept in the URL and restored on reload', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     // HTML tĩnh hiện trước, React gắn sự kiện sau: chờ mạng yên để thao tác đầu tiên không rơi vào khoảng trống (WebKit chậm hơn)
     await page.waitForLoadState('networkidle');
     await page.getByLabel('Thuộc tính').selectOption('en');
@@ -418,15 +418,15 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
   });
 
   test('phase slider changes gallium from solid to liquid', async ({ page }) => {
-    await page.goto('/vi/?color=phase&t=273');
+    await page.goto('/vi/chemistry/?color=phase&t=273');
     await expect(page.locator('a[data-z="31"]')).toHaveAttribute('style', /--series-1/);
-    await page.goto('/vi/?color=phase&t=310');
+    await page.goto('/vi/chemistry/?color=phase&t=310');
     const ga = page.locator('a[data-z="31"]');
     await expect(ga).toHaveAttribute('style', /--series-2/);
   });
 
   test('32-column layout puts lanthanum in period 6', async ({ page }) => {
-    await page.goto('/vi/?layout=32');
+    await page.goto('/vi/chemistry/?layout=32');
     // Đọc giá trị đã tính: mỗi trình duyệt viết thuộc tính style theo một kiểu (grid-area hay từng thuộc tính)
     const la = page.locator('a[data-z="57"]');
     await expect
@@ -440,19 +440,19 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
   });
 
   test('⌘K opens quick search and goes to the element page', async ({ page }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.keyboard.press('ControlOrMeta+k');
     const box = page.getByRole('dialog').getByRole('combobox');
     await box.fill('sat');
     await expect(page.getByRole('option').first()).toContainText('Sắt');
     await box.press('Enter');
-    await expect(page).toHaveURL(/\/vi\/element\/fe\/$/);
+    await expect(page).toHaveURL(/\/vi\/chemistry\/element\/fe\/$/);
   });
 
   test('shift-click builds a comparison and the compare page shows radar + table', async ({
     page,
   }) => {
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     await page.locator('a[data-z="11"]').click({ modifiers: ['Shift'] });
     await page.locator('a[data-z="19"]').click({ modifiers: ['Shift'] });
     const tray = page.getByRole('region', { name: 'Khay so sánh' });
@@ -466,7 +466,7 @@ test.describe('M2: tô màu, tìm nhanh, so sánh', () => {
 
 test.describe('M3: mô hình nguyên tử', () => {
   test('atom structure shows protons, neutrons and electrons', async ({ page }) => {
-    await page.goto('/vi/element/fe/#hoc-hoa');
+    await page.goto('/vi/chemistry/element/fe/#hoc-hoa');
     const card = page.getByRole('region', { name: 'Cấu tạo nguyên tử' });
     await expect(card).toContainText('A = Z + N = 26 + 30 = 56');
     await expect(card.getByRole('img', { name: /26 proton và 30 nơtron/ })).toBeVisible();
@@ -479,12 +479,12 @@ test.describe('M3: mô hình nguyên tử', () => {
   });
 
   test('radioactive element uses its longest-lived isotope', async ({ page }) => {
-    await page.goto('/vi/element/u/#hoc-hoa');
+    await page.goto('/vi/chemistry/element/u/#hoc-hoa');
     await expect(page.getByRole('region', { name: 'Cấu tạo nguyên tử' })).toContainText('146');
   });
 
   test('ion explorer removes 4s before 3d', async ({ page }) => {
-    await page.goto('/vi/element/fe/#hoc-hoa');
+    await page.goto('/vi/chemistry/element/fe/#hoc-hoa');
     const card = page.getByRole('region', { name: 'Ion' });
     await card.getByRole('button', { name: 'Fe³⁺' }).click();
     await expect(card).toContainText('[Ar] 3d⁵');

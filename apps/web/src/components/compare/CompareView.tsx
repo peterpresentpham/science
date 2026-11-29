@@ -1,6 +1,6 @@
 'use client';
 
-import { LENS_IDS } from '@chem/data/lenses';
+import { LENS_IDS } from '@science/data/lenses';
 import { Plus, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useMemo, useState } from 'react';
@@ -74,7 +74,7 @@ export function CompareView() {
           >
             <span className="size-2.5 rounded-full" style={{ background: SERIES_COLOR[si] }} />
             <a
-              href={`${BASE_PATH}/${locale}/element/${BY_Z.get(z)!.slug}/`}
+              href={`${BASE_PATH}/${locale}/chemistry/element/${BY_Z.get(z)!.slug}/`}
               className="font-medium hover:underline"
             >
               {BY_Z.get(z)!.symbol} · {name(z)}

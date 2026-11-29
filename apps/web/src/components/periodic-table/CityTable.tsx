@@ -1,6 +1,6 @@
 'use client';
 
-import type { ElementLite } from '@chem/data';
+import type { ElementLite } from '@science/data';
 import { useEffect, useRef, useState } from 'react';
 import {
   AmbientLight,

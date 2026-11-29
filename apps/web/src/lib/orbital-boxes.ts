@@ -1,4 +1,4 @@
-import { type L, sortByShell, type Subshell, subshellLabel } from '@chem/core';
+import { type L, sortByShell, type Subshell, subshellLabel } from '@science/chem';
 
 /** Trạng thái một mũi tên trong ô lượng tử khi so hai cấu hình (trước → sau). */
 export type ArrowState = 'none' | 'on' | 'added' | 'removed';

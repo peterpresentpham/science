@@ -1,0 +1,21 @@
+{
+  "name": "@science/astro",
+  "version": "0.1.0",
+  "description": "Astronomy data and logic: Sun, Moon and planet positions along the ecliptic, precession, zodiac signs versus IAU constellations.",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "sky": "node scripts/fetch-sky.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

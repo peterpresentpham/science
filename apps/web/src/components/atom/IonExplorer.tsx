@@ -1,6 +1,6 @@
 'use client';
 
-import { electronConfiguration, ionConfiguration, toNotation } from '@chem/core';
+import { electronConfiguration, ionConfiguration, toNotation } from '@science/chem';
 import { useTranslations } from 'next-intl';
 import { useMemo, useState } from 'react';
 

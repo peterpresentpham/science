@@ -1,7 +1,7 @@
-import type { Deck as ContentDeck } from '@chem/data/flashcard';
-import type { Lesson } from '@chem/data/lesson';
-import type { Quiz } from '@chem/data/quiz';
-import type { Reaction } from '@chem/data/reaction';
+import type { Deck as ContentDeck } from '@science/data/flashcard';
+import type { Lesson } from '@science/data/lesson';
+import type { Quiz } from '@science/data/quiz';
+import type { Reaction } from '@science/data/reaction';
 import { useEffect, useState } from 'react';
 
 import { BASE_PATH } from '@/lib/elements';

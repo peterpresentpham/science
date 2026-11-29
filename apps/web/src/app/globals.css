@@ -3,23 +3,27 @@
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /*
- * Ngôn ngữ thiết kế: "sổ tay phòng thí nghiệm".
- * Nền giấy ấm có lưới mờ, mực đậm, màu loại nguyên tố chỉ làm điểm nhấn (thanh màu, chấm, hover).
+ * Ngôn ngữ thiết kế: "bảng điều khiển phòng thí nghiệm" (HUD).
+ * Mặc định là nền tối xanh đen, lưới toạ độ phát sáng mờ, viền mảnh, màu nhấn neon theo mảng.
+ * Chế độ sáng là bản "bản vẽ kỹ thuật": nền lạnh, lưới xanh. Màu loại nguyên tố/nhóm hạt giữ ý nghĩa.
  */
 
-/* ---------- Design tokens: light (mặc định) ---------- */
+/* ---------- Design tokens: sáng (bản vẽ kỹ thuật) ---------- */
 :root {
-  --bg: oklch(0.975 0.006 85);
-  --grid-line: oklch(0.9 0.008 85 / 0.55);
-  --surface: oklch(0.995 0.002 85);
-  --surface-2: oklch(0.955 0.007 85);
-  --fg: oklch(0.2 0.015 270);
-  --muted: oklch(0.52 0.015 270);
-  --border: oklch(0.89 0.008 85);
-  --accent: oklch(0.52 0.2 275);
-  --ring: oklch(0.55 0.2 275);
-  --shadow: 0 1px 0 oklch(0.2 0.02 270 / 0.04), 0 8px 24px -12px oklch(0.2 0.02 270 / 0.18);
-  --shadow-lg: 0 24px 60px -20px oklch(0.2 0.03 270 / 0.35);
+  --bg: oklch(0.972 0.008 240);
+  --grid-line: oklch(0.55 0.09 240 / 0.11);
+  --surface: oklch(0.995 0.004 240);
+  --surface-2: oklch(0.955 0.012 240);
+  --fg: oklch(0.2 0.035 258);
+  --muted: oklch(0.47 0.035 252);
+  --border: oklch(0.86 0.025 240);
+  --accent: oklch(0.5 0.22 285);
+  --ring: oklch(0.55 0.22 285);
+  --shadow: 0 1px 0 oklch(0.3 0.05 250 / 0.05), 0 8px 24px -14px oklch(0.3 0.06 250 / 0.25);
+  --shadow-lg: 0 24px 60px -22px oklch(0.3 0.08 255 / 0.35);
+  /* Quầng sáng quanh thành phần đang chọn/hover: pha từ màu nhấn */
+  --glow-strength: 30%;
+  --bg-glow: oklch(0.85 0.08 250 / 0.35);
 
   /* Màu loại nguyên tố: --cat-x là sắc độ đậm (mực/viền), nền ô pha từ màu này */
   --cat-alkali-metal: oklch(0.62 0.19 28);
@@ -53,35 +57,81 @@
   --particle-electron: var(--series-1);
   --particle-proton: var(--series-2);
   --particle-neutron: var(--series-3);
+
+  /* Nhóm hạt trên bảng Mô hình Chuẩn */
+  --sm-quark: oklch(0.6 0.19 330);
+  --sm-lepton: oklch(0.58 0.15 160);
+  --sm-gauge: oklch(0.62 0.17 45);
+  --sm-scalar: oklch(0.66 0.15 90);
+
+  /* Sinh học: hai lớp phòng thủ, vi khuẩn, máu (luôn kèm chữ/chú thích) */
+  --bio-innate: oklch(0.62 0.16 55);
+  --bio-adaptive: oklch(0.55 0.17 262);
+  --bio-germ: oklch(0.56 0.19 330);
+  --bio-blood: oklch(0.58 0.2 25);
+  --bio-skin: oklch(0.86 0.04 60);
+  --bio-tissue: oklch(0.95 0.02 40);
+
+  /* Sắc tố lá trên đồ thị phổ (luôn kèm tên) */
+  --pig-chla: oklch(0.5 0.15 145);
+  --pig-chlb: oklch(0.64 0.14 112);
+  --pig-car: oklch(0.68 0.17 60);
+  --pig-anth: oklch(0.55 0.2 340);
+  --pig-struct: oklch(0.58 0.15 240);
 }
 
-/* ---------- Dark ---------- */
+/*
+ * Màu nhấn theo mảng khoa học: phần tử có data-domain đổi --accent/--ring cho mọi thứ bên trong.
+ * Thêm mảng mới: thêm một khối ở đây và một khối dark bên dưới.
+ */
+[data-domain='chemistry'] {
+  --accent: oklch(0.5 0.22 285);
+  --ring: oklch(0.55 0.22 285);
+}
+[data-domain='physics'] {
+  --accent: oklch(0.52 0.14 215);
+  --ring: oklch(0.56 0.14 215);
+}
+[data-domain='biology'] {
+  --accent: oklch(0.5 0.14 152);
+  --ring: oklch(0.55 0.14 152);
+}
+[data-domain='astronomy'] {
+  --accent: oklch(0.52 0.12 65);
+  --ring: oklch(0.57 0.12 65);
+}
+
+/* ---------- Tối (mặc định): HUD ---------- */
 :root[data-theme='dark'] {
-  --bg: oklch(0.16 0.012 270);
-  --grid-line: oklch(0.3 0.015 270 / 0.35);
-  --surface: oklch(0.2 0.014 270);
-  --surface-2: oklch(0.25 0.016 270);
-  --fg: oklch(0.95 0.008 85);
-  --muted: oklch(0.7 0.015 270);
-  --border: oklch(0.3 0.016 270);
-  --accent: oklch(0.75 0.15 275);
-  --ring: oklch(0.75 0.16 275);
-  --shadow: 0 1px 0 oklch(0 0 0 / 0.3), 0 8px 24px -12px oklch(0 0 0 / 0.6);
-  --shadow-lg: 0 24px 60px -20px oklch(0 0 0 / 0.7);
+  --bg: oklch(0.135 0.028 262);
+  --grid-line: oklch(0.75 0.12 230 / 0.065);
+  --surface: oklch(0.175 0.032 262);
+  --surface-2: oklch(0.215 0.038 262);
+  --fg: oklch(0.95 0.012 230);
+  --muted: oklch(0.73 0.035 245);
+  --border: oklch(0.33 0.055 252);
+  --accent: oklch(0.72 0.19 285);
+  --ring: oklch(0.74 0.19 285);
+  --shadow:
+    inset 0 1px 0 oklch(1 0 0 / 0.04), 0 1px 0 oklch(0 0 0 / 0.35),
+    0 10px 30px -14px oklch(0 0 0 / 0.8);
+  --shadow-lg: 0 24px 60px -20px oklch(0 0 0 / 0.85);
+  --glow-strength: 55%;
+  --bg-glow: oklch(0.45 0.16 280 / 0.22);
 
-  --cat-alkali-metal: oklch(0.72 0.17 28);
-  --cat-alkaline-earth-metal: oklch(0.8 0.14 70);
-  --cat-transition-metal: oklch(0.74 0.12 255);
-  --cat-post-transition-metal: oklch(0.76 0.08 210);
-  --cat-metalloid: oklch(0.78 0.12 160);
-  --cat-nonmetal: oklch(0.82 0.14 125);
-  --cat-halogen: oklch(0.78 0.11 190);
-  --cat-noble-gas: oklch(0.74 0.15 300);
-  --cat-lanthanide: oklch(0.74 0.14 345);
-  --cat-actinide: oklch(0.72 0.15 15);
+  --cat-alkali-metal: oklch(0.74 0.18 28);
+  --cat-alkaline-earth-metal: oklch(0.82 0.15 70);
+  --cat-transition-metal: oklch(0.76 0.14 250);
+  --cat-post-transition-metal: oklch(0.78 0.1 210);
+  --cat-metalloid: oklch(0.8 0.14 160);
+  --cat-nonmetal: oklch(0.84 0.16 125);
+  --cat-halogen: oklch(0.8 0.13 190);
+  --cat-noble-gas: oklch(0.76 0.17 300);
+  --cat-lanthanide: oklch(0.76 0.16 345);
+  --cat-actinide: oklch(0.74 0.17 15);
 
-  --tile-mix: 18%;
-  --tile-mix-hover: 34%;
+  --tile-mix: 16%;
+  --tile-mix-hover: 32%;
 
   --series-1: #3987e5;
   --series-2: #d95926;
@@ -92,6 +142,45 @@
   --block-f: #008300;
   --seq: #86b6ef;
   --danger: #e66767;
+
+  --sm-quark: oklch(0.76 0.17 330);
+  --sm-lepton: oklch(0.8 0.14 160);
+  --sm-gauge: oklch(0.8 0.15 50);
+  --sm-scalar: oklch(0.86 0.14 92);
+
+  --bio-innate: oklch(0.8 0.15 60);
+  --bio-adaptive: oklch(0.74 0.14 262);
+  --bio-germ: oklch(0.74 0.17 335);
+  --bio-blood: oklch(0.64 0.19 25);
+  --bio-skin: oklch(0.42 0.05 50);
+  --bio-tissue: oklch(0.21 0.035 20);
+
+  --pig-chla: oklch(0.74 0.17 145);
+  --pig-chlb: oklch(0.84 0.15 112);
+  --pig-car: oklch(0.8 0.15 65);
+  --pig-anth: oklch(0.72 0.18 340);
+  --pig-struct: oklch(0.74 0.13 240);
+}
+
+:root[data-theme='dark'] [data-domain='chemistry'] {
+  --accent: oklch(0.72 0.19 285);
+  --ring: oklch(0.74 0.19 285);
+  --bg-glow: oklch(0.45 0.16 285 / 0.22);
+}
+:root[data-theme='dark'] [data-domain='physics'] {
+  --accent: oklch(0.84 0.14 205);
+  --ring: oklch(0.84 0.14 205);
+  --bg-glow: oklch(0.5 0.12 210 / 0.2);
+}
+:root[data-theme='dark'] [data-domain='biology'] {
+  --accent: oklch(0.83 0.17 150);
+  --ring: oklch(0.83 0.17 150);
+  --bg-glow: oklch(0.5 0.13 150 / 0.18);
+}
+:root[data-theme='dark'] [data-domain='astronomy'] {
+  --accent: oklch(0.86 0.13 80);
+  --ring: oklch(0.86 0.13 80);
+  --bg-glow: oklch(0.5 0.1 75 / 0.18);
 }
 
 @theme inline {
@@ -104,10 +193,13 @@
   --color-accent: var(--accent);
   --color-ring: var(--ring);
   --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-bricolage), var(--font-be-vietnam), ui-sans-serif, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-be-vietnam), ui-sans-serif, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
   --shadow-card: var(--shadow);
   --shadow-float: var(--shadow-lg);
+  --shadow-glow:
+    0 0 0 1px color-mix(in oklch, var(--accent) 45%, transparent),
+    0 0 28px -6px color-mix(in oklch, var(--accent) var(--glow-strength), transparent);
 }
 
 html {
@@ -119,15 +211,105 @@ html[data-theme='dark'] {
 
 body {
   background-color: var(--bg);
-  /* Lưới giấy kẻ ô 24px, mờ dần xuống dưới */
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 24px 24px;
-  background-position: -1px -1px;
   color: var(--fg);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+/*
+ * Nền: lưới toạ độ 32px (vạch đậm mỗi 4 ô) mờ dần về rìa, cộng quầng sáng theo màu mảng ở đầu trang.
+ * Lớp cố định sau mọi nội dung nên cuộn trang không phải vẽ lại.
+ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(70rem 32rem at 50% -8rem, var(--bg-glow), transparent 70%),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    32px 32px,
+    32px 32px,
+    128px 128px,
+    128px 128px;
+  background-position:
+    0 0,
+    -1px -1px,
+    -1px -1px,
+    -1px -1px,
+    -1px -1px;
+  mask-image: radial-gradient(ellipse 120% 90% at 50% 20%, #000 40%, transparent 100%);
+}
+
+/* ---------- Tiện ích HUD ---------- */
+/* Nhãn kỹ thuật: chữ đơn cách, in hoa, giãn chữ */
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+/* Khung ngắm: bốn dấu góc vuông theo màu nhấn, vẽ bằng gradient nên không cần thêm thẻ */
+.hud-frame {
+  position: relative;
+}
+.hud-frame::after {
+  --l: 14px;
+  --t: 1.5px;
+  --k: color-mix(in oklch, var(--accent) 80%, transparent);
+  content: '';
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    linear-gradient(var(--k), var(--k)) top left / var(--l) var(--t),
+    linear-gradient(var(--k), var(--k)) top left / var(--t) var(--l),
+    linear-gradient(var(--k), var(--k)) top right / var(--l) var(--t),
+    linear-gradient(var(--k), var(--k)) top right / var(--t) var(--l),
+    linear-gradient(var(--k), var(--k)) bottom left / var(--l) var(--t),
+    linear-gradient(var(--k), var(--k)) bottom left / var(--t) var(--l),
+    linear-gradient(var(--k), var(--k)) bottom right / var(--l) var(--t),
+    linear-gradient(var(--k), var(--k)) bottom right / var(--t) var(--l);
+  background-repeat: no-repeat;
+  opacity: 0.55;
+  transition: opacity 200ms;
+}
+.hud-frame:hover::after,
+.hud-frame:focus-within::after {
+  opacity: 1;
+}
+/* Phát sáng khi hover/focus */
+.glow-hover {
+  transition:
+    box-shadow 200ms,
+    border-color 200ms,
+    transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.glow-hover:hover,
+.glow-hover:focus-visible {
+  box-shadow: var(--shadow-glow);
+  border-color: color-mix(in oklch, var(--accent) 60%, var(--border));
+}
+/* Đường sáng chạy dọc mép dưới (header) */
+.hud-rail::before {
+  content: '';
+  position: absolute;
+  left: 1.5rem;
+  right: 1.5rem;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.8;
+}
+/* Chữ phát sáng nhẹ (chỉ ở nền tối) */
+:root[data-theme='dark'] .text-glow {
+  text-shadow: 0 0 18px color-mix(in oklch, var(--accent) 55%, transparent);
 }
 
 .tabular {
@@ -151,7 +333,10 @@ body {
 .tile:focus-visible {
   background: color-mix(in oklch, var(--c) var(--tile-mix-hover), var(--surface));
   transform: translateY(-3px);
-  box-shadow: var(--shadow-lg);
+  border-color: color-mix(in oklch, var(--c) 75%, transparent);
+  box-shadow:
+    var(--shadow-lg),
+    0 0 22px -4px color-mix(in oklch, var(--c) var(--glow-strength), transparent);
 }
 .tile .tile-bar {
   background: var(--c);
@@ -222,6 +407,132 @@ body {
 .tile[data-compared] {
   outline: 2px solid var(--fg);
   outline-offset: 1px;
+}
+
+/* ---------- Bảng tuần hoàn: tia quét chạy qua một lần khi trang mở ---------- */
+@keyframes scan-sweep {
+  0% {
+    background-position: -30% 0;
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    background-position: 130% 0;
+    opacity: 0;
+  }
+}
+.scan-sweep::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklch, var(--accent) 22%, transparent) 45%,
+      color-mix(in oklch, var(--accent) 60%, transparent) 50%,
+      transparent 52%
+    )
+    no-repeat;
+  background-size: 18% 100%;
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: scan-sweep 1.6s 0.25s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scan-sweep::after {
+    animation: none;
+  }
+}
+
+/* ---------- Sinh học: hình mặt cắt vết xước ---------- */
+/* Tế bào di chuyển/xuất hiện bằng transition khi thời điểm trên thanh thời gian đổi */
+.bio-mv {
+  transition:
+    transform 1.1s cubic-bezier(0.3, 0.7, 0.2, 1),
+    opacity 0.7s ease;
+}
+.bio-fade {
+  transition:
+    opacity 0.7s ease,
+    y 0.7s ease,
+    height 0.7s ease,
+    stroke-width 0.4s ease;
+}
+@keyframes bio-flow {
+  to {
+    transform: translateX(60px);
+  }
+}
+/* Hồng cầu chảy trong mạch: 12 hồng cầu cách nhau 60 đơn vị nên vòng lặp liền mạch */
+.bio-flow {
+  animation: bio-flow 2.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bio-mv,
+  .bio-fade {
+    transition: none;
+  }
+  .bio-flow {
+    animation: none;
+  }
+}
+
+/* ---------- Bảng Mô hình Chuẩn ---------- */
+/* Ô hạt: nền pha màu nhóm (--c), sáng lên như đèn LED khi hover */
+.sm-tile {
+  border-color: color-mix(in oklch, var(--c) 55%, var(--border));
+  background:
+    radial-gradient(
+      120% 90% at 50% 110%,
+      color-mix(in oklch, var(--c) 22%, transparent),
+      transparent 70%
+    ),
+    color-mix(in oklch, var(--c) 7%, var(--surface));
+  transition:
+    transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 200ms,
+    border-color 200ms,
+    opacity 200ms,
+    filter 200ms;
+}
+.sm-tile:hover,
+.sm-tile:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--c);
+  box-shadow:
+    var(--shadow-lg),
+    0 0 26px -4px color-mix(in oklch, var(--c) var(--glow-strength), transparent);
+}
+/*
+ * Rê chuột/focus vào hạt truyền lực: hạt chịu lực đó sáng lên, hạt khác mờ đi.
+ * Thuần CSS (:has), không cần JavaScript; trình duyệt cũ chỉ đơn giản là không có hiệu ứng.
+ */
+.sm-grid:has([data-carries]:is(:hover, :focus-within)) [data-feels] .sm-tile {
+  opacity: 0.35;
+  filter: saturate(0.4);
+}
+.sm-grid:has([data-carries]:is(:hover, :focus-within))
+  [data-carries]:is(:hover, :focus-within)
+  .sm-tile,
+.sm-grid:has([data-carries='strong']:is(:hover, :focus-within)) [data-feels~='strong'] .sm-tile,
+.sm-grid:has([data-carries='electromagnetic']:is(:hover, :focus-within))
+  [data-feels~='electromagnetic']
+  .sm-tile,
+.sm-grid:has([data-carries='weak']:is(:hover, :focus-within)) [data-feels~='weak'] .sm-tile {
+  opacity: 1;
+  filter: none;
+  border-color: var(--c);
+  box-shadow: 0 0 22px -4px color-mix(in oklch, var(--c) var(--glow-strength), transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sm-tile,
+  .glow-hover {
+    transition: none;
+  }
 }
 
 /* ---------- M3: electron vừa được thêm ---------- */

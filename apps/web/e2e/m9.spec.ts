@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề, phòng thí nghiệm', () => {
   test('gallery opens a lightbox with credit, keyboard navigation and Esc', async ({ page }) => {
-    await page.goto('/vi/element/cu/');
+    await page.goto('/vi/chemistry/element/cu/');
     const gallery = page.getByRole('region', { name: 'Thư viện ảnh' });
     await gallery.scrollIntoViewIfNeeded();
     const thumbs = gallery.getByRole('button', { name: /^Xem ảnh lớn/ });
@@ -25,12 +25,12 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('history section appears for priority elements only', async ({ page }) => {
-    await page.goto('/vi/element/cu/');
+    await page.goto('/vi/chemistry/element/cu/');
     const history = page.getByRole('region', { name: 'Lịch sử' });
     await expect(history).toContainText('Các mốc chính');
     await expect(history.getByRole('link', { name: /dòng thời gian/i })).toBeVisible();
 
-    await page.goto('/vi/element/og/');
+    await page.goto('/vi/chemistry/element/og/');
     await expect(page.getByRole('region', { name: 'Lịch sử' })).toHaveCount(0);
     await expect(page.getByRole('region', { name: 'Thư viện ảnh' })).toHaveCount(0);
   });
@@ -52,7 +52,7 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
       .getByRole('link', { name: /Oxi \(O\)/ })
       .first()
       .click();
-    await expect(page).toHaveURL(/\/vi\/element\/o\/$/);
+    await expect(page).toHaveURL(/\/vi\/chemistry\/element\/o\/$/);
   });
 
   test('lessons list, interactive balance widget and practice quiz', async ({ page }) => {
@@ -103,7 +103,7 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('virtual lab: ready-made experiment shows observations', async ({ page }) => {
-    await page.goto('/vi/lab/?r=agno3-nacl');
+    await page.goto('/vi/chemistry/lab/?r=agno3-nacl');
     await expect(page.getByRole('heading', { level: 2 }).first()).toContainText('Bạc nitrat');
     await expect(page.getByRole('note')).toContainText('Cần cẩn thận');
     await page.getByRole('button', { name: 'Trộn' }).click();
@@ -116,7 +116,7 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('virtual lab: playback controls pause, scrub and narrate', async ({ page }) => {
-    await page.goto('/vi/lab/?r=agno3-nacl');
+    await page.goto('/vi/chemistry/lab/?r=agno3-nacl');
     await page.getByRole('button', { name: 'Trộn' }).click();
     const slider = page.getByRole('slider', { name: 'Tiến độ thí nghiệm' });
     await expect(slider).toBeVisible();
@@ -133,7 +133,7 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('builder: recognises a library compound drawn in any atom order', async ({ page }) => {
-    await page.goto('/vi/builder/');
+    await page.goto('/vi/chemistry/builder/');
     const input = page.locator('#smiles-in');
     // RDKit (WASM) nạp một lần khi vào trang: chờ nút Vẽ sẵn sàng
     await input.fill('OCC');
@@ -151,11 +151,11 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
   });
 
   test('virtual lab: heat is required and free mode matches reagents', async ({ page }) => {
-    await page.goto('/vi/lab/?r=caco3-heat');
+    await page.goto('/vi/chemistry/lab/?r=caco3-heat');
     await page.getByRole('button', { name: 'Trộn' }).click();
     await expect(page.getByRole('status')).toContainText('cần đun nóng');
 
-    await page.goto('/vi/lab/');
+    await page.goto('/vi/chemistry/lab/');
     await page.getByRole('tab', { name: 'Tự chọn hoá chất' }).click();
     await page.getByRole('button', { name: 'AgNO3', exact: true }).click();
     await page.getByRole('button', { name: 'NaCl', exact: true }).click();
@@ -193,10 +193,10 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
     await page.goto('/vi/khong-co-trang/');
     await expect(page.getByRole('heading', { name: 'Không tìm thấy trang' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Page not found' })).toBeHidden();
-    await expect(page).toHaveTitle('404 · Nguyên tố');
+    await expect(page).toHaveTitle('404 · Khoa học');
 
     await page.goto('/en/nothing-here/');
     await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible();
-    await expect(page.getByRole('link', { name: 'Back to the periodic table' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Back to home' })).toBeVisible();
   });
 });

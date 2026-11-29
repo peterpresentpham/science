@@ -1,7 +1,7 @@
 /**
  * Tải vạch phổ phát xạ vùng nhìn thấy (380–750 nm) của nguyên tử trung hoà (X I) từ NIST ASD.
  * Kết quả raw/spectra.json được commit, chỉ chạy lại khi cần (cần mạng, ~2 phút):
- *   pnpm --filter @chem/data fetch:spectra
+ *   pnpm --filter @science/data fetch:spectra
  *
  * Nguồn: Kramida, A., Ralchenko, Yu., Reader, J. and NIST ASD Team, NIST Atomic Spectra Database,
  * https://physics.nist.gov/asd (dữ liệu của chính phủ Mỹ, dùng tự do, cần trích dẫn).

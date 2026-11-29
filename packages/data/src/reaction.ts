@@ -30,7 +30,7 @@ export const FORMS = [
 ] as const;
 
 export const Species = z.object({
-  /** Dạng `parseFormula` của @chem/core đọc được: 'CuSO4', 'Cu(OH)2', 'Ba(OH)2*8H2O', 'H3O^+' */
+  /** Dạng `parseFormula` của @science/chem đọc được: 'CuSO4', 'Cu(OH)2', 'Ba(OH)2*8H2O', 'H3O^+' */
   formula: z.string(),
   state: z.enum(STATES),
   /** Màu ở trạng thái này (dung dịch, chất rắn, khí). Không ghi = không màu */

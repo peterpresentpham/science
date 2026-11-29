@@ -1,5 +1,5 @@
-import { electronConfiguration, isException, unpairedElectrons } from '@chem/core';
-import type { ElementFull, ElementLite } from '@chem/data';
+import { electronConfiguration, isException, unpairedElectrons } from '@science/chem';
+import type { ElementFull, ElementLite } from '@science/data';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useId } from 'react';
@@ -269,7 +269,7 @@ export function PrevNext({ z, onSelect }: { z: number; onSelect?: (slug: string)
         {content}
       </button>
     ) : (
-      <Link href={`/element/${e.slug}`} className={cls}>
+      <Link href={`/chemistry/element/${e.slug}`} className={cls}>
         {content}
       </Link>
     );

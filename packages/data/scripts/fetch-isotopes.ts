@@ -1,7 +1,7 @@
 /**
  * Tải trạng thái cơ bản của mọi hạt nhân đã biết từ IAEA LiveChart of Nuclides (dữ liệu NUBASE/ENSDF).
  * Kết quả raw/isotopes.json được commit, chỉ chạy lại khi cần (cần mạng, 1 yêu cầu ~900 KB):
- *   pnpm --filter @chem/data fetch:isotopes
+ *   pnpm --filter @science/data fetch:isotopes
  *
  * Nguồn: IAEA Nuclear Data Section, LiveChart of Nuclides, https://nds.iaea.org/relnsd/vcharthtml/VChartHTML.html
  * (dữ liệu mở, cần trích dẫn).

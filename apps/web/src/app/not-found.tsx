@@ -12,7 +12,7 @@ try{l=localStorage.getItem("${LOCALE_STORAGE_KEY}")||"";t=localStorage.getItem("
 var m=p.replace("${BASE}","").match(/^\\/(vi|en)(\\/|$)/);
 if(m)l=m[1];else if(l!=="vi"&&l!=="en"){var n=(navigator.languages||[navigator.language||""]).join(",").toLowerCase();l=/(^|,)vi/.test(n)||!/(^|,)en/.test(n)?"vi":"en"}
 d.setAttribute("data-l",l);d.lang=l;
-if(t==="dark")d.setAttribute("data-theme","dark")})();`;
+if(t!=="light")d.setAttribute("data-theme","dark")})();`;
 
 const css = `
 html[data-l='en'] [lang='vi'], html[data-l='vi'] [lang='en'] { display: none; }
@@ -22,21 +22,21 @@ const TEXT = {
   vi: {
     title: 'Không tìm thấy trang',
     body: 'Nguyên tố số 404 chưa từng được phát hiện. Trang bạn tìm không tồn tại hoặc đã đổi địa chỉ.',
-    home: 'Về bảng tuần hoàn',
+    home: 'Về trang chủ',
     links: [
       ['learn', 'Ôn tập'],
-      ['tools', 'Công cụ'],
-      ['builder', 'Dựng phân tử'],
+      ['chemistry', 'Bảng tuần hoàn'],
+      ['physics/particles', 'Hạt cơ bản'],
     ],
   },
   en: {
     title: 'Page not found',
     body: "Element 404 has never been discovered. The page you're looking for doesn't exist or has moved.",
-    home: 'Back to the periodic table',
+    home: 'Back to home',
     links: [
       ['learn', 'Learn'],
-      ['tools', 'Tools'],
-      ['builder', 'Molecule builder'],
+      ['chemistry', 'Periodic table'],
+      ['physics/particles', 'Particles'],
     ],
   },
 } as const;
@@ -46,7 +46,7 @@ export default function NotFound() {
     <html lang="vi" suppressHydrationWarning>
       <head>
         <meta name="robots" content="noindex" />
-        <title>404 · Nguyên tố</title>
+        <title>404 · Khoa học</title>
         <style dangerouslySetInnerHTML={{ __html: css }} />
         <script dangerouslySetInnerHTML={{ __html: script }} />
       </head>

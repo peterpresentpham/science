@@ -1,4 +1,4 @@
-/** Kiểm tra ngân hàng, tính lại đáp án số và cân bằng phương trình bằng @chem/core. */
+/** Kiểm tra ngân hàng, tính lại đáp án số và cân bằng phương trình bằng @science/chem. */
 import {
   balance,
   ionConfiguration,
@@ -8,7 +8,7 @@ import {
   stoichiometry,
   SYMBOLS,
   totalElectrons,
-} from '@chem/core';
+} from '@science/chem';
 
 import { type Question, Quiz, QUIZ_TOPICS } from '../src/quiz.ts';
 import { ensure, loadCurated, unique } from './learning-utils.ts';
@@ -119,7 +119,7 @@ for (const { file, data: quiz } of quizzes) {
       ensure(Number.isFinite(answer), `${question.id}: kết quả không hữu hạn`);
       ensure(
         Math.abs(answer - question.answer) <= Math.max(question.tolerance, 1e-10),
-        `${question.id}: ghi ${question.answer}, @chem/core tính ${answer}`
+        `${question.id}: ghi ${question.answer}, @science/chem tính ${answer}`
       );
       numeric++;
     }

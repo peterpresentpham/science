@@ -1,5 +1,5 @@
-import { type HumanFact, humanScale } from '@chem/core';
-import type { ElementLite } from '@chem/data';
+import { type HumanFact, humanScale } from '@science/chem';
+import type { ElementLite } from '@science/data';
 import {
   Atom,
   Hand,
@@ -18,7 +18,7 @@ import { formatBig, formatNumber } from '@/lib/format';
 
 /**
  * "Nói cho dễ hình dung": số liệu khô đổi thành phép so sánh với thứ quen thuộc.
- * Tính hoàn toàn từ dữ liệu có sẵn (logic ở @chem/core/human-scale), nên nguyên tố nào cũng có.
+ * Tính hoàn toàn từ dữ liệu có sẵn (logic ở @science/chem/human-scale), nên nguyên tố nào cũng có.
  */
 export function HumanScale({ el }: { el: ElementLite }) {
   const t = useTranslations('humanScale');

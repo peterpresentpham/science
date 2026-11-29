@@ -1,5 +1,5 @@
-import { isRadioactive } from '@chem/core';
-import type { ElementLite, PhotoCredit } from '@chem/data';
+import { isRadioactive } from '@science/chem';
+import type { ElementLite, PhotoCredit } from '@science/data';
 import { Radiation } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 

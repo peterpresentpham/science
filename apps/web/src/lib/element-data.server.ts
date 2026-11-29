@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import type { ElementFull } from '@chem/data';
+import type { ElementFull } from '@science/data';
 
 /** Chỉ chạy lúc build (Server Component). Đọc cùng file JSON mà panel tải phía client. */
 export async function readElement(slug: string): Promise<ElementFull> {

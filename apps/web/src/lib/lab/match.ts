@@ -1,4 +1,4 @@
-import type { Reaction, Species } from '@chem/data/reaction';
+import type { Reaction, Species } from '@science/data/reaction';
 
 /** Một hoá chất trên kệ (gộp theo công thức; lấy dạng của lần xuất hiện đầu tiên). */
 export interface Reagent {

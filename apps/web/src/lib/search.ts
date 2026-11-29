@@ -1,5 +1,5 @@
-import type { ElementLite } from '@chem/data';
-import { type LensId, normalizeSearch } from '@chem/data/lenses';
+import type { ElementLite } from '@science/data';
+import { type LensId, normalizeSearch } from '@science/data/lenses';
 
 /** Bỏ dấu tiếng Việt + chữ thường: "Lưu huỳnh" → "luu huynh", "Đồng" → "dong". */
 export const normalizeVi = normalizeSearch;

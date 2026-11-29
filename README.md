@@ -1,14 +1,21 @@
-# Nguyên tố: Bảng tuần hoàn tương tác
+# Khoa học: hoá học, vật lý và sinh học tương tác
 
 Web **hoàn toàn tĩnh** (Next.js static export), không có backend và không cần tài khoản.
-Xem ý tưởng ở [`docs/y-tuong-bang-tuan-hoan.md`](docs/y-tuong-bang-tuan-hoan.md) và kế hoạch ở [`docs/ke-hoach-implement.md`](docs/ke-hoach-implement.md).
+Giải thích khoa học tự nhiên bằng hình ảnh tương tác, chia theo mảng: Hoá học (`/chemistry`), Vật lý (`/physics`), Sinh học (`/biology`).
+Tài liệu (tiếng Việt):
+
+- [`docs/kien-truc.md`](docs/kien-truc.md): package, URL, dữ liệu, quy ước, cách thêm mảng, SEO, offline, giao diện
+- [`docs/tinh-nang.md`](docs/tinh-nang.md): tính năng hiện có, hạn chế, việc chờ quyết định, ý tưởng
+- [`docs/noi-dung.md`](docs/noi-dung.md): nguyên tắc nội dung, văn phong, nguồn dữ liệu, mục cần duyệt
 
 ## Cấu trúc
 
 ```
 apps/web         Next.js (App Router, output: "export"), next-intl (vi/en), Tailwind v4
-packages/core    @chem/core: logic hoá học thuần TS (cấu hình electron, ...), test bằng Vitest
-packages/data    @chem/data: pipeline dữ liệu (PubChem + Bowserinator → Zod → dist/*.json)
+packages/chem    @science/chem: logic hoá học thuần TS (cấu hình electron, ...), test bằng Vitest
+packages/physics @science/physics: dữ liệu và logic vật lý (Mô hình Chuẩn, đơn vị, lực cơ bản)
+packages/bio     @science/bio: dữ liệu và logic sinh học (tế bào miễn dịch, đáp ứng miễn dịch)
+packages/data    @science/data: pipeline dữ liệu (PubChem + Bowserinator → Zod → dist/*.json)
 ```
 
 ## Lệnh
@@ -18,7 +25,7 @@ pnpm install
 pnpm dev               # build dữ liệu rồi chạy http://localhost:3011/vi/
 pnpm build             # build dữ liệu + web; trang tĩnh nằm ở apps/web/out
 pnpm check             # format + lint + typecheck + test + build + e2e
-pnpm test              # unit test (core, data, web)
+pnpm test              # unit test (chem, physics, data, web)
 pnpm e2e               # Playwright trên bản build tĩnh (cần build trước)
 pnpm lint              # ESLint (lint:fix để tự sửa)
 pnpm format            # Prettier (format:check)

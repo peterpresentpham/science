@@ -1,6 +1,6 @@
 /**
  * Gộp raw/ + curated/ → kiểm tra bằng Zod → dist/.
- * Chạy: pnpm --filter @chem/data build
+ * Chạy: pnpm --filter @science/data build
  */
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -13,7 +13,7 @@ import {
   isRadioactive,
   shells,
   toNotation,
-} from '@chem/core';
+} from '@science/chem';
 import { z } from 'zod';
 
 import { COMPOUND_CRYSTALS } from '../curated/compound-crystals.ts';

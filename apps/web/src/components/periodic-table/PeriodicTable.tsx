@@ -1,7 +1,7 @@
 'use client';
 
-import type { Category, ElementLite } from '@chem/data';
-import type { LensId, PhoneRisk } from '@chem/data/lenses';
+import type { Category, ElementLite } from '@science/data';
+import type { LensId, PhoneRisk } from '@science/data/lenses';
 import { Pause, Play } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { useLocale, useTranslations } from 'next-intl';
@@ -189,7 +189,7 @@ export function PeriodicTable({ elements }: { elements: ElementLite[] }) {
   const viewSwitch = <ViewSwitch current={currentView} onChange={setView} />;
 
   const hrefFor = useCallback(
-    (slug: string) => `${BASE_PATH}/${locale}/element/${slug}/`,
+    (slug: string) => `${BASE_PATH}/${locale}/chemistry/element/${slug}/`,
     [locale]
   );
 
@@ -283,7 +283,10 @@ export function PeriodicTable({ elements }: { elements: ElementLite[] }) {
             aria-label={t('label')}
             onKeyDown={onKeyDown}
             onBlur={onBlur}
-            className={cn('grid gap-1', wide ? 'min-w-[88rem]' : 'min-w-[58rem]')}
+            className={cn(
+              'scan-sweep relative grid gap-1',
+              wide ? 'min-w-[88rem]' : 'min-w-[58rem]'
+            )}
             style={{
               gridTemplateColumns: `repeat(${wide ? 32 : 18}, minmax(0, 1fr))`,
               gridTemplateRows: wide ? 'repeat(7, auto)' : 'repeat(7, auto) 0.9rem repeat(2, auto)',

@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test.describe('M6: đồng vị, bảng 3D, offline', () => {
   test('carbon lists isotopes and simulates C-14 decay', async ({ page }) => {
-    await page.goto('/vi/element/c/#hoc-hoa');
+    await page.goto('/vi/chemistry/element/c/#hoc-hoa');
     const card = page.getByRole('region', { name: /Đồng vị/ });
     await card.scrollIntoViewIfNeeded();
     await expect(card).toContainText('14 đồng vị đã biết');
@@ -17,7 +17,7 @@ test.describe('M6: đồng vị, bảng 3D, offline', () => {
   });
 
   test('nuclide chart loads and describes the hovered nucleus', async ({ page }) => {
-    await page.goto('/vi/element/u/#hoc-hoa');
+    await page.goto('/vi/chemistry/element/u/#hoc-hoa');
     // Bản đồ chỉ tải khi khung lọt vào màn hình: cuộn tới tiêu đề trước
     await page
       .getByRole('heading', { name: 'Vị trí trên bản đồ hạt nhân' })
@@ -28,7 +28,7 @@ test.describe('M6: đồng vị, bảng 3D, offline', () => {
 
   test('3D table toggles on and opens the element panel', async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 900 });
-    await page.goto('/vi/');
+    await page.goto('/vi/chemistry/');
     const toggle = page.getByRole('button', { name: 'Bảng 3D' });
     await toggle.click();
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');

@@ -2,8 +2,8 @@ import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 
-import compoundsJson from '@chem/data/compounds.json';
 import type { MainModule } from '@rdkit/rdkit';
+import compoundsJson from '@science/data/compounds.json';
 import { beforeAll, describe, expect, it } from 'vitest';
 
 import { buildIndex, canonicalKey } from '../src/lib/builder/recognize';

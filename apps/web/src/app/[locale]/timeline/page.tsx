@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import type { TimelineEvent } from '@chem/data';
+import type { TimelineEvent } from '@science/data';
 import type { Metadata } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
@@ -25,7 +25,7 @@ export async function generateMetadata({
   });
 }
 
-/** Mốc lý thuyết/ phương pháp/ bảng tuần hoàn (GPT biên soạn) cộng năm phát hiện của từng nguyên tố. */
+/** Mốc lý thuyết, phương pháp, bảng tuần hoàn, miễn dịch học (biên soạn tay) cộng năm phát hiện của từng nguyên tố. */
 export default async function TimelinePage({ params }: PageProps<'/[locale]/timeline'>) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -44,6 +44,7 @@ export default async function TimelinePage({ params }: PageProps<'/[locale]/time
       title: e.title[l],
       text: e.text[l],
       source: e.source,
+      page: e.page,
       yearLabel: formatYear(e.year, l),
     })),
     ...ELEMENTS.filter((e) => e.discoveryYear != null).map((e) => ({

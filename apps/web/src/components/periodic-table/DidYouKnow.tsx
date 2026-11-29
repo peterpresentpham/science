@@ -1,6 +1,6 @@
 'use client';
 
-import type { ElementLite } from '@chem/data';
+import type { ElementLite } from '@science/data';
 import { ArrowRight, Shuffle } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useMemo, useSyncExternalStore } from 'react';

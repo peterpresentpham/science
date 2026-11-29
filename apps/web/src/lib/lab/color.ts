@@ -1,4 +1,4 @@
-import type { Color } from '@chem/data/reaction';
+import type { Color } from '@science/data/reaction';
 
 /** Màu mặc định của chất lỏng "không màu": vẫn cần thấy được mực nước trong ống. */
 const WATER = { hex: '#cfe8f5', opacity: 0.4 };

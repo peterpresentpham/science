@@ -1,5 +1,5 @@
 /** Kiểm tra bộ thẻ, công thức, điện tích ion và liên kết CID theo danh mục đã tuyển. */
-import { parseFormula, SYMBOLS } from '@chem/core';
+import { parseFormula, SYMBOLS } from '@science/chem';
 
 import { PRIORITY } from '../curated/compounds.ts';
 import { Deck } from '../src/flashcard.ts';

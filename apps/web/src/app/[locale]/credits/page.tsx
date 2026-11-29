@@ -70,7 +70,7 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
                   className="size-10 shrink-0 rounded-lg"
                 />
                 <Link
-                  href={`/element/${e.slug}`}
+                  href={`/chemistry/element/${e.slug}`}
                   className="w-32 shrink-0 font-medium hover:underline"
                 >
                   {e.z}. {name(e)}
@@ -117,7 +117,7 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
             e.gallery.map((g, i) => (
               <li key={`${e.z}-${i}`} className="flex flex-wrap items-baseline gap-x-3 px-3 py-2">
                 <Link
-                  href={`/element/${e.slug}`}
+                  href={`/chemistry/element/${e.slug}`}
                   className="w-32 shrink-0 font-medium hover:underline"
                 >
                   {e.z}. {name(e)}
@@ -186,6 +186,42 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
               NIST Atomic Spectra Database
             </a>{' '}
             (NIST, public domain): vạch phổ phát xạ
+          </li>
+          <li>
+            <a href="https://pdg.lbl.gov/" className="hover:underline">
+              Particle Data Group
+            </a>{' '}
+            (CC BY 4.0): {t('pdg')}
+          </li>
+          <li>
+            <a href="https://www.rcsb.org/structure/1HZH" className="hover:underline">
+              RCSB Protein Data Bank, 1HZH
+            </a>{' '}
+            (Saphire et al. 2001, CC0): {t('pdb')}
+          </li>
+          <li>
+            <a
+              href="https://openstax.org/details/books/anatomy-and-physiology-2e"
+              className="hover:underline"
+            >
+              OpenStax, Anatomy and Physiology 2e
+            </a>{' '}
+            (CC BY 4.0): {t('openstax')}
+          </li>
+          <li>
+            <a
+              href="https://github.com/ofrohn/d3-celestial/tree/7e720a3de062059d4c5400a379146a601d9010e0/data"
+              className="hover:underline"
+            >
+              d3-celestial (Olaf Frohn)
+            </a>{' '}
+            (BSD-3-Clause): {t('sky')}
+          </li>
+          <li>
+            <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html" className="hover:underline">
+              JPL Solar System Dynamics
+            </a>{' '}
+            (NASA, public domain): {t('jpl')}
           </li>
           <li>
             <a href="https://commons.wikimedia.org/" className="hover:underline">

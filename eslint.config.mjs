@@ -63,6 +63,8 @@ export default defineConfig([
     files: [
       'packages/data/scripts/**',
       'apps/web/scripts/**',
+      'packages/bio/scripts/**',
+      'packages/astro/scripts/**',
       '**/test/**',
       '**/e2e/**',
       '**/*.config.{ts,mjs,js}',

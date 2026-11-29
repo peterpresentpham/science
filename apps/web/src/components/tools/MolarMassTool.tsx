@@ -1,7 +1,7 @@
 'use client';
 
-import { massPercent, molarMass, parseFormula } from '@chem/core';
-import { zOf } from '@chem/core';
+import { massPercent, molarMass, parseFormula } from '@science/chem';
+import { zOf } from '@science/chem';
 import { useLocale, useTranslations } from 'next-intl';
 import { useMemo, useState } from 'react';
 
@@ -154,7 +154,7 @@ function Composition({
               <tr key={el} className="border-b border-border last:border-0">
                 <th scope="row" className="px-4 py-2 text-left font-normal">
                   <a
-                    href={e ? `${BASE_PATH}/${locale}/element/${e.slug}/` : undefined}
+                    href={e ? `${BASE_PATH}/${locale}/chemistry/element/${e.slug}/` : undefined}
                     className="hover:underline"
                   >
                     <span className="font-semibold">{el}</span>{' '}

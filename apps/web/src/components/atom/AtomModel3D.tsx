@@ -1,6 +1,6 @@
 'use client';
 
-import { mulberry32 } from '@chem/core';
+import { mulberry32 } from '@science/chem';
 import { useEffect, useRef } from 'react';
 import {
   AmbientLight,

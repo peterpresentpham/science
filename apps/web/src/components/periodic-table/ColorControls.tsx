@@ -1,6 +1,6 @@
 'use client';
 
-import type { Category } from '@chem/data';
+import type { Category } from '@science/data';
 import { RotateCcw } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 

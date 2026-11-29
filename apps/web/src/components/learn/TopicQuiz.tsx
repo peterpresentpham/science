@@ -1,6 +1,6 @@
 'use client';
 
-import type { Question, Quiz } from '@chem/data/quiz';
+import type { Question, Quiz } from '@science/data/quiz';
 import { useLocale, useTranslations } from 'next-intl';
 import { useMemo, useRef, useState } from 'react';
 

@@ -1,4 +1,4 @@
-import { LENS_IDS, type LensId } from '@chem/data/lenses';
+import { LENS_IDS, type LensId } from '@science/data/lenses';
 import { useCallback } from 'react';
 
 import { useUrlParam } from './url-state';

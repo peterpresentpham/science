@@ -1,4 +1,4 @@
-import type { DisplayToken } from '@chem/core';
+import type { DisplayToken } from '@science/chem';
 
 /** Công thức có chỉ số dưới / điện tích trên: H₂SO₄, SO₄²⁻ */
 export function FormulaText({ tokens, className }: { tokens: DisplayToken[]; className?: string }) {

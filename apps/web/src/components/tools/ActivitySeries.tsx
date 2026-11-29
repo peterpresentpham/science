@@ -1,6 +1,6 @@
 'use client';
 
-import { zOf } from '@chem/core';
+import { zOf } from '@science/chem';
 import { useLocale, useTranslations } from 'next-intl';
 import { useState } from 'react';
 
@@ -60,7 +60,7 @@ export function ActivitySeries() {
       <div className="space-y-3 rounded-3xl border border-border bg-surface p-5 shadow-card">
         <h2 className="font-display text-xl font-semibold">
           <a
-            href={`${BASE_PATH}/${locale}/element/${BY_Z.get(zOf(sel))?.slug}/`}
+            href={`${BASE_PATH}/${locale}/chemistry/element/${BY_Z.get(zOf(sel))?.slug}/`}
             className="hover:underline"
           >
             {sel} · {name(sel)}

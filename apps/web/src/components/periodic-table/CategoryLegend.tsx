@@ -1,7 +1,7 @@
 'use client';
 
-import type { Category } from '@chem/data';
-import { CATEGORIES } from '@chem/data/constants';
+import type { Category } from '@science/data';
+import { CATEGORIES } from '@science/data/constants';
 import { useTranslations } from 'next-intl';
 
 import { categoryColor } from '@/lib/elements';

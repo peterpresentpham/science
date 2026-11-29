@@ -1,6 +1,6 @@
 'use client';
 
-import type { Category } from '@chem/data';
+import type { Category } from '@science/data';
 import { ArrowDown } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 

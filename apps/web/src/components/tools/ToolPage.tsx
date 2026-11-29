@@ -12,7 +12,7 @@ export async function ToolPage({
   wide,
 }: {
   id: string;
-  /** Đường dẫn sau mã ngôn ngữ, vd. "/tools/balance/" (cho dữ liệu có cấu trúc) */
+  /** Đường dẫn sau mã ngôn ngữ, vd. "/chemistry/tools/balance/" (cho dữ liệu có cấu trúc) */
   path: string;
   children: React.ReactNode;
   wide?: boolean;
@@ -26,7 +26,8 @@ export async function ToolPage({
         data={[
           breadcrumbLd(locale, [
             [m('home'), '/'],
-            [t('hub.title'), '/tools/'],
+            [m('chemistry'), '/chemistry/'],
+            [t('hub.title'), '/chemistry/tools/'],
             [t(`${id}.title`), path],
           ]),
           webAppLd(locale, path, m(`tool.${id}.title`), m(`tool.${id}.description`)),
@@ -34,7 +35,7 @@ export async function ToolPage({
       />
       <header className="space-y-2">
         <Link
-          href="/tools"
+          href="/chemistry/tools"
           className="inline-flex items-center gap-1 text-sm text-muted hover:text-fg"
         >
           <ArrowLeft className="size-3.5" aria-hidden /> {t('hub.title')}
@@ -49,9 +50,9 @@ export async function ToolPage({
 
 export const TOOL_IDS = ['molar', 'balance', 'trends', 'solubility', 'activity'] as const;
 export const TOOL_PATH: Record<(typeof TOOL_IDS)[number], string> = {
-  molar: '/tools/molar-mass',
-  balance: '/tools/balance',
-  trends: '/tools/trends',
-  solubility: '/tools/solubility',
-  activity: '/tools/activity',
+  molar: '/chemistry/tools/molar-mass',
+  balance: '/chemistry/tools/balance',
+  trends: '/chemistry/tools/trends',
+  solubility: '/chemistry/tools/solubility',
+  activity: '/chemistry/tools/activity',
 };

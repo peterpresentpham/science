@@ -1,5 +1,5 @@
-import { isRadioactive } from '@chem/core';
-import type { ElementFull, SafetyLevel, UseIcon } from '@chem/data';
+import { isRadioactive } from '@science/chem';
+import type { ElementFull, SafetyLevel, UseIcon } from '@science/data';
 import {
   Battery,
   Building2,
@@ -47,7 +47,7 @@ import { useLocale, useTranslations } from 'next-intl';
 
 import { categoryInk, categoryTint } from '@/lib/elements';
 
-/** Danh sách đóng (USE_ICONS trong @chem/data/story): thiếu icon nào thì typecheck báo lỗi. */
+/** Danh sách đóng (USE_ICONS trong @science/data/story): thiếu icon nào thì typecheck báo lỗi. */
 const USE_ICON: Record<UseIcon, LucideIcon> = {
   Battery,
   Building2,

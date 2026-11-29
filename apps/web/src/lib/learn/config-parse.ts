@@ -1,4 +1,4 @@
-import { electronConfiguration, L_LETTER } from '@chem/core';
+import { electronConfiguration, L_LETTER } from '@science/chem';
 
 /** Lõi khí hiếm có thể viết tắt ở đầu: [Ar] 3d6 4s2 */
 const CORE: Record<string, number> = { He: 2, Ne: 10, Ar: 18, Kr: 36, Xe: 54, Rn: 86 };

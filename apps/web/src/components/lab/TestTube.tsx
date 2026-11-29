@@ -1,4 +1,4 @@
-import type { Reaction, Species } from '@chem/data/reaction';
+import type { Reaction, Species } from '@science/data/reaction';
 import { useId } from 'react';
 
 import { clamp01, mixColor, rgba, solidColor } from '@/lib/lab/color';

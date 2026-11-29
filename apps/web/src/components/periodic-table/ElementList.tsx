@@ -1,7 +1,7 @@
 'use client';
 
-import type { Category, ElementLite } from '@chem/data';
-import { LENS_IDS, type LensId } from '@chem/data/lenses';
+import type { Category, ElementLite } from '@science/data';
+import { LENS_IDS, type LensId } from '@science/data/lenses';
 import { Search, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useDeferredValue, useMemo, useState } from 'react';

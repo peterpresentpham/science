@@ -1,8 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import type { Lesson } from '@chem/data/lesson';
-import type { Quiz } from '@chem/data/quiz';
+import type { Lesson } from '@science/data/lesson';
+import type { Quiz } from '@science/data/quiz';
 
 const read = async <T>(name: string): Promise<T> =>
   JSON.parse(

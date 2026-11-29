@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Nguyên tố: Interactive periodic table of all 118 elements",
+    "title": "Interactive periodic table of all 118 elements",
     "description": "Interactive periodic table: all 118 elements with electron configurations, atomic masses and 3D atom models, plus an equation balancer and molar mass calculator.",
-    "home": "Periodic table",
+    "home": "Home",
     "elementTitle": "{name} ({symbol}): electron configuration, atomic mass, properties",
     "elementDescription": "{name} ({symbol}), element {z} ({category}): atomic mass {mass}, electron configuration {config}, {protons} protons, {neutrons} neutrons. Uses, 3D model, properties.",
     "compareDescription": "Compare up to 3 chemical elements visually: electronegativity, atomic radius, ionization energy, melting point and density.",
@@ -31,9 +31,34 @@
         "description": "Charts of electronegativity, atomic radius, ionization energy and more against atomic number, plus scatter plots of any two properties for 118 elements."
       }
     },
-    "timelineDescription": "Chemistry timeline: milestones in theory, atomic models, the periodic table and the discovery year of each element.",
+    "timelineDescription": "Science timeline: milestones in theory, atomic models, the periodic table, the discovery year of each element, and immunology.",
     "lessonsDescription": "Six Chemistry 10 lessons: atomic structure, the periodic table, bonding, redox, energy and reaction rate.",
-    "labDescription": "Virtual chemistry lab: 50 reactions (precipitation, gas, redox, combustion, decomposition) with animated colours, bubbles, heat and light."
+    "labDescription": "Virtual chemistry lab: 50 reactions (precipitation, gas, redox, combustion, decomposition) with animated colours, bubbles, heat and light.",
+    "chemistry": "Chemistry",
+    "physics": "Physics",
+    "siteTitle": "Science: interactive chemistry, physics and biology",
+    "siteDescription": "Explore natural science through interactive visuals: a periodic table of all 118 elements, a virtual lab, the Standard Model's 17 elementary particles and the human immune system.",
+    "physicsDescription": "Particle physics made visual: the Standard Model's 17 particles, the four fundamental forces, and a scale from atoms down to quarks.",
+    "particlesDescription": "Interactive Standard Model chart: 6 quarks, 6 leptons, 4 gauge bosons and the Higgs boson, with mass, charge and spin from PDG data.",
+    "particleTitle": "{name} ({symbol}): mass, charge, spin",
+    "particleDescription": "{name} ({symbol}): mass {mass}, charge {charge} e, spin {spin}. Forces, lifetime and the story of its discovery.",
+    "biology": "Biology",
+    "biologyDescription": "Visual biology: the human immune system, its innate and adaptive lines of defence, the immune cells and how they work together.",
+    "immunityDescription": "What happens after a scratch? Follow neutrophils, macrophages, dendritic cells, T cells, B cells and antibodies from the first minute to years later, interactively.",
+    "plantsDescription": "Small houseplants and terrariums: 12 example plants with light, water and humidity needs, terrarium suitability, and the science behind their leaf colours.",
+    "leafColorsDescription": "Why are leaves green, and why are some red, purple, white-patched or shimmering blue? An interactive leaf spectrometer: tune chlorophyll, carotenoids and anthocyanins and watch the colour change.",
+    "immuneCellsDescription": "The family tree of 13 immune cells: from stem cells in the bone marrow through the myeloid and lymphoid lines. Click each cell to see what it does, where it lives and how long.",
+    "memoryDescription": "Why you usually don't get sick the second time you meet the same germ, and how vaccines train the immune system. Simulate IgM, IgG and germ levels after a first and second encounter.",
+    "antibodiesDescription": "What antibodies look like and how the body makes billions of kinds: a real 3D model of a human antibody, B-cell clonal selection, V(D)J gene shuffling and the five antibody classes.",
+    "herdDescription": "Why vaccination protects even people who can't be vaccinated: simulate an outbreak in 400 people with the R0 of flu, COVID-19, polio and measles, and the herd-immunity threshold 1 − 1/R0.",
+    "bloodTypesDescription": "What blood types A, B, AB, O and Rh are, and why mismatched blood makes red cells clump. Pick a donor and a recipient, watch the antibodies react, plus an 8 × 8 compatibility table.",
+    "disordersDescription": "Allergy, autoimmunity, immunodeficiency and cytokine storms: an interactive grid of what the immune system targets and how hard; the three steps of an allergy; CD4 counts in HIV with and without treatment.",
+    "mythsDescription": "12 things people often say about immunity and vaccines: guess myth or fact, then read the explanation with a source.",
+    "astronomy": "Astronomy",
+    "astronomyDescription": "Astronomy through interactive visuals: the Sun's path through the constellations, precession, and the real story behind the 12 zodiac signs.",
+    "zodiacDescription": "Why there are 12 zodiac signs: the Sun crosses 13 constellations of very unequal width, and the Babylonians split its path into 12 × 30°. Drag the date to see the Sun, Moon and planets against real stars.",
+    "zodiacSkyDescription": "Precession moved the spring equinox from Aries into Pisces and changes the pole star. Enter your birthday to compare your horoscope sign with the constellation the Sun was really in, including Ophiuchus.",
+    "zodiacTestsDescription": "Astrology has been tested many times: Carlson's double-blind experiment, time twins, the Mars effect, birth month and the southern hemisphere, the doctor's pull versus Mars, and the Forer effect."
   },
   "nav": {
     "table": "Periodic table",
@@ -48,7 +73,26 @@
     "lessons": "Lessons",
     "lab": "Virtual lab",
     "menu": "Menu",
-    "more": "More"
+    "more": "More",
+    "physicsHome": "Overview",
+    "particles": "Particles",
+    "shared": "Learning",
+    "domains": "Science areas",
+    "biologyHome": "Overview",
+    "immunity": "Immune system",
+    "plants": "Houseplants",
+    "leafColors": "Leaf colours",
+    "immuneCells": "Immune cells",
+    "immuneMemory": "Immune memory",
+    "antibodies": "Antibodies",
+    "herd": "Herd immunity",
+    "bloodTypes": "Blood types",
+    "disorders": "When immunity goes wrong",
+    "myths": "Myth or fact",
+    "astronomyHome": "Overview",
+    "zodiac": "The 12 zodiac signs",
+    "zodiacSky": "A shifted sky",
+    "zodiacTests": "Astrology and science"
   },
   "table": {
     "label": "Periodic table of the chemical elements",
@@ -139,7 +183,7 @@
     }
   },
   "footer": {
-    "data": "Data: PubChem (NIH) and Bowserinator/Periodic-Table-JSON (CC BY-SA 3.0).",
+    "data": "Data: PubChem, NIST, Particle Data Group and other open sources (see Credits).",
     "offline": "Use offline",
     "privacy": "Privacy"
   },
@@ -178,7 +222,12 @@
     "galleryIntro": "Photos in each element page's gallery, from Wikimedia Commons. Click the author's name to see the original and its licence.",
     "libs": "Open-source libraries",
     "libsIntro": "The site is built with the libraries below (licence in brackets). Thanks to their authors.",
-    "wiki": "Wikimedia Commons: images in the element page gallery (licence shown on each image)"
+    "wiki": "Wikimedia Commons: images in the element page gallery (licence shown on each image)",
+    "pdg": "masses, charges, spins and lifetimes of elementary particles (S. Navas et al., Phys. Rev. D 110, 030001, 2024); neutrino mass limit from KATRIN (2025)",
+    "pdb": "3D antibody model",
+    "openstax": "reference for the immune-system pages (rewritten, not copied)",
+    "sky": "Hipparcos star positions, IAU constellation lines and boundaries",
+    "jpl": "approximate orbital elements of the planets"
   },
   "friendly": {
     "roomTemp": "{phase} at room temperature",
@@ -911,7 +960,8 @@
       "multiHint": "Select all correct answers.",
       "numberHint": "Enter a number (. or , both work) {unit}",
       "elementHint": "Enter the element's symbol or name",
-      "correct": "Correct!"
+      "correct": "Correct!",
+      "biologyTag": "Biology"
     },
     "progress": {
       "stats": {
@@ -1081,8 +1131,8 @@
     "toTimeline": "See the chemistry timeline"
   },
   "timeline": {
-    "title": "Chemistry timeline",
-    "intro": "From Lavoisier to today: milestones in theory, atomic models, the periodic table, and the year each element was discovered.",
+    "title": "Science timeline",
+    "intro": "From Jenner's vaccine and Lavoisier's table to today: milestones in theory, atomic models, the periodic table, the discovery year of every element, and milestones in immunology.",
     "filter": "Filter by type",
     "count": "{count} events",
     "century": "Century {n}",
@@ -1095,7 +1145,8 @@
       "table": "Periodic table",
       "atom-model": "Atomic models",
       "industry": "Industry",
-      "naming": "Naming"
+      "naming": "Naming",
+      "immunology": "Immunology"
     }
   },
   "lesson": {
@@ -1247,6 +1298,1544 @@
       "title": "Report a content error",
       "body": "Spotted wrong science or data? Let us know so we can fix it.",
       "link": "Send a report →"
+    }
+  },
+  "domains": {
+    "chemistry": {
+      "name": "Chemistry",
+      "eyebrow": "118 elements · reactions · molecules",
+      "blurb": "An interactive periodic table, 3D compounds, a virtual lab and calculators."
+    },
+    "physics": {
+      "name": "Physics",
+      "eyebrow": "17 particles · 4 forces",
+      "blurb": "Step inside the atom: quarks, leptons, force carriers and the Higgs boson."
+    },
+    "biology": {
+      "name": "Biology",
+      "eyebrow": "Immune system · Plants and leaf colour",
+      "blurb": "How the body defends itself, and why some leaves aren't green: follow immune cells, tune a leaf's pigments."
+    },
+    "astronomy": {
+      "name": "Astronomy",
+      "eyebrow": "Ecliptic · 13 constellations · precession",
+      "blurb": "The real story behind the 12 zodiac signs: the Sun's path, real stars, and why today's sky differs from the Babylonians'."
+    }
+  },
+  "home": {
+    "eyebrow": "Natural science, made visual",
+    "title": "From cells to quarks, explore it yourself.",
+    "intro": "Questions about the natural world, answered with interactive visuals instead of dry formulas. Pick an area to start.",
+    "scaleTitle": "A ladder of sizes",
+    "scaleIntro": "Each step is about ten to thousands of times smaller than the last. Biology lives among cells and bacteria, chemistry among molecules and atoms, and particle physics keeps going inside the nucleus.",
+    "sharedTitle": "Learn and review",
+    "sharedIntro": "Lessons, flashcards, quizzes and a timeline shared by every area.",
+    "shared": {
+      "learn": "Spaced-repetition flashcards and topic quizzes.",
+      "lessons": "Short readings with interactive figures and practice questions.",
+      "timeline": "Discoveries and big ideas through time."
+    }
+  },
+  "scale": {
+    "molecule": {
+      "name": "Molecule",
+      "desc": "Atoms bonded together, like water or sugar."
+    },
+    "atom": {
+      "name": "Atom",
+      "desc": "A tiny nucleus with electrons around it. 118 kinds, arranged in the periodic table."
+    },
+    "nucleus": {
+      "name": "Nucleus",
+      "desc": "Protons and neutrons, about 10,000 times smaller than the atom yet holding nearly all its mass."
+    },
+    "nucleon": {
+      "name": "Proton and neutron",
+      "desc": "Each is three quarks held together by gluons."
+    },
+    "quark": {
+      "name": "Quarks and electrons",
+      "desc": "Elementary particles: no inner structure has shown up in any experiment so far."
+    },
+    "cell": {
+      "name": "Immune cell",
+      "desc": "A neutrophil is about 10–12 µm across, several times thinner than a hair."
+    },
+    "bacterium": {
+      "name": "Bacterium",
+      "desc": "A staphylococcus is only about 1 µm wide; one macrophage can swallow many."
+    },
+    "virus": {
+      "name": "Virus",
+      "desc": "About ten times smaller than a bacterium; an influenza virus is about 100 nm across."
+    }
+  },
+  "physics": {
+    "hub": {
+      "eyebrow": "Particle physics",
+      "title": "What is matter made of?",
+      "intro": "Everything you can touch is made of three particles: up quarks, down quarks and electrons. The Standard Model describes 17 elementary particles and three of nature's four forces, and agrees with almost every experiment ever done.",
+      "smTitle": "The Standard Model",
+      "smIntro": "Click a particle to see its mass, charge, spin and how it was discovered.",
+      "smCta": "Open the full chart",
+      "forcesTitle": "The four fundamental forces",
+      "forcesIntro": "Every interaction in nature comes down to four forces. Three are carried by bosons in the Standard Model; gravity is not (yet).",
+      "forcesNote": "Relative strength is an order of magnitude at proton-sized distances, with the strong force set to 1.",
+      "scaleTitle": "Where is it inside an atom?",
+      "scaleIntro": "From molecules down to quarks. The first three steps belong to Chemistry, the last two to particle physics."
+    },
+    "sm": {
+      "title": "The Standard Model chart",
+      "intro": "The 17 known elementary particles: 12 matter particles (fermions) in three generations, 4 force carriers and the Higgs boson. Each tile shows mass, charge and spin.",
+      "generation": "Generation {n}",
+      "row": {
+        "1": "Quarks",
+        "2": "Quarks",
+        "3": "Leptons",
+        "4": "Leptons"
+      },
+      "kind": {
+        "quark": "Quark",
+        "lepton": "Lepton",
+        "gauge": "Gauge boson",
+        "scalar": "Scalar boson"
+      },
+      "legendNote": "Top of each tile: mass; charge (in e) · spin (in ħ).",
+      "fermionsTitle": "Fermions: matter particles",
+      "fermions": "Quarks and leptons have spin 1/2. No two identical fermions can share a state (the Pauli exclusion principle), which is why matter takes up space and atoms have electron shells.",
+      "bosonsTitle": "Bosons: force carriers",
+      "bosons": "Gluons, photons, W and Z have spin 1 and carry the Standard Model's three forces. The Higgs boson has spin 0 and is tied to how particles get mass.",
+      "massTitle": "How wide is the range of masses?",
+      "massIntro": "From neutrinos to the top quark, masses differ by more than 10¹¹ times. So the scale below is logarithmic: each equal step is a factor of 10.",
+      "massAxis": "Log scale from 0.1 eV to 1 TeV (1 GeV ≈ the mass of a proton). Neutrinos: upper limit only.",
+      "massless": "Massless: {list}.",
+      "source": "Data: Particle Data Group, Review of Particle Physics 2024 (CC BY 4.0); neutrino mass: KATRIN 2025."
+    },
+    "particle": {
+      "back": "Standard Model chart",
+      "mass": "Mass",
+      "charge": "Charge",
+      "spin": "Spin",
+      "kind": "Family",
+      "generation": "Generation",
+      "color": "Colour charge (strong force)",
+      "yes": "Yes",
+      "no": "No",
+      "feels": "Feels",
+      "feelsNone": "No Standard Model force (only gravity)",
+      "carries": "Carries",
+      "stability": "Stability",
+      "stable": "Stable",
+      "confined": "Never free (confined inside hadrons)",
+      "lifetime": "Mean lifetime {value} s",
+      "antiparticle": "Antiparticle",
+      "selfAnti": "Itself",
+      "fermion": "fermion",
+      "boson": "boson",
+      "vsElectron": "≈ {n} electron masses",
+      "vsProton": "≈ {n} proton masses",
+      "quarkMassNote": "Quarks are never free, so their masses are inferred indirectly; the light quarks (u, d, s) use the \"running\" mass at 2 GeV.",
+      "neutrinoMassNote": "Neutrino masses have not been measured; we only know they are below 0.45 eV (KATRIN 2025). Neutrino oscillations prove they are not zero.",
+      "discovered": "Discovery",
+      "hadrons": "Found in",
+      "hadronsIntro": "A few hadrons (particles made of quarks) containing this quark or its antiquark. A hadron weighs far more than its quarks: most of the mass is gluon energy.",
+      "baryon": "Baryon",
+      "meson": "Meson"
+    },
+    "force": {
+      "strong": "Strong",
+      "electromagnetic": "Electromagnetic",
+      "weak": "Weak"
+    },
+    "forces": {
+      "carrier": "Carrier",
+      "strength": "Strength",
+      "range": "Range",
+      "infinite": "Infinite",
+      "graviton": "Graviton (hypothetical)"
+    }
+  },
+  "biology": {
+    "hub": {
+      "eyebrow": "Biology",
+      "title": "How does life defend itself?",
+      "intro": "Every day you breathe, eat and touch billions of bacteria and viruses, and you hardly ever get sick. Biology starts with the system that makes this possible: the immune system.",
+      "topicsTitle": "Topics",
+      "immunityTitle": "Immune system",
+      "immunityBlurb": "Follow the immune cells from the first minute after a scratch to years later. Guess first, then see what really happens.",
+      "immunityCta": "Start the journey",
+      "branchesTitle": "Two lines of defence",
+      "branchesIntro": "The innate line is ready and reacts at once; the adaptive line takes days to learn but hits the exact target and remembers it.",
+      "scaleTitle": "How small?",
+      "scaleIntro": "Immune cells, bacteria and viruses sit on the biggest steps of the size ladder, just above chemistry's world of molecules.",
+      "plantsTitle": "Houseplants and leaf colour",
+      "plantsBlurb": "Why leaves are green, why some are red, purple or shimmering blue, and how to look after small houseplants. Tune a leaf's pigments and watch the colour follow.",
+      "plantsCta": "Open the leaf spectrometer"
+    },
+    "immunity": {
+      "eyebrow": "Immune system",
+      "title": "What happens after a scratch?",
+      "intro": "The immune system is more than an \"army\". At its core it tells self from non-self, responds just enough, and remembers. Drag the timeline or press Next to go step by step.",
+      "twoTitle": "Two lines of defence",
+      "twoIntro": "The two are not separate: the innate line's dendritic cells and macrophages are the ones that \"teach\" the adaptive line.",
+      "rowSpeed": "Responds after",
+      "rowTarget": "Recognises",
+      "rowMemory": "Memory",
+      "rowMembers": "Includes",
+      "cellsTitle": "The immune cells",
+      "cellsIntro": "All of them come from stem cells in the bone marrow, along two lines: myeloid and lymphoid.",
+      "disclaimer": "This page explains the mechanism for understanding; it does not replace advice from a health professional. A wound with spreading redness, lots of pus or a fever should be seen by a doctor.",
+      "draft": "This content is a draft awaiting expert review.",
+      "sourcesTitle": "Sources",
+      "moreTitle": "Go deeper",
+      "cellsBlurb": "The family tree from bone-marrow stem cells to 13 immune cells, with detail cards and filters.",
+      "memoryBlurb": "Why the second time is usually symptom-free: compare first and second responses, and how each kind of vaccine \"teaches\" the immune system.",
+      "antibodiesBlurb": "A real 3D model of a human antibody, the lock-and-key game of B cells, and how a few hundred gene segments combine into billions of different antibodies.",
+      "herdBlurb": "Change how many people are vaccinated and watch an outbreak spread or fizzle in a community of 400. Why measles needs around 95% immunity.",
+      "bloodBlurb": "Red cells carry antigens, plasma carries antibodies. Pick a donor and a recipient to see whether a transfusion is compatible.",
+      "disordersBlurb": "Allergy, autoimmunity, immunodeficiency: when the response hits the wrong target or at the wrong strength.",
+      "mythsBlurb": "12 common claims about immunity and vaccines. Guess first, then flip the card.",
+      "organsTitle": "Where the immune system lives",
+      "organsIntro": "There is no single immune organ. Cells are born in the bone marrow, T cells are trained in the thymus, and then they all patrol the body through blood and lymph. Click a spot to explore."
+    },
+    "branch": {
+      "innate": {
+        "name": "Innate immunity",
+        "speed": "Minutes to hours",
+        "target": "General \"patterns\" of germs, such as bacterial coats",
+        "memory": "Hardly any",
+        "members": "Skin, mucous membranes, inflammation, neutrophils, macrophages, NK cells…"
+      },
+      "adaptive": {
+        "name": "Adaptive immunity",
+        "speed": "Days (on first meeting)",
+        "target": "Each specific germ, down to single molecular pieces",
+        "memory": "Yes, for years",
+        "members": "T cells, B cells, antibodies"
+      }
+    },
+    "lineage": {
+      "myeloid": "Myeloid line",
+      "lymphoid": "Lymphoid line"
+    },
+    "cell": {
+      "size": "Size",
+      "blood": "In blood",
+      "bloodValue": "≈ {share}% of white cells",
+      "tissue": "Mostly in tissue",
+      "lifespan": "Lives",
+      "where": "Where",
+      "source": "Source"
+    },
+    "journey": {
+      "label": "Journey of a scratch",
+      "slider": "Time since the scratch",
+      "play": "Play",
+      "pause": "Pause",
+      "prev": "Back",
+      "next": "Next",
+      "restart": "Start over",
+      "stageOf": "Step {n}/{total}",
+      "scene": {
+        "title": "Illustrated cross-section of skin at the scratch, at step: {stage}",
+        "air": "Outside",
+        "skin": "Skin",
+        "tissue": "Tissue",
+        "vessel": "Blood vessel",
+        "lymph": "Lymph vessel",
+        "node": "Lymph node",
+        "bacteria": "Bacteria",
+        "antibody": "Antibody",
+        "histamine": "Histamine"
+      },
+      "legend": {
+        "innate": "Innate",
+        "adaptive": "Adaptive",
+        "germ": "Bacteria"
+      },
+      "cast": "Cells at this step",
+      "chart": {
+        "title": "Activity over time",
+        "note": "A qualitative illustration, not measurements: each line is relative to its own peak. The time axis is stretched at the start (minutes) and squeezed at the end (months).",
+        "bacteria": "Bacteria",
+        "innate": "Innate",
+        "antibodies": "Antibodies",
+        "memory": "Memory cells",
+        "table": "Show as a table",
+        "colStage": "Step",
+        "seek": "Click the chart to jump to that moment"
+      },
+      "predict": {
+        "title": "Guess first",
+        "hint": "Pick an answer, then read the explanation.",
+        "correct": "Correct.",
+        "wrong": "Not quite.",
+        "answer": "Answer: {answer}."
+      },
+      "stage": {
+        "breach": {
+          "time": "Second 0",
+          "title": "The wall is breached",
+          "body": "Skin is the first wall: tightly packed layers of dead cells, a slightly acidic surface and built-in antimicrobial substances. A scratch opens a door, and bacteria from the skin or dust slip into the tissue below."
+        },
+        "alarm": {
+          "time": "Minutes",
+          "title": "The alarm",
+          "body": "Mast cells waiting under the skin sense the damage and release histamine. Nearby blood vessels widen and leak, so the scratch turns red, swollen and warm. At the same time, blood proteins called complement stick to the bacteria and tag them."
+        },
+        "neutrophils": {
+          "time": "Hours",
+          "title": "Neutrophils rush in",
+          "body": "Following chemical signals, neutrophils grip the vessel wall, squeeze between its cells and crawl to the wound. They swallow bacteria and destroy them inside. Many die in the fight: pus is made of their bodies."
+        },
+        "macrophages": {
+          "time": "Day 1",
+          "title": "Macrophages clean up",
+          "body": "Monocytes leave the blood and grow into macrophages. They eat leftover bacteria, clear away dead neutrophils and send signals that call in more cells. For a small scratch, this is usually the end; the next steps happen when bacteria hold on."
+        },
+        "messengers": {
+          "time": "Days 1–2",
+          "title": "A messenger to the lymph node",
+          "body": "Dendritic cells keep pieces of the bacteria and travel through lymph vessels to the nearest lymph node. There they present those pieces to T cells. The node may swell and feel tender: a sign that it is busy inside."
+        },
+        "matching": {
+          "time": "Days 3–5",
+          "title": "Finding the right key",
+          "body": "You have billions of T and B cells, each recognising a different shape, made before you ever met this bacterium. Only very few fit. A matching helper T cell gives the green light to a matching B cell, and both multiply into thousands of copies."
+        },
+        "antibodies": {
+          "time": "Days 7–14",
+          "title": "Antibodies",
+          "body": "Some B cells become plasma cells, antibody factories. Y-shaped antibodies stick exactly to this bacterium: they clump it together, neutralise its toxins and tag it so macrophages can eat it easily. The remaining bacteria are cleared."
+        },
+        "memory": {
+          "time": "Years later",
+          "title": "Memory",
+          "body": "Most fighting cells die once the job is done, but some B and T cells stay on as memory cells. Next time this bacterium shows up, they respond much faster and harder, often before you notice any symptoms. Vaccines use exactly this mechanism."
+        }
+      },
+      "q": {
+        "alarm": {
+          "q": "In the next few hours, who reaches the wound first?",
+          "a": "Neutrophils",
+          "b": "Antibodies",
+          "c": "T cells",
+          "answer": "a",
+          "explain": "Neutrophils are already in the blood and need no \"learning\", so they arrive within hours. Antibodies and T cells need days to get ready."
+        },
+        "messengers": {
+          "q": "Of your billions of T cells, how many recognise this exact bacterium?",
+          "a": "Most of them",
+          "b": "About half",
+          "c": "Very few: around one in tens of thousands to a million",
+          "answer": "c",
+          "explain": "Each T cell recognises its own shape, so only very few match any particular bacterium. That is why the body needs days to multiply them into a crowd."
+        },
+        "antibodies": {
+          "q": "If you meet this exact bacterium again years later, how does your body respond?",
+          "a": "As slowly as the first time",
+          "b": "Faster and stronger",
+          "c": "Not at all, because you are immune",
+          "answer": "b",
+          "explain": "The memory cells are still there, so there is no need to search for the key from scratch. Being \"immune\" means the body puts the fire out before you get sick, not that it doesn't respond."
+        }
+      }
+    },
+    "cells": {
+      "title": "The immune cells",
+      "intro": "Every immune cell comes from one kind of stem cell in the bone marrow, then branches into two lines. Click a cell on the tree to see its path and what it does.",
+      "treeTitle": "Family tree",
+      "treeAria": "Family tree: from the blood stem cell through the myeloid and lymphoid progenitors to the immune cells",
+      "treeHint": "Each node is a cell type; the highlighted line is its path from the stem cell. Small labels on the links show where the cell matures.",
+      "root": "Starting point",
+      "context": "Not part of the immune system",
+      "site": {
+        "marrow": "bone marrow",
+        "thymus": "thymus",
+        "tissue": "in tissue",
+        "activation": "on meeting an antigen"
+      },
+      "gridTitle": "Cell cards",
+      "gridIntro": "Filter by line of defence, by lineage, or by where they live.",
+      "filterBranch": "Defence",
+      "filterLineage": "Lineage",
+      "filterWhere": "Counted",
+      "all": "All",
+      "whereBlood": "In blood",
+      "whereTissue": "Mostly in tissue",
+      "count": "{n} / {total} cells"
+    },
+    "memory": {
+      "title": "Why is the second time usually easier?",
+      "intro": "After the first encounter with a germ, the body keeps memory cells. Next time they recognise it at once and make antibodies faster and in far greater amounts, usually before the germ can cause symptoms. Vaccines rely on exactly this.",
+      "predictTitle": "Guess first",
+      "labTitle": "First time, second time",
+      "labIntro": "Choose whether the first encounter is an infection, a vaccine, or nothing at all. The second is always an infection with the same germ. Drag the slider to change the time between them.",
+      "firstLabel": "First encounter",
+      "first": {
+        "infection": "Infection",
+        "vaccine": "Vaccine",
+        "none": "Never met"
+      },
+      "kind": {
+        "infection": "infection",
+        "vaccine": "vaccine"
+      },
+      "gapLabel": "Second encounter after",
+      "gap": {
+        "m2": "2 months",
+        "m6": "6 months",
+        "y1": "1 year",
+        "y5": "5 years",
+        "y20": "20 years"
+      },
+      "summary": {
+        "none": "Never met this germ, so no antibodies or memory cells yet.",
+        "vaccine": "The vaccine has no germ that can multiply, so no illness. The immune system still responds as it would the first time and keeps memory cells.",
+        "sick": "Symptoms for about {days} days; the germ is cleared after about {cleared} days.",
+        "fine": "The germ is stopped before reaching the symptom threshold: no illness, cleared after about {cleared} days."
+      },
+      "atSecond": "At the second encounter ({gap} later), about {igg} units of IgG remain. Even when this is small, memory cells make antibodies very quickly.",
+      "chart": {
+        "aria": "Chart of IgM, IgG antibody levels and germ levels over the 45 days after the first and second encounter",
+        "legend": "Legend",
+        "germ": "Germ",
+        "symptom": "Symptom threshold",
+        "antibody": "Antibodies (relative)",
+        "germAxis": "Germ (log scale)",
+        "panel": "Encounter {n}",
+        "empty": "Never met",
+        "noReplication": "No germ multiplying",
+        "day": "day {d}",
+        "hint": "Hover over the chart to read each day.",
+        "readout": "Encounter {n}, day {day}: IgM {igm} · IgG {igg} · germ {germ}",
+        "noGerm": "none",
+        "note": "Qualitative illustration: the curve shapes follow textbooks (first response slow and low, IgM before IgG; second fast, many times higher, mostly IgG); the numbers are relative units only. Antibodies here stand for the whole adaptive response, T cells included."
+      },
+      "table": {
+        "show": "Show as a table",
+        "day": "Day"
+      },
+      "q": {
+        "second": {
+          "q": "Meeting the very same germ again, why do you usually not get sick?",
+          "a": "The germ is weaker the second time",
+          "b": "Memory cells recognise it at once, and antibodies rise before the germ can multiply",
+          "c": "The antibodies from the first time are all still there",
+          "answer": "b",
+          "explain": "The first time, the immune system needs about a week to find the B and T cells that match the germ. Next time, memory cells are already waiting in large numbers, so within days there are many times more antibodies."
+        },
+        "fade": {
+          "q": "A few years after a vaccine, a test shows antibody levels have dropped a lot. Does that mean immunity is gone?",
+          "a": "Yes, low antibodies mean no protection",
+          "b": "Not necessarily: memory cells remain and make antibodies quickly on the next encounter",
+          "c": "Antibodies have nothing to do with immunity",
+          "answer": "b",
+          "explain": "Antibodies in the blood naturally decline. The memory lives in memory B and T cells, some of which last for decades. Still, for some diseases memory does fade, which is why some vaccines need boosters."
+        }
+      }
+    },
+    "vaccine": {
+      "title": "How vaccines train the immune system",
+      "intro": "Every vaccine does the same job: show the immune system the \"face\" of a germ without the real disease, so it builds memory cells. They differ in what they put in.",
+      "inside": "Inside",
+      "teaches": "What the immune system learns",
+      "examples": "Examples",
+      "inactivated": {
+        "name": "Inactivated",
+        "inside": "Germs that have been killed and cannot multiply.",
+        "teaches": "The face of the whole germ. Several doses are often needed to build strong memory.",
+        "examples": "Injected polio, hepatitis A, rabies, most flu vaccines"
+      },
+      "live": {
+        "name": "Live attenuated",
+        "inside": "Living germs that have been weakened and barely multiply.",
+        "teaches": "The closest thing to real infection, so immunity is often strong and long-lasting. That's also why they aren't used for some people with very weak immune systems.",
+        "examples": "Measles, mumps, rubella, chickenpox, tuberculosis (BCG), rotavirus"
+      },
+      "subunit": {
+        "name": "Subunit",
+        "inside": "Just one piece of the germ, such as a protein or its sugar coat.",
+        "teaches": "To recognise the most important piece. It can't cause disease because there is no germ.",
+        "examples": "Hepatitis B, HPV, whooping cough, pneumococcus, Hib"
+      },
+      "toxoid": {
+        "name": "Toxoid",
+        "inside": "A bacterial toxin that has been made harmless.",
+        "teaches": "To recognise and neutralise the toxin, the thing that actually causes the disease, rather than the bacterium itself.",
+        "examples": "Tetanus, diphtheria"
+      },
+      "mrna": {
+        "name": "mRNA",
+        "inside": "Instructions (mRNA) for cells to make one protein of the germ for a short time. The mRNA breaks down within days and never enters the cell nucleus.",
+        "teaches": "To recognise that protein, just as with a subunit vaccine.",
+        "examples": "COVID-19 (widely used from late 2020)"
+      },
+      "vector": {
+        "name": "Viral vector",
+        "inside": "A different, harmless virus that carries a gene from the germ into cells.",
+        "teaches": "Cells make the germ's protein, and the immune system learns to recognise it.",
+        "examples": "Ebola, some COVID-19 vaccines"
+      },
+      "note": "This section only explains how they work; it doesn't say what to get or when. Vaccination schedules follow your health authority and health workers."
+    },
+    "antibody": {
+      "title": "Antibodies: a key for every lock",
+      "intro": "An antibody is a Y-shaped protein molecule only about 10–15 nanometres across. The tips of the Y grab one specific detail on a germ; the tail tells other cells to come and deal with it. Your body can make billions of different antibodies, even though only a few hundred gene segments are set aside for them.",
+      "structureTitle": "What an antibody really looks like",
+      "structureIntro": "This is the structure of a human IgG antibody, measured by X-ray crystallography. Drag to rotate, scroll to zoom; click a region on the model or on the diagram to highlight it.",
+      "modelAria": "3D ribbon model of a human IgG1 antibody (PDB 1HZH), coloured by the selected scheme",
+      "loading": "Loading the 3D model…",
+      "loadFailed": "Couldn't load the 3D model. The diagram alongside still works.",
+      "spin": "Spin",
+      "glycans": "Sugar chains",
+      "modelHint": "Drag to rotate · scroll to zoom",
+      "colorBy": "Colour by",
+      "mode": {
+        "part": "Part",
+        "chain": "Chain",
+        "region": "Region"
+      },
+      "legend": "Colour key",
+      "key": {
+        "heavy": "Heavy chains (2)",
+        "light": "Light chains (2)",
+        "variable": "Variable region",
+        "constant": "Constant region",
+        "fab": "Fab: the two antigen-grabbing arms",
+        "hinge": "Hinge",
+        "fc": "Fc: the tail",
+        "glycan": "Sugar chains"
+      },
+      "diagramAria": "Y-shaped diagram of an antibody; each block is a region, click to select",
+      "bindingSite": "binding site",
+      "hingeLabel": "hinge",
+      "domain": {
+        "VH": "Heavy-chain variable region (VH)",
+        "CH1": "Heavy-chain constant region 1 (CH1)",
+        "hinge": "Hinge",
+        "CH2": "Constant region 2 (CH2)",
+        "CH3": "Constant region 3 (CH3)",
+        "VL": "Light-chain variable region (VL)",
+        "CL": "Light-chain constant region (CL)"
+      },
+      "domainInfo": {
+        "VH": "The tip of the heavy chain. Together with VL it forms a pocket that fits one detail on the antigen. Every B cell has a different VH.",
+        "CH1": "Links the variable region to the hinge and holds the light chain onto the heavy chain. The same in every IgG.",
+        "hinge": "A short, flexible stretch with sulphur bridges between the two heavy chains. It lets the arms open and close to grab two antigens at different distances.",
+        "CH2": "The upper part of the tail. It carries a sugar chain and is where complement proteins latch on to punch holes in bacteria.",
+        "CH3": "The end of the tail. With CH2 it is what macrophages and neutrophils recognise: \"this has been tagged, eat it\".",
+        "VL": "The tip of the light chain; with VH it forms the antigen-binding site.",
+        "CL": "The constant part of the light chain, attached to CH1."
+      },
+      "modeInfo": {
+        "part": "The two Fab arms grab antigens; the Fc tail acts as a signal for other cells and proteins; the hinge in the middle lets the arms move.",
+        "chain": "An antibody is made of four protein chains: two long heavy chains and two short light chains, held together by sulphur bridges.",
+        "region": "Only the tip of each arm differs between antibodies; the rest is almost identical. So the body only needs to \"invent\" the tips."
+      },
+      "structureNote": "Structure PDB 1HZH (Saphire et al. 2001): the human antibody b12, which recognises HIV. The model keeps only the protein backbone and sugar chains so it loads quickly. PDB data are in the public domain (CC0).",
+      "predictTitle": "Guess first",
+      "q": {
+        "genes": {
+          "q": "To make billions of different antibodies, how many genes does the body need?",
+          "a": "Billions of genes, one per antibody",
+          "b": "A few hundred gene segments, shuffled together",
+          "c": "A single gene; the antibody changes shape by itself",
+          "answer": "b",
+          "explain": "The entire human genome has only about 20,000 protein-coding genes. Each B cell stitches one V, one D and one J segment into its heavy-chain gene, plus random errors at the joins. Try it in the V(D)J section below."
+        },
+        "selection": {
+          "q": "Meeting a germ it has never seen, how does the body make an antibody that fits it?",
+          "a": "It measures the germ's shape and moulds an antibody to fit",
+          "b": "It finds, among existing B cells, the ones that happen to fit, and lets them multiply",
+          "c": "All B cells switch to making a new antibody",
+          "answer": "b",
+          "explain": "Antibodies aren't \"designed\" for the germ. The body has already made billions of B cells, each with its own receptor. The germ simply selects the few that fit; this is clonal selection theory, proposed by Burnet in 1957."
+        }
+      },
+      "clonalTitle": "Lock and key: clonal selection",
+      "clonalIntro": "Each B cell carries one kind of receptor on its surface (its own antibody). Pick an antigen, see which cells happen to fit, then drag the time slider to watch that cell line multiply.",
+      "clonal": {
+        "title": "Clonal selection",
+        "step1": "1 · Pick an antigen",
+        "antigen": "Antigen {n}",
+        "step2": "2 · Find matching B cells",
+        "gridAria": "{total} B cells, each with its own receptor",
+        "gridAriaMatch": "{total} B cells; the {n} that fit the antigen are highlighted",
+        "found": "Only {n} of {total} B cells fit. In a real body the share is far smaller: about one in tens of thousands to one in a million.",
+        "pickFirst": "Pick an antigen to begin.",
+        "compareEmpty": "Pick an antigen to see how it fits a receptor.",
+        "compareAria": "The antigen placed on two receptors: one fits snugly, one doesn't",
+        "fit": "Fits",
+        "noFit": "Doesn't fit",
+        "fitNote": "A matching receptor has dips exactly where the antigen has bumps. Only a match wakes the B cell up.",
+        "step3": "3 · Clonal expansion",
+        "day": "day {d}",
+        "cloneAria": "The expanded B-cell clone: {n} cells",
+        "cloneSize": "Cells in the clone",
+        "plasma": "Plasma cells (make antibodies)",
+        "memory": "Memory cells",
+        "perDot": "Each dot ≈ {n} cells",
+        "lag": "Day one: the matching B cell wakes up and needs extra signals from helper T cells before it starts dividing.",
+        "expanded": "From {from} matching cells, a few days later there are about {n} cells in the clone. Most become plasma cells pouring out antibodies; a few stay on as memory cells.",
+        "note": "Toy model: real binding is a 3D shape plus attraction between atoms, with billions of kinds rather than 27; the division rate (about twice a day) is approximate."
+      },
+      "vdjTitle": "V(D)J shuffling: a few hundred segments, billions of antibodies",
+      "vdjIntro": "In the bone marrow, each young B cell randomly picks one V, one D and one J segment and cuts out the DNA in between to make its heavy-chain gene; the light chain does the same with V and J. Click to build a B cell.",
+      "vdj": {
+        "title": "V(D)J recombination",
+        "heavy": "Heavy chain (chromosome 14)",
+        "light": "Light chain {locus}",
+        "locus": {
+          "kappa": "kappa (chromosome 2)",
+          "lambda": "lambda (chromosome 22)"
+        },
+        "build": "Build a B cell",
+        "again": "Build another",
+        "count": "{n, plural, one {# B cell built} other {# B cells built, almost certainly all different}}.",
+        "hint": "Each bar is a gene segment.",
+        "result": "The assembled gene",
+        "heavyShort": "Heavy chain",
+        "lightShort": "Light chain",
+        "junctionNote": "The grey ticks at the joins are a few nucleotides randomly added or removed during joining, adding a huge amount of variety.",
+        "mathTitle": "Counting the possibilities",
+        "heavyCombos": "Heavy chain: V × D × J",
+        "lightCombos": "Light chain: kappa + lambda",
+        "pairs": "Pairing heavy with light",
+        "million": "million",
+        "withJunction": "Including random joins",
+        "withJunctionText": "possible antibodies, more than the number of B cells you have at any one time (a few billion to tens of billions).",
+        "genes": "All from only about {n} gene segments.",
+        "note": "Segment counts are typical human values (they vary between people and between sources). Discovered by Susumu Tonegawa in 1976; Nobel Prize in Physiology or Medicine 1987."
+      },
+      "classesTitle": "The five antibody classes",
+      "classesIntro": "The same antigen-grabbing tips can be attached to different tails. The tail decides where the antibody goes and what it does.",
+      "classes": {
+        "shape": {
+          "1": "One Y",
+          "2": "Two Ys joined at the tail (when secreted onto mucosa)",
+          "5": "Five Ys joined into a star"
+        },
+        "where": "Where",
+        "share": "In blood",
+        "tiny": "< 0.01%",
+        "halfLife": "Half-life",
+        "days": "about {n} days"
+      }
+    },
+    "herd": {
+      "title": "Herd immunity: when enough people are protected",
+      "intro": "A disease spreads because each sick person finds someone new to infect. Once enough people around are immune, the germ runs out of paths, and even the unvaccinated are shielded.",
+      "labTitle": "A community of 400",
+      "labIntro": "Pick a disease and a vaccination rate, then press Run. Three people bring the germ in from elsewhere; each dot is a person.",
+      "disease": "Disease",
+      "presetNote": "Commonly cited R0: {range}. {note}.",
+      "r0Hint": "In a community with no immunity, each sick person infects {r0} others on average.",
+      "coverage": "Vaccinated",
+      "aboveThreshold": "Above the herd-immunity threshold (≈ {pct}%): the disease struggles to spread.",
+      "belowThreshold": "Below the herd-immunity threshold (≈ {pct}%): the disease can still spread.",
+      "noThreshold": "R0 below 1: each person infects fewer than one other, so the outbreak dies out.",
+      "gridAria": "Day {day}: {s} not immune, {v} vaccinated, {i} sick, {r} recovered",
+      "play": "Run",
+      "pause": "Pause",
+      "replay": "Run again",
+      "skip": "Skip to end",
+      "reset": "Back to day 0",
+      "reseed": "Different luck",
+      "state": {
+        "S": "Not immune",
+        "V": "Vaccinated",
+        "I": "Sick",
+        "R": "Recovered"
+      },
+      "dayLabel": "Day {day} / {days}",
+      "timelineAria": "Chart of people currently sick and total people infected by day",
+      "now": "Sick now",
+      "total": "Total infected",
+      "summary": "The outbreak lasted {days} days. {infected} of {unvax} unvaccinated people got sick; {spared} unvaccinated people escaped thanks to those around them.",
+      "running": "Press Run to watch the outbreak day by day, or Skip to end for the result.",
+      "curve": {
+        "title": "How big is the outbreak at x% vaccinated?",
+        "intro": "The average of 12 runs at each vaccination level, for the chosen R0. The share of unvaccinated people infected drops sharply around the threshold rather than steadily. Click the chart to choose a level.",
+        "aria": "Chart of the share of unvaccinated people infected against the vaccination rate, with the herd-immunity threshold marked",
+        "threshold": "threshold {pct}",
+        "readout": "{coverage} vaccinated: on average {share} of unvaccinated people infected"
+      },
+      "note": "Simple model: anyone can meet anyone, each person is contagious for 5 days, and vaccines are 100% effective and never wane. Real vaccines aren't perfect and people mix in groups (families, schools), so real coverage needs to be higher than the theoretical threshold.",
+      "moreTitle": "Why it matters",
+      "more1": "Some people can't be vaccinated, or don't build immunity when they are: babies too young for a vaccine, people having cancer treatment, people with very weak immune systems. They are protected mainly by the people around them.",
+      "more2": "The 1 − 1/R0 threshold shows that the more contagious a disease, the more people need to be immune: about a quarter for seasonal flu, over nine in ten for measles. That's why measles is the first to return when vaccination rates slip.",
+      "q": {
+        "measles": {
+          "q": "Measles is extremely contagious: one sick person infects about 12–18 others. What share of a community must be immune to stop it?",
+          "a": "About half",
+          "b": "About three quarters",
+          "c": "More than nine in ten",
+          "answer": "c",
+          "explain": "An outbreak dies out when each sick person infects fewer than one other. With R0 = 15, 14 of every 15 transmissions must be blocked, so 1 − 1/15 ≈ 93% of people must be immune. Try measles in the simulation below."
+        }
+      }
+    },
+    "blood": {
+      "title": "Blood types: why can't you give just anyone blood?",
+      "intro": "Your red cells carry certain antigens on their surface (A, B, Rh). Your plasma already holds antibodies against the antigens you don't have. Give the wrong type and the recipient's antibodies latch onto the donor's red cells and make them clump.",
+      "labTitle": "Try a transfusion",
+      "labIntro": "Pick the donor's blood type (red cells) and the recipient's. See whether the antibodies in the recipient's plasma recognise the donor's red cells.",
+      "donor": "Donor (red cells)",
+      "recipient": "Recipient",
+      "legend": "Key",
+      "antigen": {
+        "A": "A antigen",
+        "B": "B antigen",
+        "D": "Rh (D) antigen"
+      },
+      "antibodyKey": "Antibody (colour and mark show what it binds)",
+      "donorCells": "Donor {type} red cells",
+      "recipientPlasma": "Recipient {type} plasma",
+      "mixed": "After transfusion",
+      "noAntibodies": "No anti-A or anti-B antibodies",
+      "sceneAria": {
+        "ok": "Donor red cells float freely in the recipient's plasma: compatible",
+        "agglutinate": "The recipient's antibodies bind the donor's red cells and pull them into clumps",
+        "sensitize": "The cells don't clump right away, but an Rh-negative recipient will make anti-Rh antibodies"
+      },
+      "result": {
+        "ok": "{donor} → {recipient}: compatible",
+        "agglutinate": "{donor} → {recipient}: incompatible, the red cells clump",
+        "sensitize": "{donor} → {recipient}: avoid (Rh mismatch)"
+      },
+      "carries": "{donor} red cells carry: {antigens}.",
+      "has": "{recipient} plasma already has: {antibodies}.",
+      "antigenShort": {
+        "A": "A",
+        "B": "B",
+        "D": "Rh"
+      },
+      "antiShort": {
+        "A": "anti-A",
+        "B": "anti-B"
+      },
+      "none": "none",
+      "why": {
+        "ok": "The recipient has no antibodies that recognise the donor's red cells, so they float freely and work normally.",
+        "agglutinate": "The recipient's {clash} antibodies bind the donor's red cells; each antibody links several cells into a clump, and the cells are destroyed. This is a dangerous transfusion reaction.",
+        "sensitize": "Rh-negative people don't come with anti-Rh antibodies, so the first time there's usually no clumping. But the body learns to recognise Rh and makes antibodies; the next time, it reacts. That's why Rh-negative people receive Rh-negative blood."
+      },
+      "tableTitle": "Red-cell compatibility table",
+      "tableIntro": "Rows are recipients, columns are donors. Click a cell to see that pair above.",
+      "tableCaption": "Red-cell transfusion compatibility: rows are the recipient's blood type, columns the donor's",
+      "tableCorner": "Receives ↓ / Gives →",
+      "cellAria": "Donor {donor}, recipient {recipient}: {result}",
+      "short": {
+        "ok": "Compatible",
+        "agglutinate": "Clumps (incompatible)",
+        "sensitize": "Rh mismatch (avoid)"
+      },
+      "moreTitle": "A little more",
+      "more1": "Karl Landsteiner discovered the A, B and O groups in 1901 (Nobel Prize 1930). Anti-A and anti-B antibodies form in early childhood, probably from meeting gut bacteria that carry A- and B-like molecules, so everyone has them without ever having had a transfusion.",
+      "more2": "For plasma the rule is reversed: AB plasma can go to anyone because it has no anti-A or anti-B. In practice, hospitals also cross-match donor and recipient blood before every transfusion, because there are many antigen groups beyond ABO and Rh. Among Vietnamese people, Rh-negative is very rare (under 0.1%).",
+      "q": {
+        "universal": {
+          "q": "Which blood type can receive red cells from every type?",
+          "a": "O−",
+          "b": "AB+",
+          "c": "A+",
+          "answer": "b",
+          "explain": "AB+ red cells carry A, B and Rh, so AB+ plasma has no anti-A or anti-B antibodies: nothing to \"attack\" the donor's cells. Conversely, O− can give red cells to everyone, since its red cells carry none of the three antigens."
+        }
+      }
+    },
+    "organs": {
+      "title": "Map of immune organs",
+      "mapAria": "Human figure showing where the immune organs are",
+      "cellsHere": "Cells you often find here",
+      "kind": {
+        "primary": "Where cells are born and trained",
+        "secondary": "Where cells meet germs",
+        "barrier": "Barrier"
+      },
+      "marrow": {
+        "name": "Bone marrow",
+        "text": "Inside the breastbone, the pelvis and the ends of long bones. Every blood cell, including every kind of white blood cell, is made here from blood stem cells. B cells also mature right here.",
+        "fact": "Bone marrow makes hundreds of billions of new blood cells every day."
+      },
+      "thymus": {
+        "name": "Thymus",
+        "text": "Behind the breastbone, above the heart. Young T cells from the marrow come here to be screened: only those that recognise the body's own markers without attacking them are let out.",
+        "fact": "Only a few percent of young T cells pass the screening. The thymus is largest around puberty, then slowly shrinks and is replaced by fat."
+      },
+      "nodes": {
+        "name": "Lymph nodes",
+        "text": "Hundreds of small, bean-sized nodes along the lymph vessels, clustered in the neck, armpits, groin and belly. Dendritic cells carry antigens here from the tissues to show T and B cells.",
+        "fact": "Nodes swell and hurt during an infection because cells are multiplying inside them."
+      },
+      "spleen": {
+        "name": "Spleen",
+        "text": "On the left side of the belly, under the ribs. It filters blood the way lymph nodes filter lymph: catching bacteria in the blood and clearing out old red cells.",
+        "fact": "People without a spleen are more prone to severe blood infections, so they usually get some extra vaccines."
+      },
+      "tonsils": {
+        "name": "Tonsils",
+        "text": "Two lumps of lymphoid tissue on either side of the throat, plus the adenoids behind the nose. They guard the entrance to the airway and gut, sampling what we breathe and swallow.",
+        "fact": "Tonsils swell during a sore throat because they are hard at work."
+      },
+      "gut": {
+        "name": "Gut",
+        "text": "The gut wall has patches of lymphoid tissue (Peyer's patches) that sample what is inside the gut. Here the immune system has to tell trillions of helpful bacteria apart from a few germs.",
+        "fact": "Plasma cells in the gut release a few grams of IgA antibody every day, more than all other antibody types combined."
+      },
+      "skin": {
+        "name": "Skin and mucous membranes",
+        "text": "The first barrier: tightly packed dead cells, slightly acidic sweat and friendly bacteria taking up space. Just under the skin, dendritic cells and mast cells keep watch.",
+        "fact": "An adult's skin covers about 1.5–2 m²."
+      }
+    },
+    "disorders": {
+      "title": "When the immune system goes wrong",
+      "intro": "The immune system has to respond hard enough to clear germs, but leave harmless things and the body itself alone. Missing either way causes disease: allergy, autoimmunity, immunodeficiency, or an overreaction.",
+      "q": {
+        "allergy": {
+          "q": "Someone with a pollen allergy sneezes nonstop every spring. What is their immune system doing?",
+          "a": "It is too weak to fight off the pollen",
+          "b": "It is reacting strongly to something harmless",
+          "c": "It is being damaged by the pollen",
+          "answer": "b",
+          "explain": "Pollen does no harm. Every symptom comes from the immune system's own reaction, so allergy medicines calm the reaction rather than kill the pollen."
+        }
+      },
+      "matrixTitle": "What it targets, how hard",
+      "matrixIntro": "Every time it meets something new, the immune system has to answer two questions correctly: is this harmful, and how hard should I respond? Getting either one wrong means disease. Click each cell to see.",
+      "matrixAria": "Outcomes by target and response strength",
+      "matrixHint": "Each row has only one healthy cell: germs need a response that is just enough; harmless things and the body itself need no response at all.",
+      "cellAria": "{target}, {level} response: {outcome}",
+      "targetHead": "Target",
+      "levelHead": "Strength",
+      "target": {
+        "germ": "A germ",
+        "harmless": "Something harmless",
+        "self": "The body itself"
+      },
+      "level": {
+        "none": "None",
+        "moderate": "Just enough",
+        "strong": "Very strong"
+      },
+      "harmful": "Harmful",
+      "healthy": "Healthy",
+      "pairing": "Target: {target}. Response: {level}.",
+      "cellsInvolved": "Cells involved",
+      "readMore": "Read more: {name}",
+      "healthyNote": "No response does not mean doing nothing: tolerance is active work, kept up every day by regulatory T cells.",
+      "outcome": {
+        "cleared": {
+          "name": "Germ cleared",
+          "text": "Just enough response: local inflammation, perhaps a few days of fever, and the germ is cleared, leaving memory cells behind. This is exactly what the immune system is for."
+        },
+        "deficiency": {
+          "name": "Immunodeficiency",
+          "text": "Not strong enough to fight back: germs multiply unopposed. Even bacteria and fungi that are harmless to healthy people cause disease, known as opportunistic infections."
+        },
+        "storm": {
+          "name": "Overreaction",
+          "text": "Inflammatory signals (cytokines) flood the body, blood vessels leak, blood pressure drops and many organs are damaged. The response now does more harm than the germ."
+        },
+        "tolerance": {
+          "name": "Tolerance",
+          "text": "Pollen, food and friendly gut bacteria are left alone. No response is the right answer."
+        },
+        "allergy": {
+          "name": "Allergy",
+          "text": "A mistaken reaction to something harmless: sneezing, itchy eyes, hives, wheezing. Pollen does no damage; every symptom comes from the reaction itself."
+        },
+        "anaphylaxis": {
+          "name": "Anaphylaxis",
+          "text": "A violent whole-body allergy: throat swelling, trouble breathing and low blood pressure within minutes. It needs an adrenaline (epinephrine) injection right away."
+        },
+        "self-tolerance": {
+          "name": "Self-tolerance",
+          "text": "Most T cells that could attack the body are removed in the thymus; regulatory T cells keep the rest in check."
+        },
+        "autoimmunity": {
+          "name": "Autoimmunity",
+          "text": "Antibodies or T cells target one of the body's own tissues, such as insulin-making cells, joints or the sheath around nerves. These diseases are usually lifelong."
+        }
+      },
+      "allergyTitle": "Allergy: a false alarm",
+      "allergyIntro": "Why is shrimp fine the first time, but brings out a rash the next? An allergy takes two encounters.",
+      "allergySteps": {
+        "title": "The three steps of an allergy",
+        "stepsAria": "Steps",
+        "prev": "Back",
+        "next": "Next",
+        "first": {
+          "short": "First contact",
+          "title": "First meeting with pollen",
+          "text": "In people prone to allergies, B cells mistake pollen for an invader and make a special kind of antibody: IgE.",
+          "feel": "There are no symptoms yet. The body is now sensitised without knowing it."
+        },
+        "arm": {
+          "short": "IgE in place",
+          "title": "IgE sits on mast cells",
+          "text": "IgE attaches to the surface of mast cells in the skin, nose, lungs and gut. Mast cells are packed with granules of histamine, like a mine that has been set.",
+          "feel": "Still no symptoms. IgE can sit waiting on mast cells for months."
+        },
+        "again": {
+          "short": "Next contact",
+          "title": "Next time: mast cells release histamine",
+          "text": "When pollen comes back, it grabs two neighbouring IgE molecules at once. That signal makes the mast cell dump its histamine within minutes: blood vessels widen and leak, smooth muscle tightens, nerves are irritated.",
+          "feel": "This is when the sneezing, runny nose, itchy eyes and hives start. Antihistamines block exactly this step."
+        }
+      },
+      "hivTitle": "HIV: when the commanders are attacked",
+      "hivIntro": "HIV infects and kills helper T cells (CD4), the very cells that coordinate both B cells and killer T cells. A healthy person has 500–1,500 CD4 cells in every microlitre of blood. Pick the year treatment starts to see how the course changes.",
+      "hiv": {
+        "title": "CD4 count after HIV infection",
+        "untreated": "No treatment",
+        "treated": "Antiretroviral therapy",
+        "startAt": "Start treatment in year {y}",
+        "chartAria": "Chart of CD4 cells per microlitre of blood over years since HIV infection",
+        "normalZone": "Normal range",
+        "aidsZone": "Below 200: AIDS",
+        "yearsAxis": "{n} years",
+        "artMark": "Treatment starts",
+        "legend": "Legend",
+        "readout": "Year {y}: {n} cells/µL",
+        "readoutHint": "Hover over the chart to read values.",
+        "summaryUntreated": "Without treatment, the CD4 count drops fast in the first weeks, partly recovers, then falls slowly over many symptom-free years. Around year {y} it drops below 200: that is AIDS, when opportunistic infections become dangerous.",
+        "summaryEarly": "Starting treatment in year {y}: the virus is held down, the CD4 count recovers and never reaches the AIDS threshold. People treated early have a life expectancy close to people without HIV.",
+        "summaryLate": "Starting treatment late, in year {y}: the CD4 count had already fallen below 200 in year {aids}, but treatment still brings it back above the threshold around year {back}. The earlier, the better.",
+        "note": "An illustrative curve based on the typical course; every person differs. Treatment does not remove HIV completely, so it is taken for life. When the virus is suppressed to undetectable levels, it is not passed on through sex."
+      },
+      "familiesTitle": "Four kinds of trouble",
+      "familiesIntro": "Each kind matches one way of going wrong in the grid above. This is general knowledge, not for self-diagnosis.",
+      "examplesTitle": "Examples",
+      "treatTitle": "Treatment",
+      "allergy": {
+        "title": "Allergy",
+        "what": "An overreaction to something harmless such as pollen, dust mites, pet dander, food or insect venom. IgE antibodies and mast cells are the main players.",
+        "treat": "Avoid the trigger; antihistamines, steroid nasal sprays; allergen immunotherapy (small, rising doses so the body gets used to it). Anaphylaxis needs adrenaline right away.",
+        "examples": {
+          "hayFever": "Allergic rhinitis: sneezing and a blocked nose in pollen season or from house dust mites.",
+          "food": "Food allergy: common with peanuts, shellfish, cow's milk and eggs.",
+          "asthma": "Allergic asthma: airways tighten and fill with mucus on contact with a trigger.",
+          "anaphylaxis": "Anaphylaxis: a whole-body reaction within minutes that can be fatal without emergency care."
+        }
+      },
+      "autoimmunity": {
+        "title": "Autoimmunity",
+        "what": "The immune system mistakes part of the body for a stranger. There are more than 80 autoimmune diseases, and most patients are women.",
+        "treat": "Drugs that suppress or adjust the immune system, steroids, biologic drugs that block one specific inflammatory signal; replacing what was lost, such as insulin for type 1 diabetes.",
+        "examples": {
+          "type1": "Type 1 diabetes: killer T cells destroy the insulin-making beta cells in the pancreas.",
+          "rheumatoid": "Rheumatoid arthritis: long-lasting inflammation of the joint lining, causing pain, swelling and deformed joints.",
+          "lupus": "Systemic lupus erythematosus: antibodies against the body's own cell nuclei, affecting skin, joints and kidneys.",
+          "ms": "Multiple sclerosis: the myelin sheath around nerves in the brain and spinal cord is attacked."
+        }
+      },
+      "deficiency": {
+        "title": "Immunodeficiency",
+        "what": "Part of the immune system is missing or weak, either from birth or acquired later. People get infections more easily, take longer to recover and catch things healthy people shrug off.",
+        "treat": "Depends on the cause: antiretrovirals for HIV, bone marrow transplant or gene therapy for severe inherited forms, antibody infusions (immunoglobulin), preventing and treating infections early.",
+        "examples": {
+          "hiv": "HIV/AIDS: the virus kills CD4 helper T cells (see the chart above).",
+          "scid": "Severe combined immunodeficiency (SCID): babies born with almost no T or B cells, once known as the bubble-boy disease.",
+          "drugs": "From medicines: cancer chemotherapy and anti-rejection drugs lower white cell counts or hold back T cells.",
+          "age": "Old age and malnutrition: the immune system responds more slowly and weakly."
+        }
+      },
+      "storm": {
+        "title": "Overreaction",
+        "what": "A response to a real germ that gets out of control: inflammatory signals spread through the body and damage the organs themselves.",
+        "treat": "Emergency care: early antibiotics, fluids, support for the heart, lungs and kidneys. Some drugs that block inflammatory signals, or steroids, help calm the response.",
+        "examples": {
+          "sepsis": "Sepsis: a dysregulated response to infection that causes organ failure, one of the leading causes of death in hospitals.",
+          "cytokine": "Cytokine storm: seen in some severe flu and COVID-19 cases and after some cancer immunotherapies."
+        }
+      }
+    },
+    "myths": {
+      "title": "Myth or fact?",
+      "intro": "12 things people often say about the immune system and vaccines. Guess which ones are true, then flip the card for the explanation and a source.",
+      "cardsAria": "Myth or fact cards",
+      "guessAria": "Is this a fact or a myth?",
+      "fact": "Fact",
+      "myth": "Myth",
+      "isFact": "Fact",
+      "isMyth": "Myth",
+      "youRight": "You got it right.",
+      "youWrong": "Not quite.",
+      "scoreEmpty": "No guesses yet out of {total}.",
+      "score": "{done}/{total} guessed, {right} right.",
+      "scoreDone": "All {total} done: you got {right} right.",
+      "reset": "Start over",
+      "moreTitle": "Checking a rumour yourself",
+      "more1": "A few questions help filter health claims: who is saying it, what research is it based on, how many people were in that research, and what do major health organisations say? A personal story or a single paper is not enough to settle it.",
+      "more2": "A myth often sounds convincing because part of it is true: fever really is unpleasant, vaccines really do have side effects. The right question is a comparison: the risk of doing it against the risk of not doing it.",
+      "items": {
+        "antibiotics": {
+          "claim": "Antibiotics help you get over a cold or flu faster.",
+          "explain": "Colds and flu are caused by viruses, and antibiotics only kill bacteria. Using antibiotics when they are not needed also helps drug-resistant bacteria spread, which WHO counts among the biggest threats to global health."
+        },
+        "fever": {
+          "claim": "Fever is part of the fight against infection.",
+          "explain": "A higher body temperature slows many germs down and helps white blood cells work harder. It is still fine to bring a fever down when you feel awful; very high fever, fever in young babies, or fever that lasts needs a doctor."
+        },
+        "autism": {
+          "claim": "Vaccines cause autism.",
+          "explain": "The 1998 paper behind this rumour was retracted by The Lancet for fraud, and its author lost his licence to practise. A meta-analysis of more than 1.2 million children found no link between vaccines and autism."
+        },
+        "pus": {
+          "claim": "Pus is mostly dead white blood cells.",
+          "explain": "Pus is made of neutrophils that died after swallowing bacteria, plus bits of tissue and fluid. Pus means there was a battle there."
+        },
+        "overload": {
+          "claim": "Getting several vaccines at once overloads a child's immune system.",
+          "explain": "Every day children meet thousands of antigens from food, toys and the bacteria around them. The whole vaccine schedule contains only a few hundred antigens, a tiny fraction of what a child can respond to."
+        },
+        "memory": {
+          "claim": "The body can remember a germ for decades.",
+          "explain": "People vaccinated against smallpox decades ago, some as long as 75 years earlier, still have antibodies against the virus, thanks to memory cells and long-lived plasma cells in the bone marrow."
+        },
+        "naturalBetter": {
+          "claim": "Catching the disease gives better immunity than a vaccine.",
+          "explain": "The real disease does leave immunity, but at a price: measles can cause pneumonia and brain inflammation, and it wipes out part of the immune memory you already had. A vaccine gives immunity without the disease."
+        },
+        "mother": {
+          "claim": "Newborns are protected by their mother's antibodies.",
+          "explain": "IgG antibodies cross the placenta before birth, and breast milk carries IgA that coats the baby's gut. This protection fades over the first months, so babies still need their vaccines."
+        },
+        "vitaminC": {
+          "claim": "Taking lots of vitamin C stops you catching colds.",
+          "explain": "Pooled results from dozens of trials show that regular vitamin C does not make ordinary people catch fewer colds; it only shortens them a little (about 8% in adults). The exception is people under heavy physical stress, such as marathon runners."
+        },
+        "cancer": {
+          "claim": "The immune system can kill cancer cells.",
+          "explain": "NK cells and killer T cells recognise and kill many abnormal cells. Drugs that release the brakes on T cells, honoured with the 2018 Nobel Prize, have helped many cancer patients live longer."
+        },
+        "allergyWeak": {
+          "claim": "Having allergies means your immune system is weak.",
+          "explain": "Quite the opposite: an allergy is the immune system overreacting to something harmless such as pollen or peanuts. See the page When the immune system goes wrong."
+        },
+        "brain": {
+          "claim": "There are immune cells in the brain too.",
+          "explain": "Microglia are the brain's own macrophages. They clear dead cells, swallow germs and prune nerve connections that are not being used."
+        }
+      }
+    }
+  },
+  "plants": {
+    "hub": {
+      "eyebrow": "Houseplants",
+      "title": "Small houseplants: understand them, then care for them",
+      "intro": "Every plant-care tip has biology behind it. Part A explains how leaves use light and get their colours; part B lists example plants with care notes, each linked back to the explanation.",
+      "partA": "Plant biology",
+      "partABlurb": "Tune the chlorophyll, carotenoids and anthocyanins in a leaf and watch the light spectrum and leaf colour change. Five ways a leaf gets its colour, from variegation to blue shimmer.",
+      "partB": "Houseplant care",
+      "plantsTitle": "Example plants",
+      "partBBlurb": "12 easy-to-find small houseplants: how much light, how to water, whether they suit a terrarium, and why their leaves look the way they do.",
+      "plantsIntro": "The needs listed are general; real plants vary by cultivar and by your home. The leaf drawings are coloured from their pigments, not photographs."
+    },
+    "light": {
+      "low": "Copes with low light (corners, far from windows)",
+      "medium": "Medium light, no direct sun",
+      "bright": "Bright, indirect light (near a window)",
+      "sun": "Needs a few hours of direct sun a day"
+    },
+    "humidity": {
+      "normal": "Normal indoor humidity",
+      "high": "Needs humid air"
+    },
+    "terrarium": {
+      "closed": "Suits a closed terrarium",
+      "open": "Suits an open terrarium or pot",
+      "none": "Pot only, not for terrariums"
+    },
+    "care": {
+      "light": "Light",
+      "water": "Water",
+      "humidity": "Humidity",
+      "terrarium": "Terrarium"
+    },
+    "whyColor": "Why this leaf colour?",
+    "source": "Source",
+    "draft": "This content is a draft awaiting review. Leaf colours come from an approximate model.",
+    "sourcesTitle": "Sources",
+    "leaf": {
+      "eyebrow": "Plant biology",
+      "title": "Why aren't all leaves green?",
+      "intro": "White light is a mix of every colour. A leaf swallows some of it for photosynthesis and bounces the rest back; what bounces back is the colour we see. Change the pigments in a leaf and you change what gets swallowed, and the colour follows.",
+      "labTitle": "Leaf spectrometer",
+      "labIntro": "Pick a leaf, pick a zone on it, then drag the amount of each pigment. The top chart is the light the leaf bounces back; the bottom chart is the light each pigment absorbs.",
+      "pick": "Pick a leaf",
+      "region": "Leaf zone",
+      "underside": "Underside",
+      "colorLabel": "Computed colour",
+      "absorbed": "The leaf absorbs {pct} of visible light",
+      "reset": "Back to the plant's colour",
+      "pigmentsHint": "Pigment amounts are relative units, not measurements.",
+      "pigment": {
+        "chlorophyllA": "Chlorophyll a",
+        "chlorophyllB": "Chlorophyll b",
+        "carotenoid": "Carotenoids",
+        "anthocyanin": "Anthocyanins",
+        "structural": "Structural colour"
+      },
+      "chart": {
+        "aria": "Spectrum charts: light reflected by the leaf and absorbance of each pigment, by wavelength from 400 to 700 nm",
+        "reflect": "Light the leaf reflects",
+        "absorb": "Light the pigments absorb",
+        "readout": "{nm} nm: the leaf reflects {pct}",
+        "hint": "Hover over the chart to read each wavelength.",
+        "note": "Approximate model: absorption spectra are built from the known peak positions of each pigment in living leaves; daylight ~6500 K. Real colours also depend on leaf thickness, surface and the light in your home."
+      },
+      "predictTitle": "Guess first",
+      "mechTitle": "Five ways a leaf gets its colour",
+      "mechIntro": "Click an example plant to open it in the leaf spectrometer above.",
+      "examples": "Examples:",
+      "mech": {
+        "green": {
+          "title": "Green leaves: chlorophyll",
+          "body": "Chlorophylls a and b strongly absorb red and blue light for photosynthesis. Green light is used less and partly bounced back, so we see the leaf as green. Why plants didn't \"choose\" black to absorb everything is still debated."
+        },
+        "masked": {
+          "title": "Other pigments hide the chlorophyll",
+          "body": "Anthocyanins, the red-purple pigments of red cabbage, absorb green light and let red and violet through. The chlorophyll is still underneath and the leaf still photosynthesises. What anthocyanins do in leaves (such as screening strong sun) is still being studied."
+        },
+        "missing": {
+          "title": "Missing chlorophyll: variegation",
+          "body": "In white or yellow zones the cells lack chlorophyll, often because of a genetically different cell layer. With no pigment every colour bounces back as white; with carotenoids left it looks yellow. These zones can't photosynthesise, so variegated plants grow more slowly and need more light."
+        },
+        "structural": {
+          "title": "Structural colour: blue shimmer",
+          "body": "Like soap bubbles or butterfly wings: thin layers about the size of a light wave make light interfere and reinforce blue. The colour shifts when viewed at an angle, and it can't be extracted like a pigment."
+        },
+        "condition": {
+          "title": "Colour that changes with conditions",
+          "body": "The same plant changes colour with light, temperature and water. Strong sun or cold makes many plants build up anthocyanins and blush red; low light makes colours fade and leaves greener. It's a clue for where to put the plant."
+        }
+      },
+      "q": {
+        "red": {
+          "q": "A purple shamrock leaf shows almost no green. Does it photosynthesise?",
+          "a": "No, because it isn't green",
+          "b": "Yes: the chlorophyll is still there, just hidden",
+          "c": "Only at night",
+          "answer": "b",
+          "explain": "Anthocyanins in the outer cells absorb green light and hide the green, but the chlorophyll underneath still catches red and blue light for photosynthesis."
+        },
+        "white": {
+          "q": "Do the white patches on a Marble Queen pothos make their own sugar?",
+          "a": "Yes, like the green parts",
+          "b": "No: they live on sugar sent from the green parts",
+          "c": "Yes, by reflecting white light",
+          "answer": "b",
+          "explain": "Without chlorophyll there is no photosynthesis. The white parts depend on the green ones, so variegated plants grow more slowly and need brighter light than their all-green relatives."
+        },
+        "blue": {
+          "q": "Move a peacock begonia from deep shade into bright light. What happens to the blue sheen?",
+          "a": "It gets stronger",
+          "b": "It fades and the leaf turns green",
+          "c": "Nothing changes",
+          "answer": "b",
+          "explain": "Researchers found the blue sheen only appears when the plant lives in near darkness and fades in bright light: the structure helps catch dim light and isn't needed when light is plentiful."
+        }
+      }
+    }
+  },
+  "astronomy": {
+    "predict": {
+      "title": "Make a guess first",
+      "hint": "Pick an answer, then read the explanation.",
+      "correct": "Correct.",
+      "wrong": "Not quite.",
+      "answer": "Answer: {answer}."
+    },
+    "hub": {
+      "eyebrow": "Astronomy",
+      "title": "Astronomy",
+      "intro": "The sky was humanity's first clock and calendar. This section starts with something everyone has heard of but few know the roots of: the 12 signs of the zodiac.",
+      "zodiacBlurb": "Which band of stars the Sun crosses during the year, why the Babylonians divided it into 12, and where things in the sky really are.",
+      "skyBlurb": "Earth's axis wobbles very slowly: the spring equinox has moved into another constellation and the pole star changes too. Enter a birthday to see that day's sky.",
+      "comingTitle": "Coming soon",
+      "coming": "The history of the 12 signs through real artefacts (Babylonian clay tablets, the Dendera zodiac…) and their variants in India, China and Vietnam.",
+      "testsBlurb": "Scientific tests of astrology: double-blind experiments, time twins, birth month, the doctor's pull and the Forer effect."
+    },
+    "con": {
+      "Ari": "Aries",
+      "Tau": "Taurus",
+      "Gem": "Gemini",
+      "Cnc": "Cancer",
+      "Leo": "Leo",
+      "Vir": "Virgo",
+      "Lib": "Libra",
+      "Sco": "Scorpius",
+      "Oph": "Ophiuchus",
+      "Sgr": "Sagittarius",
+      "Cap": "Capricornus",
+      "Aqr": "Aquarius",
+      "Psc": "Pisces"
+    },
+    "sign": {
+      "aries": "Aries",
+      "taurus": "Taurus",
+      "gemini": "Gemini",
+      "cancer": "Cancer",
+      "leo": "Leo",
+      "virgo": "Virgo",
+      "libra": "Libra",
+      "scorpio": "Scorpio",
+      "sagittarius": "Sagittarius",
+      "capricorn": "Capricorn",
+      "aquarius": "Aquarius",
+      "pisces": "Pisces"
+    },
+    "body": {
+      "sun": "Sun",
+      "moon": "Moon",
+      "earth": "Earth",
+      "mercury": "Mercury",
+      "venus": "Venus",
+      "mars": "Mars",
+      "jupiter": "Jupiter",
+      "saturn": "Saturn"
+    },
+    "strip": {
+      "east": "East",
+      "west": "West",
+      "signLabel": "{sign} (sign)"
+    },
+    "footer": {
+      "sourcesTitle": "Sources",
+      "data": "Star positions: Hipparcos catalogue; constellation lines and boundaries: IAU; both via the d3-celestial dataset (BSD). Sun and Moon from Meeus's algorithms; planets from JPL's approximate orbital elements.",
+      "draft": "This content was drafted by AI and is awaiting expert review."
+    },
+    "zodiac": {
+      "title": "The 12 zodiac signs: the real story in the sky",
+      "intro": "Before it was a horoscope, the zodiac was a way of measuring the sky: the path the Sun takes through the constellations over a year, which the Babylonians divided into 12 equal parts. This page tells that astronomical story.",
+      "q": {
+        "jan1": {
+          "q": "Horoscopes say people born on 1 January are Capricorns. Which constellation is the Sun actually in that day?",
+          "a": "Capricornus",
+          "b": "Sagittarius",
+          "c": "Aquarius",
+          "answer": "b",
+          "explain": "On 1 January the Sun is in front of Sagittarius and does not reach Capricornus until about 20 January. Signs and constellations are almost a month apart; the page A shifted sky explains why."
+        }
+      },
+      "skyTitle": "Where the Sun goes during the year",
+      "skyIntro": "You cannot see stars in daylight, but they are still there, behind the Sun. Drag the date to see where Earth is in its orbit and which constellation the Sun is in front of. The strip on the right is drawn from real stars, as seen facing south.",
+      "play": "Play a year",
+      "pause": "Pause",
+      "today": "Today",
+      "dayAria": "Day of the year",
+      "showBodies": "Show the Moon and planets",
+      "orbitAria": "Top view: on {date}, Earth is on the opposite side of the Sun from {con}",
+      "stripAria": "The sky along the ecliptic, with the Sun in {con}",
+      "sunIn": "The Sun is in front of",
+      "signIs": "Horoscopes put this day in",
+      "mismatch": "(not the real constellation)",
+      "midnight": "At midnight",
+      "midnightText": "Facing south you see {con}, opposite the Sun. To view a zodiac constellation, wait about six months after \"its month\".",
+      "legend": "Legend",
+      "nearSun": "close to the Sun, hard to see",
+      "skyNote": "Positions computed for 12:00 UTC; the Moon is good to about half a degree. The strip shows stars down to magnitude 5.5; dashed lines are the constellation boundaries set by the IAU in 1930.",
+      "whyTitle": "Why 12",
+      "whyIntro": "The sky does not split itself into 12. The number comes from the Moon and from the way the Babylonians counted. Turn on each layer to see.",
+      "layers": "Layers",
+      "layer": {
+        "moons": "Full moons in a year",
+        "signs": "12 equal signs",
+        "cons": "13 real constellations"
+      },
+      "layerNone": "Turn on a layer to see the explanation.",
+      "layerText": {
+        "moons": "Each dot is where the Sun stood at a full moon in {year}: {moons} of them. A year holds about 12.4 lunar months, so splitting the Sun's path into 12 stages was a natural way to fit the lunar calendar to the year.",
+        "signs": "The Babylonians counted in base 60 and divided the circle into 360 degrees, close to the number of days in a year. 360 divides evenly by 12, so around the 5th century BCE they split the zodiac into 12 equal signs of 30°, each named after the constellation nearby at the time.",
+        "cons": "Real constellations come in any size. By the IAU boundaries, the Sun passes through 13 of them: Virgo is six times wider than Scorpius, and Ophiuchus squeezes in between Scorpius and Sagittarius without a sign of its own."
+      },
+      "wheelAria": "The zodiac circle with {moons} full moons, 12 equal signs and 13 constellations",
+      "widthTitle": "Width of each constellation along the ecliptic",
+      "widthNote": "The vertical line is 30°, the width of each sign. The IAU boundaries (1930) divide the whole sky into 88 non-overlapping constellations.",
+      "factsTitle": "Things few people know",
+      "facts": {
+        "eclipse": {
+          "title": "The ecliptic is the \"line of eclipses\"",
+          "text": "The word ecliptic comes from eclipse. Solar and lunar eclipses only happen when the Moon crosses this path, which is why ancient astronomers tracked it so carefully."
+        },
+        "golden": {
+          "title": "In Vietnamese it is the \"yellow road\"",
+          "text": "In Chinese astronomy the ecliptic is huángdào (黃道), the Sun's yellow road, and Vietnamese borrowed the name as hoàng đạo. The European word zodiac comes from Greek and means \"circle of little animals\"."
+        },
+        "flat": {
+          "title": "The planets all travel in this band",
+          "text": "The solar system is nearly flat: no planet's orbit is tilted more than 7° from Earth's. That is why the Moon and planets always appear within the zodiac; turn them on in the simulation above to see."
+        },
+        "light": {
+          "title": "Zodiacal light",
+          "text": "Under truly dark skies, just after sunset, you can see a faint cone of light along the ecliptic. It is sunlight scattered by fine dust lying in the plane of the solar system."
+        }
+      },
+      "nextTitle": "Read next",
+      "nextText": "Why is 1 January no longer in Capricornus? The sky has shifted since the Babylonians named the signs."
+    },
+    "sky": {
+      "title": "The sky has shifted since Babylon",
+      "intro": "When the Babylonians named the 12 signs, the Sun stood in front of Aries at the spring equinox. Today on that day it stands in front of Pisces. The cause is precession: Earth's axis wobbles like a spinning top, taking about 25,800 years per turn.",
+      "q": {
+        "equinox": {
+          "q": "In Hipparchus's time (2nd century BCE), the spring equinox lay in Aries. Which constellation is it in today?",
+          "a": "Still Aries",
+          "b": "Pisces",
+          "c": "Taurus",
+          "answer": "b",
+          "explain": "The equinox point slides back about 1° every 72 years, against the order of the signs. It left Aries for Pisces around 68 BCE and will enter Aquarius around the year 2600."
+        }
+      },
+      "precessionTitle": "Precession: drag through time",
+      "precessionIntro": "Drag the year to see two effects of precession: the sky's north pole traces a large circle among the stars, and the spring equinox, where the sign of Aries begins, drifts through the constellations.",
+      "year": "Year",
+      "presets": "Milestones",
+      "preset": {
+        "pyramids": "Pyramids of Giza",
+        "babylon": "Babylon's 12 signs",
+        "hipparchus": "Hipparchus",
+        "today": "Today",
+        "aquarius": "Into Aquarius",
+        "vega": "Vega as pole star"
+      },
+      "poleTitle": "The sky's north pole",
+      "poleAria": "Map around the north ecliptic pole in {year}; the dashed circle is the path of the north celestial pole",
+      "poleMapLegend": "Cross: north celestial pole. Nearest star: {star}",
+      "equinoxTitle": "The spring equinox among the constellations",
+      "equinoxMark": "Equinox",
+      "equinoxAria": "Sky around the spring equinox in {year}, now in {con}",
+      "equinoxIn": "The spring equinox lies in",
+      "poleStar": "Brightest star near the north pole",
+      "poleStarNear": "{d}° from the pole, good enough as a pole star",
+      "poleStarFar": "{d}° from the pole, no real pole star",
+      "tilt": "Tilt of Earth's axis",
+      "tiltText": "{e}°. The tilt changes slowly too, between about 22.1° and 24.5° over a 41,000-year cycle.",
+      "eraText": {
+        "aries": "At this time the equinox is still in Aries, so sign and constellation names match. That is why the first sign is Aries.",
+        "pisces": "The equinox is in Pisces. The horoscope sign of Aries still starts at the equinox, so it now lies almost entirely within the constellation Pisces.",
+        "aquarius": "The equinox has entered Aquarius. The much-quoted \"Age of Aquarius\" comes from this astronomical effect, although nobody agrees on the year it starts.",
+        "other": "The equinox is in {con}, far from Aries where the name of the first sign was born."
+      },
+      "precessionNote": "Precession is taken as a linear 50.29″ per year, and the axial tilt follows Laskar (1986); stars' own motions are ignored, so star positions far from today are approximate.",
+      "birthdayTitle": "Your birthday in the sky",
+      "birthdayIntro": "\"What's my sign?\" has three different answers, depending on how you divide the sky.",
+      "birthday": "Birthday",
+      "card": {
+        "tropical": "Western horoscope",
+        "sidereal": "Indian astrology",
+        "iau": "Real constellation (IAU)"
+      },
+      "tropicalNote": "Twelve parts counted from the spring equinox, so tied to the seasons, not the stars.",
+      "siderealNote": "Twelve parts fixed to the stars, now about 24° off from the Western signs.",
+      "iauNote": "The Sun really stands in front of this constellation, by the IAU boundaries of 1930.",
+      "sameText": "On {date}, the horoscope sign and the real constellation agree: {con}.",
+      "diffText": "On {date}, horoscopes say {sign}, but the Sun was actually in front of {con}.",
+      "ophText": "That is Ophiuchus, the 13th constellation the Sun crosses, with no sign named after it.",
+      "birthdayAria": "Sky on {date}: the Sun in {con}",
+      "birthdayNote": "Computed for 12:00 UTC; dates near a boundary can shift by one day depending on the time of birth. The Indian sign uses an approximate Lahiri offset.",
+      "daysTitle": "How long the Sun stays in each constellation",
+      "daysIntro": "Every horoscope sign lasts about a month. The time the Sun spends in each real constellation varies enormously.",
+      "daysAria": "Days the Sun spends in each constellation in {year}",
+      "daysWithSign": "Constellation with a sign of the same name",
+      "daysNoSign": "Ophiuchus (no sign)",
+      "daysAvg": "One sign: {n} days",
+      "factsTitle": "Things few people know",
+      "facts": {
+        "ophiuchus": {
+          "title": "The \"13th sign\" is not news",
+          "text": "In 2016 many outlets reported that NASA had \"added Ophiuchus\". NASA had to explain that it had only restated old arithmetic and changed nothing. The Sun has crossed Ophiuchus ever since the IAU drew its boundaries in 1930."
+        },
+        "hipparchus": {
+          "title": "Hipparchus found precession 2,100 years ago",
+          "text": "Comparing the position of Spica with measurements made about 150 years earlier, Hipparchus saw the stars had shifted by about 2°. He estimated at least 1° per century; the true value is about 1.4°."
+        },
+        "thuban": {
+          "title": "The pyramids faced a different pole star",
+          "text": "Around 2600 BCE, the star nearest the north pole was Thuban in Draco, not Polaris. Around the year 14,000, Vega will be the pole star, much brighter than Polaris."
+        },
+        "seasons": {
+          "title": "Horoscope signs follow the seasons, not the stars",
+          "text": "Because they are counted from the spring equinox, Aries always starts around 21 March, wherever the stars drift. The Gregorian calendar tracks the equinox in a similar way, so the seasons do not drift over the centuries."
+        }
+      },
+      "nextText": "If signs no longer match the stars, does astrology still hold up? Scientific tests answer."
+    },
+    "tests": {
+      "title": "Astrology through the lens of science",
+      "intro": "Astrology makes testable claims: the positions of the Sun, Moon and planets at birth are linked to character and fate. Since the 1950s, scientists (astrologers among them) have put those claims to the test with data. This page retells those tests; it does not judge anyone who reads horoscopes for fun.",
+      "q": {
+        "doctor": {
+          "q": "When a baby is born, which exerts a stronger tidal force on its body: Mars, or the doctor standing beside it?",
+          "a": "Mars, because it is far heavier",
+          "b": "The doctor",
+          "c": "About the same",
+          "answer": "b",
+          "explain": "The doctor, by many orders of magnitude. Tidal force falls with the cube of distance. Mars is about 10²² times heavier than the doctor but about 10¹¹–10¹² times farther away, so distance alone weakens it by more than 10³⁴. Overall, the doctor's tidal force beats Mars by about 10¹¹–10¹⁴ times, depending on the date. Part 4 lets you work it out."
+        }
+      },
+      "toc": "Five parts",
+      "claims": {
+        "title": "1. What astrology claims",
+        "intro": "There are many schools, but most share three claims. Each of them can be tested.",
+        "items": {
+          "sun": {
+            "title": "Your Sun sign shapes your personality",
+            "text": "This is the familiar part: the sign of your birthday. If true, people of the same sign should resemble each other in personality more than chance allows."
+          },
+          "chart": {
+            "title": "A full chart is more accurate",
+            "text": "Professional astrologers use the time and place of birth to cast a chart with 12 houses and aspects. If true, they should identify a chart's owner better than guessing."
+          },
+          "transit": {
+            "title": "Current planets affect your fortunes",
+            "text": "\"Mercury retrograde\", for example. If true, life events should cluster at those times."
+          }
+        },
+        "note": "Science does not need to know a mechanism before testing: it is enough to compare predictions with outcomes, with a control group and without letting the judges know the answers."
+      },
+      "studies": {
+        "title": "2. The tests",
+        "intro": "Five frequently cited studies, from a double-blind experiment to data on thousands of people.",
+        "method": "Method",
+        "result": "Result",
+        "items": {
+          "carlson": {
+            "title": "Carlson 1985: a double-blind experiment",
+            "where": "Nature 318, pp. 419–425",
+            "method": "28 astrologers, recommended by astrological organisations, agreed to the design in advance. For more than 100 charts, each came with three personality profiles (the CPI test): one from the real owner, two from other people. The astrologers picked the best match. Neither the people handing out the tests nor the people scoring them knew the answers.",
+            "result": "The astrologers did no better than guessing (one in three). Participants also could not pick out their own profile from chart readings."
+          },
+          "twins": {
+            "title": "Dean & Kelly 2003: \"time twins\"",
+            "where": "Journal of Consciousness Studies 10 (6–7)",
+            "method": "Used lifelong follow-up data on more than 2,000 people born in London in March 1958, many of them minutes apart and so with nearly identical charts. More than 100 traits were compared: intelligence, personality, occupation, health, marriage…",
+            "result": "People born close together were no more alike than people born far apart. Geoffrey Dean had been an astrologer before doing this research."
+          },
+          "hartmann": {
+            "title": "Hartmann and colleagues 2006: over 15,000 people",
+            "where": "Personality and Individual Differences 40 (7)",
+            "method": "Took personality and intelligence test data from over 15,000 people and looked at their birth dates in two ways: ordinary calendar time, and zodiac signs.",
+            "result": "No link at all was found between sign and personality or intelligence."
+          },
+          "selfattr": {
+            "title": "Eysenck: when people know their sign",
+            "where": "Mayo, White & Eysenck 1978; Eysenck & Nias 1982",
+            "method": "The first study, with about 2,000 people, found that those born under \"positive\" signs were slightly more extraverted, as astrology says. Later studies separated people who knew astrology from those who did not.",
+            "result": "The link appeared only among people who knew the traits of \"their\" sign. They unwittingly described themselves to fit. This is called self-attribution: astrology does have a real effect, but through belief, not through the planets."
+          },
+          "mars": {
+            "title": "Gauquelin: the \"Mars effect\"",
+            "where": "Gauquelin 1955; CSICOP 1979; CFEPP 1990s",
+            "method": "Michel Gauquelin analysed thousands of birth times and reported that sports champions tended to be born just after Mars rose or culminated (about 22% against 17% expected). It is one of the few astrological claims with substantial data behind it.",
+            "result": "Re-tests gave conflicting results. A US test (1979) and a French test with more than 1,000 athletes found no effect. Much-discussed explanations include how \"champions\" were selected, and parents misreporting birth times (about 3% would be enough to produce the result). The effect also does not match traditional astrology."
+          }
+        },
+        "chanceTitle": "How much can guessing get right?",
+        "chanceIntro": "In Carlson's experiment, picking 1 of 3 means guessing is right about a third of the time. But guessing fluctuates too: try it yourself to see how wide the \"luck zone\" is."
+      },
+      "chance": {
+        "title": "Guessing simulation",
+        "size": "Number of charts",
+        "sizeN": "{n} charts",
+        "guess": "Guess one round",
+        "aria": "Distribution of hits when guessing {n} times, 1 out of 3; 95% of results fall between {lo} and {hi}",
+        "range": "Guessing {n} charts, 95% of the time you get between {lo} and {hi} right ({loP}%–{hiP}%).",
+        "yours": "Your last round got {k} right ({p}%).",
+        "note": "The highlighted bars are the 95% zone. A result only becomes interesting outside that zone, and it must then be replicated by another group. Each dot is one round you played."
+      },
+      "season": {
+        "title": "3. Birth month has real effects, but not the sign",
+        "intro": "Some things really do differ by birth month. The question is whether the sign is responsible, or something else that comes with the month.",
+        "boland": {
+          "title": "1.7 million medical records",
+          "text": "Boland and colleagues (2015) examined the records of about 1.7 million patients in New York and found 55 diseases linked to birth month. Many links fit the conditions during pregnancy and infancy: sunlight, pollen, flu season."
+        },
+        "rae": {
+          "title": "The relative age effect",
+          "text": "In youth football academies, children born just after the age-group cut-off (often 1 January) are heavily over-represented: they are almost a year older than their peers. When the cut-off date changes, the favoured group changes with it, even though the signs do not."
+        },
+        "testTitle": "The two-hemisphere test",
+        "testIntro": "Signs follow only the day of the year, so they are the same in Hanoi and Sydney. Seasons are flipped. Click each month to compare.",
+        "north": "Northern hemisphere",
+        "south": "Southern hemisphere",
+        "signRow": "Sign",
+        "tableCaption": "Seasons in both hemispheres and the horoscope sign for each birth month",
+        "s": {
+          "spring": "Spring",
+          "summer": "Summer",
+          "autumn": "Autumn",
+          "winter": "Winter"
+        },
+        "msMark": "birth month with the highest multiple sclerosis risk",
+        "readout": "Born in {month}: {signs} in both hemispheres, but the season is {north} in the north and {south} in the south.",
+        "msText": "A real example: multiple sclerosis risk is highest for people born in May in the northern hemisphere (Willer and colleagues 2005) and for people born in November–December in Australia (Staples and colleagues 2010). Different signs, but both follow a low-sunlight winter during pregnancy. What follows the hemisphere is the season, not the sign."
+      },
+      "gravity": {
+        "title": "4. The doctor or Mars?",
+        "intro": "If planets act on a baby at birth, gravity is the only known candidate. So let's calculate it.",
+        "date": "Birth date",
+        "doctor": "Doctor's distance",
+        "mode": "Quantity",
+        "modes": {
+          "tidal": "Tidal force",
+          "pull": "Gravitational pull"
+        },
+        "unit": {
+          "tidal": "m/s² (difference between the baby's two ends)",
+          "pull": "N (newtons)"
+        },
+        "colBody": "Object",
+        "colBar": "Magnitude (log scale)",
+        "body": {
+          "doctor": "Doctor (70 kg)",
+          "building": "Hospital building",
+          "moon": "Moon",
+          "sun": "Sun",
+          "venus": "Venus",
+          "mars": "Mars",
+          "jupiter": "Jupiter",
+          "saturn": "Saturn"
+        },
+        "axis": "Log axis: each step is ten times more, from {bottom} to {top} {unit}.",
+        "vsMars": "For {mode}, the doctor beats Mars by about {r} times.",
+        "pullText": "For plain pull, Jupiter beats the doctor. But the hospital building around the baby pulls about {building} times harder than Jupiter, and the Sun beats them all. This uniform pull does nothing to the body: Earth and baby fall around the Sun together.",
+        "tidalText": "What actually stretches a body is the tidal force, the difference in pull between the baby's two ends. Here the doctor beats the Moon by about {moon} times and Jupiter by about {jupiter} times.",
+        "note": "A 3.5 kg baby 50 cm long; a 10,000-tonne building 30 m away, treated as a point; the Moon at its mean distance. Planet distances come from JPL orbital elements for the chosen date."
+      },
+      "forer": {
+        "title": "5. A reading just for you",
+        "intro": "In 1948 the psychologist Bertram Forer gave 39 students a \"personality analysis\" and asked them to rate its accuracy. Be the 40th.",
+        "step1": "Step 1: choose your sign",
+        "readingTitle": "Reading for {sign}",
+        "lines": {
+          "l1": "You have a great need for other people to like and admire you.",
+          "l2": "You have a tendency to be critical of yourself.",
+          "l3": "You have a great deal of unused capacity which you have not turned to your advantage.",
+          "l4": "While you have some personality weaknesses, you are generally able to compensate for them.",
+          "l6": "Disciplined and self-controlled outside, you tend to be worrisome and insecure inside.",
+          "l7": "At times you have serious doubts as to whether you have made the right decision or done the right thing.",
+          "l8": "You prefer a certain amount of change and variety and become dissatisfied when hemmed in by restrictions and limitations.",
+          "l9": "You pride yourself as an independent thinker and do not accept others' statements without satisfactory proof.",
+          "l10": "You have found it unwise to be too frank in revealing yourself to others.",
+          "l11": "At times you are extroverted, affable, sociable, while at other times you are introverted, wary, reserved.",
+          "l12": "Some of your aspirations tend to be pretty unrealistic.",
+          "l13": "Security is one of your major goals in life."
+        },
+        "step2": "Step 2: how well does this describe you?",
+        "scale": "0 = not at all, 5 = perfectly",
+        "revealTitle": "Every sign gets the same text",
+        "reveal": "You gave it {score}/5. Pick another sign and you will see the exact same words. Forer's students also all got the same text, and rated it 4.30/5 on average. Forer assembled the statements from a newsstand astrology book.",
+        "why": "Each statement fits almost anyone, or covers both sides (\"at times extroverted, at other times introverted\"). We remember the hits and forget the misses. This is called the Forer effect or the Barnum effect. Forer's fifth statement (about sexual adjustment) is left out here.",
+        "again": "Try again"
+      },
+      "summaryTitle": "In short",
+      "summary": "Under controlled tests, signs and charts predict personality or fate no better than guessing. The real effects people attribute to signs come from the season of birth, age-group cut-offs, or the reader's own belief. That does not make the 12 signs less interesting: they are one of humanity's oldest systems for measuring the sky.",
+      "sources": "Sources"
     }
   }
 }

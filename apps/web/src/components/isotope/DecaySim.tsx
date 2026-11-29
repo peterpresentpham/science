@@ -1,7 +1,7 @@
 'use client';
 
-import { decayDaughter } from '@chem/core';
-import type { ElementFull } from '@chem/data';
+import { decayDaughter } from '@science/chem';
+import type { ElementFull } from '@science/data';
 import { Pause, Play, RotateCcw } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';

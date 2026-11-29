@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from 'next';
-import { Be_Vietnam_Pro, Bricolage_Grotesque, JetBrains_Mono } from 'next/font/google';
+import { Be_Vietnam_Pro, JetBrains_Mono, Space_Grotesk } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ThemeProvider } from 'next-themes';
 
+import { DomainScope } from '@/components/layout/DomainScope';
 import { ServiceWorker } from '@/components/layout/ServiceWorker';
 import { SiteHeader } from '@/components/layout/SiteHeader';
+import { clientMessages } from '@/i18n/client-messages';
 import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/elements';
@@ -21,9 +23,10 @@ const sans = Be_Vietnam_Pro({
   // Font fallback đã được next/font chỉnh số đo nên lúc đổi font gần như không xê dịch layout.
   preload: false,
 });
-const display = Bricolage_Grotesque({
+// Tiêu đề: font hình học kiểu kỹ thuật, có dấu tiếng Việt
+const display = Space_Grotesk({
   subsets: ['latin', 'vietnamese'],
-  variable: '--font-bricolage',
+  variable: '--font-space-grotesk',
   display: 'swap',
 });
 const mono = JetBrains_Mono({
@@ -47,8 +50,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
     // metadataBase giúp mọi link trong metadata (hreflang, canonical, ảnh OG) thành URL tuyệt đối
     metadataBase: new URL(`${SITE_URL}/`),
     // Trang con chỉ đặt phần đầu; tên site được nối vào sau
-    title: { default: t('title'), template: `%s · ${name}` },
-    description: t('description'),
+    title: { default: t('siteTitle'), template: `%s · ${name}` },
+    description: t('siteDescription'),
     applicationName: name,
     appleWebApp: { title: name, capable: true, statusBarStyle: 'default' },
     formatDetection: { telephone: false, address: false, email: false },
@@ -62,8 +65,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f9f6f2' },
-    { media: '(prefers-color-scheme: dark)', color: '#101219' },
+    { media: '(prefers-color-scheme: light)', color: '#f4f7fb' },
+    { media: '(prefers-color-scheme: dark)', color: '#0b0f1c' },
   ],
   colorScheme: 'light dark',
 };
@@ -75,15 +78,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
   const t = await getTranslations({ locale, namespace: 'footer' });
   const tc = await getTranslations({ locale, namespace: 'credits' });
   // Không nhúng vào mọi trang những thông điệp chỉ dùng ở một nơi: `meta` chỉ dùng phía máy chủ,
-  // `learn`, `offline`, `timeline` và `lab` được trang của chúng tự cấp (xem LearnPage, OfflinePage, TimelinePage, LabPage)
-  const {
-    meta: _meta,
-    learn: _learn,
-    offline: _offline,
-    timeline: _timeline,
-    lab: _lab,
-    ...messages
-  } = await getMessages();
+  // Chuỗi của từng trang (learn, lab…) và từng mảng (physics, biology) do trang/layout đó tự cấp
+  const messages = await clientMessages();
 
   return (
     <html
@@ -92,25 +88,36 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
       className={`${sans.variable} ${display.variable} ${mono.variable}`}
     >
       <body className="min-h-dvh">
-        <ThemeProvider attribute="data-theme" defaultTheme="light" disableTransitionOnChange>
+        <ThemeProvider attribute="data-theme" defaultTheme="dark" disableTransitionOnChange>
           <NextIntlClientProvider messages={messages}>
             <ServiceWorker />
-            <SiteHeader />
-            <main className="mx-auto max-w-[92rem] px-4 py-6">{children}</main>
-            <footer className="mx-auto flex max-w-[92rem] flex-wrap justify-between gap-2 px-4 py-8 font-mono text-[0.7rem] text-muted">
-              <span>{t('data')}</span>
-              <span className="flex gap-4">
-                <Link href="/offline" className="underline-offset-2 hover:text-fg hover:underline">
-                  {t('offline')}
-                </Link>
-                <Link href="/privacy" className="underline-offset-2 hover:text-fg hover:underline">
-                  {t('privacy')}
-                </Link>
-                <Link href="/credits" className="underline-offset-2 hover:text-fg hover:underline">
-                  {tc('link')}
-                </Link>
-              </span>
-            </footer>
+            <DomainScope>
+              <SiteHeader locale={locale} />
+              <main className="mx-auto max-w-[92rem] px-4 py-6">{children}</main>
+              <footer className="mx-auto flex max-w-[92rem] flex-wrap justify-between gap-2 px-4 py-8 font-mono text-[0.7rem] text-muted">
+                <span>{t('data')}</span>
+                <span className="flex gap-4">
+                  <Link
+                    href="/offline"
+                    className="underline-offset-2 hover:text-fg hover:underline"
+                  >
+                    {t('offline')}
+                  </Link>
+                  <Link
+                    href="/privacy"
+                    className="underline-offset-2 hover:text-fg hover:underline"
+                  >
+                    {t('privacy')}
+                  </Link>
+                  <Link
+                    href="/credits"
+                    className="underline-offset-2 hover:text-fg hover:underline"
+                  >
+                    {tc('link')}
+                  </Link>
+                </span>
+              </footer>
+            </DomainScope>
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

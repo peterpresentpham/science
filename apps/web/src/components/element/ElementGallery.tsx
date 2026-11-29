@@ -1,6 +1,6 @@
 'use client';
 
-import type { ElementFull } from '@chem/data';
+import type { ElementFull } from '@science/data';
 import { ChevronLeft, ChevronRight, ExternalLink, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useRef, useState } from 'react';

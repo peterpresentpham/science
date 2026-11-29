@@ -1,6 +1,6 @@
 'use client';
 
-import type { CompoundCrystal } from '@chem/data';
+import type { CompoundCrystal } from '@science/data';
 import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 

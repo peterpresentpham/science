@@ -1,7 +1,7 @@
 'use client';
 
-import { decayKind } from '@chem/core';
-import type { ElementFull, Isotope } from '@chem/data';
+import { decayKind } from '@science/chem';
+import type { ElementFull, Isotope } from '@science/data';
 import { useLocale, useTranslations } from 'next-intl';
 import { useState } from 'react';
 

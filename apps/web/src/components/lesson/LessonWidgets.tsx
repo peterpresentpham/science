@@ -7,9 +7,9 @@ import {
   parseFormula,
   shells,
   toNotation,
-} from '@chem/core';
-import type { ElementFull } from '@chem/data';
-import type { Lesson } from '@chem/data/lesson';
+} from '@science/chem';
+import type { ElementFull } from '@science/data';
+import type { Lesson } from '@science/data/lesson';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 
@@ -182,7 +182,7 @@ function Trend({ property }: { property: string }) {
       <figcaption className="text-xs text-muted">
         {t(`trend.${property}`)}
         {unit} · {t('trendNote')} ·{' '}
-        <Link href="/tools/trends" className="underline underline-offset-2 hover:text-fg">
+        <Link href="/chemistry/tools/trends" className="underline underline-offset-2 hover:text-fg">
           {t('trendTool')}
         </Link>
       </figcaption>

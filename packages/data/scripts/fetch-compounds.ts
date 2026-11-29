@@ -2,15 +2,15 @@
  * Tải hợp chất đã tuyển (curated/compounds.ts) và phân tử đơn chất (curated/structures.ts) từ PubChem:
  * thuộc tính + file SDF (3D nếu PubChem có cấu trúc 3D, không thì 2D).
  * Kết quả compounds/index.json + compounds/sdf/<cid>.sdf được commit, chỉ chạy lại khi cần (cần mạng):
- *   pnpm --filter @chem/data fetch:compounds            # chỉ tải chất còn thiếu
- *   pnpm --filter @chem/data fetch:compounds --force    # tải lại tất cả
+ *   pnpm --filter @science/data fetch:compounds            # chỉ tải chất còn thiếu
+ *   pnpm --filter @science/data fetch:compounds --force    # tải lại tất cả
  * Dữ liệu PubChem (NCBI) thuộc phạm vi công cộng.
  */
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import { parseFormula } from '@chem/core';
+import { parseFormula } from '@science/chem';
 
 import { COMPOUNDS } from '../curated/compounds.ts';
 import { STRUCTURES } from '../curated/structures.ts';

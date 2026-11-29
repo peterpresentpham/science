@@ -1,6 +1,6 @@
-// Chép dữ liệu từ @chem/data sang public/ để phục vụ tĩnh:
+// Chép dữ liệu từ @science/data sang public/ để phục vụ tĩnh:
 // - dist/elements/*.json → public/data/elements (panel tải bằng fetch)
-// - images/*.webp        → public/images/elements (ảnh nguyên tố, đã nén sẵn và commit trong @chem/data)
+// - images/*.webp        → public/images/elements (ảnh nguyên tố, đã nén sẵn và commit trong @science/data)
 // - compounds/sdf/*.sdf  → public/data/compounds (cấu trúc hợp chất từ PubChem, trình xem 3D tải khi cần)
 // - dist/learning/*.json → public/data/learning (bài học, quiz, bộ thẻ của GPT; /learn tải khi cần)
 // - dist/nuclides.json   → public/data/nuclides.json (bản đồ hạt nhân, tải khi cuộn tới)
@@ -24,6 +24,8 @@ await sync(join(data, 'dist', 'elements'), join(pub, 'data', 'elements'));
 await sync(join(data, 'images'), join(pub, 'images', 'elements'), (f) => !f.endsWith('.json'));
 await sync(join(data, 'dist', 'learning'), join(pub, 'data', 'learning'));
 await sync(join(data, 'compounds', 'sdf'), join(pub, 'data', 'compounds'));
+// Cấu trúc protein rút gọn (PDB) của @science/bio cho trình xem 3D
+await sync(join(data, '..', 'bio', 'structures'), join(pub, 'data', 'structures'));
 await copyFile(join(data, 'dist', 'nuclides.json'), join(pub, 'data', 'nuclides.json'));
 // RDKit: tìm gói qua Node resolution (pnpm đặt trong node_modules/.pnpm), chỉ chép .js và .wasm
 const rdkitDist = dirname(createRequire(import.meta.url).resolve('@rdkit/rdkit'));

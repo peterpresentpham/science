@@ -1,6 +1,6 @@
 'use client';
 
-import type { Vec3 } from '@chem/core';
+import type { Vec3 } from '@science/chem';
 import { createViewer, type GLViewer } from '3dmol';
 import { useEffect, useRef } from 'react';
 

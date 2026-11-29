@@ -1,8 +1,8 @@
 'use client';
 
-import { electronConfiguration, shells, toNotation } from '@chem/core';
-import type { ElementLite } from '@chem/data';
-import type { LensId } from '@chem/data/lenses';
+import { electronConfiguration, shells, toNotation } from '@science/chem';
+import type { ElementLite } from '@science/data';
+import type { LensId } from '@science/data/lenses';
 import { useLocale, useTranslations } from 'next-intl';
 
 import { BohrModel } from '@/components/atom/BohrModel';

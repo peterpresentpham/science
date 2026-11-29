@@ -54,8 +54,8 @@ export function useCompareList(): readonly number[] {
   return useSyncExternalStore(subscribe, load, () => EMPTY);
 }
 
-/** Đường dẫn trang so sánh (chưa có locale), vd. "/compare/?z=11,19,37". */
-export const compareHref = (zs: readonly number[]) => `/compare/?z=${zs.join(',')}`;
+/** Đường dẫn trang so sánh (chưa có locale), vd. "/chemistry/compare/?z=11,19,37". */
+export const compareHref = (zs: readonly number[]) => `/chemistry/compare/?z=${zs.join(',')}`;
 
 /** "11,19,abc,11,999" → [11, 19]: bỏ số hiệu lạ, trùng, và cắt theo COMPARE_MAX. */
 export function parseZList(raw: string | null): number[] {

@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import { electronConfiguration, nucleonCounts, toNotation } from '@chem/core';
+import { electronConfiguration, nucleonCounts, toNotation } from '@science/chem';
 import { ImageResponse } from 'next/og';
 
 import { BY_SLUG } from '@/lib/elements';
@@ -20,12 +20,12 @@ const iconDataUri = () =>
 
 const TEXT: Record<Locale, { title: string; sub: string }> = {
   vi: {
-    title: 'Bảng tuần hoàn tương tác',
-    sub: '118 nguyên tố, mô hình nguyên tử 3D, cân bằng phương trình, tính khối lượng mol',
+    title: 'Từ nguyên tử tới quark',
+    sub: 'Bảng tuần hoàn 118 nguyên tố, phòng thí nghiệm ảo, Mô hình Chuẩn và các hạt cơ bản',
   },
   en: {
-    title: 'Interactive periodic table',
-    sub: '118 elements, 3D atom models, an equation balancer and a molar mass calculator',
+    title: 'From atoms to quarks',
+    sub: 'A periodic table of 118 elements, a virtual lab, the Standard Model and its particles',
   },
 };
 

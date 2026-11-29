@@ -1,6 +1,6 @@
-import { parseFormula } from '@chem/core';
-import type { Compound } from '@chem/data';
-import compoundsJson from '@chem/data/compounds.json';
+import { parseFormula } from '@science/chem';
+import type { Compound } from '@science/data';
+import compoundsJson from '@science/data/compounds.json';
 
 import { BASE_PATH, BY_SLUG } from './elements';
 

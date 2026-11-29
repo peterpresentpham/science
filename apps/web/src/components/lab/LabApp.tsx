@@ -1,8 +1,8 @@
 'use client';
 
-import { parseFormula } from '@chem/core';
-import type { Reaction } from '@chem/data/reaction';
-import { REACTION_CATEGORIES } from '@chem/data/reaction';
+import { parseFormula } from '@science/chem';
+import type { Reaction } from '@science/data/reaction';
+import { REACTION_CATEGORIES } from '@science/data/reaction';
 import {
   Flame,
   FlaskConical,
@@ -625,9 +625,9 @@ export function LabApp() {
                   {[...shown.reactants, ...shown.products].flatMap((s) => {
                     const element = s.cid ? null : BY_SLUG.get(s.formula.toLowerCase());
                     const href = s.cid
-                      ? `/compound/${s.cid}`
+                      ? `/chemistry/compound/${s.cid}`
                       : element
-                        ? `/element/${element.slug}`
+                        ? `/chemistry/element/${element.slug}`
                         : null;
                     return href
                       ? [

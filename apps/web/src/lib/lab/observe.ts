@@ -1,4 +1,4 @@
-import type { Reaction } from '@chem/data/reaction';
+import type { Reaction } from '@science/data/reaction';
 
 import { colorsDiffer } from './color';
 

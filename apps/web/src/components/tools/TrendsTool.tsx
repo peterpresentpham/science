@@ -1,6 +1,6 @@
 'use client';
 
-import type { Block, ElementLite } from '@chem/data';
+import type { Block, ElementLite } from '@science/data';
 import { useLocale, useTranslations } from 'next-intl';
 import { useMemo, useState } from 'react';
 

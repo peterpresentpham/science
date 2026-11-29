@@ -49,7 +49,11 @@ const SHELL_FILES = new Set([
   'icon-maskable-512.png',
   '404.html',
   'index.html',
-  ...LOCALES.flatMap((l) => [`${l}/index.html`, `${l}/offline/index.html`]),
+  ...LOCALES.flatMap((l) => [
+    `${l}/index.html`,
+    `${l}/chemistry/index.html`,
+    `${l}/offline/index.html`,
+  ]),
 ]);
 const shell = files.filter((f) => f.rel.startsWith('_next/static/') || SHELL_FILES.has(f.rel));
 const shellSet = new Set(shell.map((f) => f.url));
@@ -59,11 +63,11 @@ const isPage = (f) => f.rel.endsWith('/index.html') && !shellSet.has(f.url);
 const packs = [];
 for (const l of LOCALES) {
   const pages = files.filter((f) => f.rel.startsWith(`${l}/`) && isPage(f));
-  const elements = pages.filter((f) => f.rel.startsWith(`${l}/element/`));
+  const elements = pages.filter((f) => f.rel.startsWith(`${l}/chemistry/element/`));
   const compounds = pages.filter(
     (f) =>
-      f.rel.startsWith(`${l}/compound/`) &&
-      !/^[a-z]{2}\/compound\/(view\/)?index\.html$/.test(f.rel)
+      f.rel.startsWith(`${l}/chemistry/compound/`) &&
+      !/^[a-z]{2}\/chemistry\/compound\/(view\/)?index\.html$/.test(f.rel)
   );
   const rest = pages.filter((f) => !elements.includes(f) && !compounds.includes(f));
   packs.push(pack(`pages-${l}`, l, rest));

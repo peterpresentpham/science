@@ -1,7 +1,7 @@
 'use client';
 
-import { molarMass, parseFormula } from '@chem/core';
 import type { MainModule } from '@rdkit/rdkit';
+import { molarMass, parseFormula } from '@science/chem';
 import { Copy, Download, Eraser, Move, Redo2, Sparkles, Trash2, Undo2 } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -280,7 +280,7 @@ export function MoleculeBuilder() {
     try {
       const cid = await findCidBySmiles(analysis.smiles);
       if (!cid) return setPubchem('none');
-      router.push(`/compound/view?cid=${cid}`);
+      router.push(`/chemistry/compound/view?cid=${cid}`);
     } catch {
       setPubchem('error');
     }
@@ -621,7 +621,7 @@ export function MoleculeBuilder() {
                 >
                   <span className="text-xs text-muted">{t('recognized')}</span>
                   <Link
-                    href={`/compound/${known.cid}`}
+                    href={`/chemistry/compound/${known.cid}`}
                     className="font-display text-lg font-semibold underline underline-offset-2 hover:text-muted"
                   >
                     {compoundName(known, locale)}

@@ -1,0 +1,22 @@
+{
+  "name": "@science/chem",
+  "version": "0.1.0",
+  "description": "Pure TypeScript chemistry logic: electron configurations, formulas, equation balancing, crystals, molecules.",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./equation/samples": "./src/equation/samples.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "fast-check": "^4.10.2",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

@@ -1,6 +1,6 @@
 /*
  * Kiểm tra dữ liệu phản ứng của phòng thí nghiệm ảo (curated/reactions.ts).
- * Chạy: pnpm --filter @chem/data exec tsx scripts/check-reactions.ts
+ * Chạy: pnpm --filter @science/data exec tsx scripts/check-reactions.ts
  * Báo lỗi (thoát mã 1) khi: sai schema, trùng id, phương trình không cân bằng được hoặc hệ số ghi
  * khác kết quả balance(), chất ở reactants/products không khớp phương trình, công thức không đọc được,
  * cid không có trong danh sách hợp chất, kết tủa/khí không nằm trong products (hoặc sai trạng thái).
@@ -8,7 +8,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { balance, parseEquation, parseFormula } from '@chem/core';
+import { balance, parseEquation, parseFormula } from '@science/chem';
 
 import { REACTIONS } from '../curated/reactions';
 import { Reaction, REACTION_CATEGORIES } from '../src/reaction';

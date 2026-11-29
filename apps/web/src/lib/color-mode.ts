@@ -1,4 +1,4 @@
-import type { Block, ElementLite } from '@chem/data';
+import type { Block, ElementLite } from '@science/data';
 
 import { ELEMENTS } from './elements';
 

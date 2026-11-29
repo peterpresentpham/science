@@ -9,8 +9,8 @@ import {
   type Q,
   type RedoxExplanation,
   stoichiometry,
-} from '@chem/core';
-import { SAMPLE_EQUATIONS } from '@chem/core/equation/samples';
+} from '@science/chem';
+import { SAMPLE_EQUATIONS } from '@science/chem/equation/samples';
 import { Check, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useMemo, useState } from 'react';
@@ -138,8 +138,8 @@ function Balanced({ r }: { r: BalanceResult }) {
         key={i}
         href={
           compound
-            ? `${BASE_PATH}/${locale}/compound/${compound.cid}/`
-            : `${BASE_PATH}/${locale}/tools/molar-mass/?f=${encodeURIComponent(sp[i]!.formula.normalized)}`
+            ? `${BASE_PATH}/${locale}/chemistry/compound/${compound.cid}/`
+            : `${BASE_PATH}/${locale}/chemistry/tools/molar-mass/?f=${encodeURIComponent(sp[i]!.formula.normalized)}`
         }
         className="rounded-md px-0.5 hover:bg-surface-2"
         title={compound ? t('openCompound') : t('openMolar')}

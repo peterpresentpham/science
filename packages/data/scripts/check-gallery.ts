@@ -1,6 +1,6 @@
 /**
  * Kiểm tra danh sách gallery với metadata gốc trên Commons, không tải ảnh.
- * Chạy: pnpm --filter @chem/data exec tsx scripts/check-gallery.ts
+ * Chạy: pnpm --filter @science/data exec tsx scripts/check-gallery.ts
  */
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';

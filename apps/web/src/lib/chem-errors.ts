@@ -1,4 +1,4 @@
-import type { BalanceError, FormulaError } from '@chem/core';
+import type { BalanceError, FormulaError } from '@science/chem';
 
 type T = (key: string, values?: Record<string, string | number>) => string;
 

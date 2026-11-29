@@ -1,7 +1,7 @@
 'use client';
 
-import { parseFormula } from '@chem/core';
-import type { ElementFull } from '@chem/data';
+import { parseFormula } from '@science/chem';
+import type { ElementFull } from '@science/data';
 import { useLocale, useTranslations } from 'next-intl';
 import { useState } from 'react';
 
@@ -89,7 +89,7 @@ export function ElementStructure({ el }: { el: ElementFull }) {
               return (
                 <li key={c.cid}>
                   <Link
-                    href={`/compound/${c.cid}`}
+                    href={`/chemistry/compound/${c.cid}`}
                     className="flex items-baseline gap-2 rounded-xl border border-border px-3 py-2 hover:border-fg/40"
                   >
                     <span className="min-w-20 font-mono font-semibold">

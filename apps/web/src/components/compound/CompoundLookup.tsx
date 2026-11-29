@@ -1,6 +1,6 @@
 'use client';
 
-import { parseFormula } from '@chem/core';
+import { parseFormula } from '@science/chem';
 import { ExternalLink, Search } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
@@ -101,7 +101,7 @@ export function CompoundLookup() {
             <h2 className="font-display text-2xl font-semibold">{state.c.title}</h2>
             {curated && (
               <Link
-                href={`/compound/${curated.cid}`}
+                href={`/chemistry/compound/${curated.cid}`}
                 className="text-sm text-accent hover:underline"
               >
                 {t('curatedLink')}

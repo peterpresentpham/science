@@ -1,4 +1,4 @@
-import type { Color } from '@chem/data/reaction';
+import type { Color } from '@science/data/reaction';
 import { describe, expect, it } from 'vitest';
 
 import { clamp01, colorsDiffer, mixColor, rgba, solidColor } from '../src/lib/lab/color';
