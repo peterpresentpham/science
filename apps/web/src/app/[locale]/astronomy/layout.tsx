@@ -1,17 +1,13 @@
-import { NextIntlClientProvider } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 
-import { clientMessages } from '@/i18n/client-messages';
+import { MoreMessages } from '@/components/layout/MoreMessages';
+import { messagesAt } from '@/i18n/client-messages';
 
-/** Cấp chuỗi dịch của mảng Thiên văn cho các component client (layout gốc không gửi phần này) */
-export default async function DomainLayout({
+/** Chuỗi dịch cho component client của mảng Thiên văn */
+export default async function SectionLayout({
   children,
   params,
 }: LayoutProps<'/[locale]/astronomy'>) {
   setRequestLocale((await params).locale);
-  return (
-    <NextIntlClientProvider messages={await clientMessages('astronomy')}>
-      {children}
-    </NextIntlClientProvider>
-  );
+  return <MoreMessages messages={await messagesAt('astronomy')}>{children}</MoreMessages>;
 }

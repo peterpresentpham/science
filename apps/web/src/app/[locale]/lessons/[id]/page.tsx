@@ -34,6 +34,7 @@ export default async function LessonPage({ params }: PageProps<'/[locale]/lesson
   const l = locale === 'vi' ? 'vi' : 'en';
   const t = await getTranslations('lesson');
   const m = await getTranslations('meta');
+  const d = await getTranslations('domains');
   const lessons = await readLessons();
   const index = lessons.findIndex((x) => x.id === id);
   const lesson = lessons[index]!;
@@ -70,7 +71,10 @@ export default async function LessonPage({ params }: PageProps<'/[locale]/lesson
       <header className="space-y-3">
         <h1 className="font-display text-4xl font-semibold tracking-tight">{lesson.title[l]}</h1>
         <p className="text-sm text-muted">
-          {t('minutes', { n: lesson.readingMinutes })} · {t('grade', { n: lesson.grade })}
+          {t('minutes', { n: lesson.readingMinutes })} ·{' '}
+          {lesson.domain === 'chemistry'
+            ? t('grade', { n: lesson.grade })
+            : d(`${lesson.domain}.name`)}
         </p>
         <div className="rounded-2xl border border-border bg-surface p-4 text-sm shadow-card">
           <h2 className="font-medium">{t('goals')}</h2>
@@ -79,17 +83,19 @@ export default async function LessonPage({ params }: PageProps<'/[locale]/lesson
               <li key={g.vi}>{g[l]}</li>
             ))}
           </ul>
-          <p className="mt-3 text-xs text-muted">
-            {lesson.textbook[l]}{' '}
-            <a
-              href={lesson.textbookSource}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2 hover:text-fg"
-            >
-              {t('source')}
-            </a>
-          </p>
+          {lesson.domain === 'chemistry' && (
+            <p className="mt-3 text-xs text-muted">
+              {lesson.textbook[l]}{' '}
+              <a
+                href={lesson.textbookSource}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 hover:text-fg"
+              >
+                {t('source')}
+              </a>
+            </p>
+          )}
         </div>
       </header>
 

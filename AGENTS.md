@@ -19,12 +19,14 @@ Instructions for AI coding agents working in this repository. `CLAUDE.md` import
 
 ## Project
 
-"Khoa học" (Science): explains natural science with interactive visuals, organised by **domain** (Chemistry at `/chemistry`, Physics at `/physics`, Biology at `/biology`). The site is **100% static**: no backend, no accounts. Next.js static export, two locales (`vi`, `en`).
+"Khoa học" (Science): explains natural science with interactive visuals, organised by **domain** (Chemistry at `/chemistry`, Physics at `/physics`, Biology at `/biology`, Astronomy at `/astronomy`). The site is **100% static**: no backend, no accounts. Next.js static export, two locales (`vi`, `en`).
 
 - pnpm monorepo, no Turborepo:
   - `packages/chem` (`@science/chem`): chemistry logic (electron configuration, equations, formulas, crystals...)
   - `packages/physics` (`@science/physics`): physics data and logic (Standard Model particles, hadrons, forces, eV units)
-  - `packages/bio` (`@science/bio`): biology data and logic (immune cells, immune-response timeline)
+  - `packages/bio` (`@science/bio`): biology data and logic (immune cells, immune-response timeline, leaf pigments, photosynthesis, houseplants)
+  - `packages/astro` (`@science/astro`): astronomy data and logic (Sun, Moon and planet positions, precession, zodiac signs)
+  - `packages/photos` (`@science/photos`): licence-checked real photos for every domain except element photos
   - `packages/data` (`@science/data`): chemistry data pipeline and images
   - `apps/web`: the Next.js UI
 - TypeScript is pinned to `~6.0.3` because typescript-eslint does not support TS 7 yet.

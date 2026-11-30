@@ -169,7 +169,7 @@ console.log(
     .join(', ')
 );
 
-if (REACTIONS.length !== 50) errors.push(`cần đúng 50 phản ứng, hiện có ${REACTIONS.length}`);
+if (REACTIONS.length !== 60) errors.push(`cần đúng 60 phản ứng, hiện có ${REACTIONS.length}`);
 
 if (errors.length) {
   console.error(`\n✗ ${errors.length} lỗi:\n${errors.map((e) => `  ${e}`).join('\n')}`);

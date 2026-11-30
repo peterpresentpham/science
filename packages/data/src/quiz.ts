@@ -14,6 +14,9 @@ export const QUIZ_TOPICS = [
   'energy',
   'reaction-rate',
   'immunity',
+  'zodiac',
+  'plants',
+  'modern-physics',
 ] as const;
 
 /** Dữ kiện độc lập để script tính lại đáp án bằng @science/chem. */

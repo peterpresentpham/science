@@ -23,11 +23,18 @@ export async function generateMetadata({
   });
 }
 
+const LAB_TITLE = {
+  quantum: 'quantum.title',
+  hadrons: 'builder.title',
+  higgs: 'higgsHunt.title',
+} as const;
+
 /** Trang gốc mảng Vật lý: bảng Mô hình Chuẩn rút gọn, bốn lực cơ bản, thang kích thước. */
 export default async function PhysicsHomePage({ params }: PageProps<'/[locale]/physics'>) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('physics.hub');
+  const p = await getTranslations('physics');
   const m = await getTranslations('meta');
   return (
     <article className="mx-auto max-w-5xl space-y-12">
@@ -57,6 +64,25 @@ export default async function PhysicsHomePage({ params }: PageProps<'/[locale]/p
           </Link>
         </div>
         <StandardModelTable />
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="font-display text-2xl font-semibold">{t('labsTitle')}</h2>
+        <div className="grid gap-4 md:grid-cols-3">
+          {(['quantum', 'hadrons', 'higgs'] as const).map((k) => (
+            <Link
+              key={k}
+              href={`/physics/${k}`}
+              className="glow-hover group space-y-2 rounded-3xl border border-border bg-surface p-5 shadow-card outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <span className="flex items-center gap-2 font-display text-xl font-semibold">
+                {p(LAB_TITLE[k])}
+                <ArrowRight className="size-5 transition group-hover:translate-x-1" aria-hidden />
+              </span>
+              <span className="block text-muted">{t(`${k}Blurb`)}</span>
+            </Link>
+          ))}
+        </div>
       </section>
 
       <section className="space-y-4">

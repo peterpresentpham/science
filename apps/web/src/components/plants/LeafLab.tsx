@@ -2,7 +2,7 @@
 
 import { RotateCcw } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useMemo, useState } from 'react';
+import { type ReactNode, useEffect, useMemo, useState } from 'react';
 
 import { cn, formatNumber } from '@/lib/format';
 import {
@@ -149,8 +149,9 @@ function SpectrumCharts({
 /**
  * "Máy quang phổ lá": chọn một cây và một vùng trên lá, chỉnh lượng từng sắc tố, xem phổ ánh sáng lá
  * hắt lại và màu tính ra. Cây đang chọn nằm trên URL (?plant=) để chia sẻ được.
+ * `photos`: ảnh thật theo slug, dựng sẵn ở server.
  */
-export function LeafLab() {
+export function LeafLab({ photos }: { photos: Readonly<Record<string, ReactNode>> }) {
   const t = useTranslations('plants');
   const locale = useLocale() as 'vi' | 'en';
   const [plantParam, setPlantParam] = useUrlParam('plant');
@@ -243,6 +244,7 @@ export function LeafLab() {
               </figure>
             )}
           </div>
+          {photos[plant.slug]}
           <div className="space-y-1">
             <h3 className="font-display text-xl font-semibold">
               {plant.name[locale]}{' '}

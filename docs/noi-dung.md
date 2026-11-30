@@ -45,6 +45,13 @@ Người đọc chính là người **tò mò**, không chỉ học sinh. Kiến
 | Cấu trúc protein                     | RCSB PDB (1HZH, Saphire et al. 2001)          | CC0; rút gọn còn khung xương và chuỗi đường           |
 | R0, nhóm máu                         | Wikipedia (Basic reproduction number, Blood type), Guerra et al. 2017, OpenStax 18.6 | R0 là giá trị điển hình, kèm khoảng |
 | Sao, chòm sao                        | d3-celestial (Hipparcos, IAU), commit 7e720a3 | BSD-3-Clause; đổi sang toạ độ hoàng đạo J2000, chỉ giữ dải hoàng đạo và vùng cực |
+| Ảnh đại diện 12 cung                 | Wikimedia Commons: 12 thẻ Urania's Mirror (Sidney Hall, bản phục chế của Adam Cuerden), 12 ảnh bầu trời của Till Credner | public domain; CC BY-SA 3.0; ghi công dưới ảnh và ở `/credits` |
+| Ảnh cây cảnh                         | Wikimedia Commons, 30 ảnh | CC0, public domain, CC BY, CC BY-SA từng ảnh; ghi công dưới ảnh và ở `/credits` |
+| Ảnh tế bào miễn dịch                 | Wikimedia Commons, 10 ảnh                     | CC0, public domain, CC BY, CC BY-SA từng ảnh; ghi công dưới ảnh và ở `/credits` |
+| Sự kiện bốn lepton                   | CMS, CERN Open Data bản ghi 5200 (T. McCauley) | CC0; chỉ giữ khối lượng, loại lepton, năm |
+| Ảnh hạt cơ bản                       | Wikimedia Commons, 5 ảnh (vết hạt, máy gia tốc, máy dò) | public domain, CC BY 4.0; ghi công dưới ảnh và ở `/credits` |
+| Ảnh hợp chất                         | Wikimedia Commons, 14 ảnh                     | public domain, CC BY, CC BY-SA từng ảnh; ghi công dưới ảnh và ở `/credits` |
+| Ảnh hiện vật (lịch sử 12 cung)       | Wikimedia Commons, 18 ảnh                     | CC0, public domain, CC BY, CC BY-SA từng ảnh; ghi công dưới ảnh và ở `/credits` |
 | Vị trí Mặt Trời, Mặt Trăng, hành tinh | Meeus (Astronomical Algorithms), JPL approximate positions | công thức; JPL public domain; độ chính xác vài phút góc (Mặt Trăng ~0,3°) |
 | Vaccine                              | HHS (vaccines.gov) "Vaccine Types", WHO, Amanna et al. 2007 (NEJM) | chỉ cơ chế, không lịch tiêm |
 | Sắc tố lá, màu cấu trúc              | HyperPhysics, Bristol (Molecule of the Month; Jacobs et al. 2016), Science News | vị trí đỉnh hấp thụ theo tài liệu; độ rộng đỉnh là ước lượng |
@@ -56,8 +63,8 @@ gần đúng, có ghi trên nhãn.
 
 ## Cần duyệt
 
-- **Nội dung AI soạn nháp, chưa duyệt**: 118 câu chuyện nguyên tố (`packages/data/stories/`), 6 bài học, 221 câu
-  quiz, 6 bộ thẻ, lịch sử 30 nguyên tố, 58 mốc dòng thời gian, 50 phản ứng lab. Nguồn chủ yếu là Wikipedia tiếng
+- **Nội dung AI soạn nháp, chưa duyệt**: 118 câu chuyện nguyên tố (`packages/data/stories/`), 10 bài học, 282 câu
+  quiz, 6 bộ thẻ, lịch sử 30 nguyên tố, 78 mốc dòng thời gian, 60 phản ứng lab. Nguồn chủ yếu là Wikipedia tiếng
   Anh, chưa mở lại từng link.
 - **Hệ miễn dịch** (AI soạn nháp): dữ liệu 13 tế bào (`packages/bio/src/cells.ts`), lời dẫn 8 mốc và 3 câu hỏi
   (`biology.journey` trong messages). Số cần kiểm kỹ: tỉ lệ bạch cầu, kích thước, "100 tỉ bạch cầu trung tính mỗi
@@ -85,15 +92,53 @@ gần đúng, có ghi trên nhãn.
   Ngư khoảng năm 68 TCN, sang Bảo Bình khoảng năm 2600; Thuban làm sao Bắc Cực khoảng 2600 TCN; ayanamsa Lahiri
   23,85° năm 2000; NASA đính chính năm 2016 về Xà Phu. Trang chiêm tinh: đã đối chiếu với Wikipedia số nhà
   chiêm tinh trong Carlson (28), Forer (39 sinh viên, 4,30/5, ghép từ sách tử vi), hiệu ứng Sao Hoả (22% so với
-  17%, CFEPP hơn 1.000 vận động viên, 3% khai lệch giờ). Chưa đối chiếu: Dean & Kelly (hơn 2.000 người sinh ở
-  London tháng 3/1958), Hartmann 2006 (hơn 15.000 người), Mayo/White/Eysenck 1978 (khoảng 2.000 người) và kết quả
-  tự quy gán, Boland 2015 (1,7 triệu bệnh nhân, 55 bệnh), Willer 2005 và Staples 2010 (tháng sinh và đa xơ cứng).
+  17%, CFEPP hơn 1.000 vận động viên, 3% khai lệch giờ). Đã đối chiếu với tóm tắt gốc: Boland 2015 (1.749.400
+  người, 55 bệnh), Willer 2005, Staples 2010 (so tháng 11–12 với tháng 5–6), Mayo/White/Eysenck 1978 (2.324
+  người). Đã đối chiếu với toàn văn: Dean & Kelly 2003 (2.101 người, 110 đặc điểm, đo lúc 11, 16 và 23 tuổi).
+  Bảy DOI đã kiểm trên Crossref. Chưa đối chiếu: cỡ mẫu và kết luận của Hartmann 2006 (không có tóm tắt mở), các
+  nghiên cứu sau về tự quy gán (Eysenck & Nias 1982), hiệu ứng tuổi tương đối.
   Câu 5 của Forer được lược bớt.
-- **Cây cảnh và màu lá** (AI soạn nháp): 12 cây (`packages/bio/src/plants.ts`), năm cơ chế và 3 câu hỏi
+- **Quiz 12 cung** (AI soạn nháp, `curated/quiz/zodiac.ts`, 21 câu): nội dung mở rộng ngoài chương trình, trường
+  `grade` để 10 vì bắt buộc. Không hỏi các số liệu chưa đối chiếu.
+- **Lịch sử 12 cung** (AI soạn nháp, `astronomy.history`): phần lớn niên đại và dữ kiện lấy từ Wikipedia tiếng Anh.
+  Cần kiểm: nghĩa các tên Sumer, nhất là `GU.LA`, `KUN.MEŠ`, `PA.BIL.SAG`; sao sáng nhất của từng chòm; niên đại
+  Sách các ngôi sao cố định, cửa kính Chartres, Très Riches Heures; bối cảnh bản luận giải của Kepler; giả thuyết Mão và mèo. Không viết kudurru chắc chắn vẽ chòm sao, và không gán ý
+  nghĩa cho hình tròn trên bảng O 176, vì nguồn không xác nhận.
+  **Ảnh:** chỉ dùng ảnh chụp hoặc bản quét hiện vật thật, đã kiểm trang gốc trên Commons. Không dùng ảnh MUL.APIN
+  của Bảo tàng Anh (`MulApin-BritishMuseum.jpg`): trang Commons không có bằng chứng cho giấy phép CC BY-SA. Ảnh
+  O 176 ghi cả PD lẫn CC BY-SA 4.0, nên ghi công theo CC BY-SA 4.0.
+- **Cây cảnh và màu lá** (AI soạn nháp): 30 cây (`packages/bio/src/plants.ts`), năm cơ chế và 3 câu hỏi
   (`plants.leaf` trong messages). Cần kiểm: lưỡi hổ 'Laurentii' giâm lá mất viền vàng (thể khảm); sen đá lau phấn
   thì không mọc lại; quyển bá lam do lớp mỏng trong thành tế bào (chưa có nguồn gốc nghiên cứu, mới có Wikipedia);
   nhu cầu chăm sóc từng cây. Mô hình màu (`pigments.ts`): độ rộng đỉnh, lượng sắc tố từng cây là ước lượng để màu
   giống thật, không phải số đo.
+- **Ảnh cây cảnh** (`packages/photos/data/plants.json`): chỉ dùng ảnh chụp thật; bỏ ảnh nghi do AI tạo (ví dụ
+  `Echeveria chihuahuaensis rosette.png`) và ảnh chỉ có GFDL. Loài lấy theo trang gốc của ảnh (thu hải đường công: theo người đăng), chưa có người
+  chuyên môn kiểm. Ảnh quyển bá lam ngả xanh lam cả khung hình, một phần có thể do cân bằng trắng.
+- **Ảnh tế bào, hạt, hợp chất** (`packages/photos/data/{cells,particles,compounds}.json`): chưa có ảnh đạt yêu cầu
+  cho tế bào tua, tương bào và tế bào nhớ. Không dùng hình vẽ (như NIH BioArt) hay ảnh mô không chỉ rõ được tế bào;
+  bỏ `Blood-monocyte.jpg` vì nhân trông chia thuỳ. Ảnh T hỗ trợ: nguồn không ghi rõ loại tế bào T (có ghi chú). Ảnh
+  hạt là vết hạt, máy gia tốc hoặc máy dò, không phải ảnh chụp chính hạt. Ảnh hợp chất có thể là dạng ngậm nước hoặc khoáng vật, có
+  ghi chú dưới ảnh. Cần người chuyên môn kiểm.
+- **Chăm cây** (AI soạn nháp): đất, nhiệt độ tối thiểu và cách tưới của 30 cây là mức chung, chưa đối chiếu từng
+  cây. Cơ chế mảng bạc: có nghiên cứu ở thu hải đường; mới thấy nguồn trích dẫn nghiên cứu về một loài vạn niên
+  thanh khác; chưa có nguồn cho trường sinh dưa hấu. Màu đỏ của cây không khí, nha đam, ngọc bích và lan gấm trong
+  máy quang phổ là mô phỏng. Năm cây đồng tiền Trung Hoa tới Na Uy khác nhau giữa các nguồn nên chỉ ghi "thập niên
+  1940". Bác sĩ cây (`plant-doctor.ts`): điểm là ước lượng dựa trên hướng dẫn của University of Maryland và Iowa
+  State Extension, không phải xác suất. Ba câu có bài nghiên cứu hoặc tài liệu đại học riêng (không khí, giọt nước, sỏi); cây rũ dùng hướng dẫn
+  của Maryland; sáu câu còn lại mới có Wikipedia.
+- **Lượng tử và dựng hadron** (`physics.quantum`, `physics.builder`, AI soạn nháp): hằng số đã tính lại từ CODATA; lời
+  giải thích cần người chuyên môn duyệt, nhất là phần ghi lại đường đi ở thí nghiệm hai khe và nguồn gốc khối lượng proton.
+- **Đi tìm Higgs**: khối lượng của 278 sự kiện đã được tính lại từ bốn lepton và khớp dữ liệu gốc (lệch dưới 0,01 GeV).
+  CMS chọn bộ này cho giáo dục, nên không dùng để kết luận khám phá. Quiz, bài học và mốc vật lý (AI soạn nháp) chủ
+  yếu dựa vào Wikipedia, cần duyệt.
+- **Bài học mở rộng** (`immune-response`, `immune-memory`, `plant-light-water`) và **quiz cây** (AI soạn nháp):
+  chủ yếu dựa vào Wikipedia, cần người chuyên môn duyệt, nhất là phần vaccine.
+- **Bình cây** (`packages/bio/src/terrarium.ts`, AI soạn nháp): tốc độ đất thải CO₂, trao đổi khí, bay hơi, chảy
+  giọt và nóng lên là ước lượng, chưa đối chiếu với số đo. Phần lịch sử thùng Ward chưa đối chiếu với nguồn ngoài Wikipedia.
+- **Quang hợp** (`packages/bio/src/photosynthesis.ts`, chuỗi `plants.photo`; AI soạn nháp): đã kiểm DOI và tên ba bài
+  báo, chưa đối chiếu hằng số với toàn văn. Hiệu quả từng màu sáng, năng lực lá ưa sáng/ưa bóng và độ giảm khi nóng
+  là giá trị làm tròn hoặc điển hình. Cần kiểm bốn thẻ "Ít người để ý" (mới có nguồn chung là Wikipedia).
 - **Bảng tính tan** (`apps/web/src/lib/solubility.ts`) là bản nháp, chưa đối chiếu từng ô với SGK. Ô đáng nghi:
   Fe₂(SiO₃)₃, Al₂(SiO₃)₃ (đang "không tan", SGK có thể ghi "không tồn tại"), BaS, ZnS. Đã sửa HgSO₄ và CaS thành
   "bị nước phân huỷ".

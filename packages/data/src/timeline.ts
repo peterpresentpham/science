@@ -17,6 +17,9 @@ export const TimelineEvent = z.object({
     'industry',
     'naming',
     'immunology',
+    'astronomy',
+    'botany',
+    'modern-physics',
   ]),
   /** Trang trong site nói về mốc này (đường dẫn không có mã ngôn ngữ) */
   page: z

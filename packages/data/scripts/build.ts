@@ -37,6 +37,7 @@ import { Compound } from '../src/compound.ts';
 import { Deck } from '../src/flashcard.ts';
 import { GalleryManifest, galleryPageUrl } from '../src/gallery.ts';
 import { History } from '../src/history.ts';
+import { Domain } from '../src/learning.ts';
 import { type LensId, normalizeSearch } from '../src/lenses.ts';
 import { Lesson } from '../src/lesson.ts';
 import { PHOTO_LICENSES, PhotoManifest } from '../src/photo.ts';
@@ -83,7 +84,10 @@ const histories = new Map(
 );
 const lessons = (await loadCurated('lessons', Lesson))
   .map((l) => l.data)
-  .sort((a, b) => a.order - b.order);
+  .sort(
+    (a, b) =>
+      Domain.options.indexOf(a.domain) - Domain.options.indexOf(b.domain) || a.order - b.order
+  );
 const quizzes = (await loadCurated('quiz', Quiz)).map((q) => q.data);
 const decks = (await loadCurated('flashcards', Deck)).map((d) => d.data);
 const reactions = REACTIONS.map((r) => Reaction.parse(r));

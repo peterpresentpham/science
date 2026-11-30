@@ -1,6 +1,6 @@
 # Kiến trúc
 
-Site "Khoa học" giải thích khoa học tự nhiên theo **mảng** (domain): hiện có Hoá học, Vật lý và Sinh học. Site **tĩnh 100%**
+Site "Khoa học" giải thích khoa học tự nhiên theo **mảng** (domain): hiện có Hoá học, Vật lý, Sinh học và Thiên văn. Site **tĩnh 100%**
 (Next.js `output: 'export'`): không backend, không tài khoản, không bí mật phía server. Hai ngôn ngữ `vi`, `en`.
 
 ## Package
@@ -8,9 +8,10 @@ Site "Khoa học" giải thích khoa học tự nhiên theo **mảng** (domain):
 | Package            | Tên                | Nội dung                                                                                 |
 | ------------------ | ------------------ | ---------------------------------------------------------------------------------------- |
 | `packages/chem`    | `@science/chem`    | logic hoá học thuần TS: cấu hình electron, công thức, cân bằng, oxi hoá–khử, tinh thể, VSEPR, hạt nhân, so sánh dễ hình dung |
-| `packages/physics` | `@science/physics` | dữ liệu và logic vật lý: 17 hạt Mô hình Chuẩn, 8 hadron, bốn lực, đơn vị eV             |
-| `packages/bio`     | `@science/bio`     | dữ liệu và logic sinh học: 13 tế bào miễn dịch, mốc và đường cong (minh hoạ định tính) của đáp ứng miễn dịch, cây biệt hoá (`lineage.ts`), kháng thể và mầm bệnh lần 1/lần 2 (`memory.ts`), vùng của IgG, năm lớp kháng thể, chọn lọc dòng, V(D)J (`antibody.ts`), mô phỏng SIR trộn đều (`herd.ts`), nhóm máu ABO/Rh (`blood.ts`), bảng nhắm vào gì × mạnh cỡ nào, bốn nhóm bệnh và đường CD4 khi nhiễm HIV (`disorders.ts`), 12 câu hiểu lầm hay sự thật (`myths.ts`), vị trí cơ quan miễn dịch (`organs.ts`); cấu trúc PDB rút gọn trong `structures/` (`pnpm --filter @science/bio structures` để tải lại, cần mạng; `sync-data` chép sang `public/data/structures`); sắc tố lá → phổ → màu (`pigments.ts`), 12 cây mẫu (`plants.ts`) |
-| `packages/astro`   | `@science/astro`   | dữ liệu và logic thiên văn: vị trí Mặt Trời, Mặt Trăng (Meeus), hành tinh (phần tử JPL 1800–2050), tuế sai và độ nghiêng trục (Laskar 1986), cung nhiệt đới / theo sao / chòm IAU (`zodiac.ts`), lực hút và lực thuỷ triều lên em bé (`gravity.ts`), mùa theo bán cầu (`seasons.ts`), phân phối nhị thức cho đoán mò (`chance.ts`); bản đồ sao quanh hoàng đạo và cực Bắc hoàng đạo trong `data/sky.json` (sao Hipparcos tới cấp 5,5, đường nối, ranh giới IAU, điểm hoàng đạo cắt ranh giới; `pnpm --filter @science/astro sky` để tải lại từ d3-celestial, cần mạng) |
+| `packages/physics` | `@science/physics` | dữ liệu và logic vật lý: 17 hạt Mô hình Chuẩn, 8 hadron, bốn lực, đơn vị eV; hai khe, hạt trong hộp, xuyên hầm (`quantum.ts`), ghép quark (`build-hadron.ts`), sự kiện bốn lepton của CMS (`higgs.ts`, dữ liệu ở `data/`; `pnpm --filter @science/physics cms` để tải lại, cần mạng)             |
+| `packages/bio`     | `@science/bio`     | dữ liệu và logic sinh học: 13 tế bào miễn dịch, mốc và đường cong (minh hoạ định tính) của đáp ứng miễn dịch, cây biệt hoá (`lineage.ts`), kháng thể và mầm bệnh lần 1/lần 2 (`memory.ts`), vùng của IgG, năm lớp kháng thể, chọn lọc dòng, V(D)J (`antibody.ts`), mô phỏng SIR trộn đều (`herd.ts`), nhóm máu ABO/Rh (`blood.ts`), bảng nhắm vào gì × mạnh cỡ nào, bốn nhóm bệnh và đường CD4 khi nhiễm HIV (`disorders.ts`), 12 câu hiểu lầm hay sự thật (`myths.ts`), vị trí cơ quan miễn dịch (`organs.ts`); cấu trúc PDB rút gọn trong `structures/` (`pnpm --filter @science/bio structures` để tải lại, cần mạng; `sync-data` chép sang `public/data/structures`); sắc tố lá → phổ → màu (`pigments.ts`), mô hình quang hợp lá C3 (`photosynthesis.ts`), 30 cây mẫu (`plants.ts`), cộng điểm nguyên nhân bệnh cây và câu hiểu lầm (`plant-doctor.ts`), mô phỏng bình cây và kiểm cây trồng chung (`terrarium.ts`) |
+| `packages/astro`   | `@science/astro`   | dữ liệu và logic thiên văn: vị trí Mặt Trời, Mặt Trăng (Meeus), hành tinh (phần tử JPL 1800–2050), tuế sai và độ nghiêng trục (Laskar 1986), cung nhiệt đới / theo sao / chòm IAU (`zodiac.ts`), lực hút và lực thuỷ triều lên em bé (`gravity.ts`), mùa theo bán cầu (`seasons.ts`), phân phối nhị thức cho đoán mò (`chance.ts`), tên gốc và ngày của 12 cung (`signs.ts`); bản đồ sao quanh hoàng đạo và cực Bắc hoàng đạo trong `data/sky.json` (sao Hipparcos tới cấp 5,5, đường nối, ranh giới IAU, điểm hoàng đạo cắt ranh giới; `pnpm --filter @science/astro sky` để tải lại từ d3-celestial, cần mạng) |
+| `packages/photos`  | `@science/photos`  | ảnh thật của mọi mảng trừ ảnh nguyên tố: hiện vật, 12 cung, cây cảnh, tế bào, hạt, hợp chất; danh sách kèm tác giả và giấy phép, ảnh WebP, script tải |
 | `packages/data`    | `@science/data`    | pipeline dữ liệu hoá học, ảnh, học liệu                                                  |
 | `apps/web`         | `@science/web`     | giao diện Next.js 16, next-intl, Tailwind v4                                             |
 
@@ -29,6 +30,9 @@ cho giao diện.
 /vi/physics/                  tổng quan vật lý
 /vi/physics/particles/        bảng Mô hình Chuẩn + thang khối lượng
 /vi/physics/particle/top/     trang từng hạt (17)
+/vi/physics/quantum/          khe Young từng hạt, hạt trong hộp, xuyên hầm
+/vi/physics/hadrons/?quarks=  dựng hadron từ quark
+/vi/physics/higgs/            sự kiện bốn lepton của CMS
 /vi/biology/                  tổng quan sinh học
 /vi/biology/immunity/?organ=   hành trình một vết xước, hai lớp phòng thủ, bản đồ cơ quan, lối vào các trang con
 /vi/biology/immunity/cells/?cell=<slug>   cây biệt hoá, thẻ 13 tế bào (#cell-<slug>)
@@ -38,17 +42,25 @@ cho giao diện.
 /vi/biology/immunity/blood-types/?donor=&recipient=   nhóm máu (id: Opos, ABneg…)
 /vi/biology/immunity/disorders/?target=&level=&art=   khi hệ miễn dịch trục trặc
 /vi/biology/immunity/myths/   hiểu lầm hay sự thật
-/vi/biology/plants/           chủ đề Cây: phần A (sinh học của cây), phần B (12 cây mẫu, #plant-<slug>)
+/vi/biology/plants/?light=&dryness=&terrarium=   chủ đề Cây: phần A (sinh học của cây), phần B (30 cây mẫu, #plant-<slug>)
 /vi/biology/plants/leaf-colors/?plant=<slug>   máy quang phổ lá, năm cơ chế tạo màu
+/vi/biology/plants/photosynthesis/   mô hình quang hợp
+/vi/biology/plants/care/?clues=   bác sĩ cây, hiểu lầm
+/vi/biology/plants/terrarium/?jar=&plants=   bình cây
 /vi/astronomy/                tổng quan thiên văn
 /vi/astronomy/zodiac/?d=mm-dd   12 cung hoàng đạo: bầu trời theo ngày, vì sao là 12
 /vi/astronomy/zodiac/sky-today/?year=&date=yyyy-mm-dd   tuế sai, tra ngày sinh, số ngày ở mỗi chòm
+/vi/astronomy/zodiac/history/   lịch sử qua ảnh hiện vật, 12 thẻ cung, biến thể
 /vi/astronomy/zodiac/astrology-tests/   chiêm tinh dưới góc nhìn khoa học
 /vi/learn, lessons, timeline, credits, privacy, offline     dùng chung
 ```
 
 Link nội bộ dùng `Link` của `@/i18n/navigation`, đường dẫn không kèm locale. Site chưa deploy nên đổi URL chưa cần
 chuyển hướng; sau khi deploy, đổi URL phải kèm trang chuyển hướng (export tĩnh không có redirect phía server).
+
+**Chuyển trang:** `Link` này gắn kiểu `page` cho lần điều hướng; `<ViewTransition>` ở layout gốc chỉ làm mờ dần với
+kiểu đó, nên panel nguyên tố (tự gọi `startViewTransition`) và ô tìm kiếm không bị ảnh hưởng. Điều hướng bằng
+`router.push` hoặc nút quay lại không có hiệu ứng này. Hiệu ứng tắt khi bật `prefers-reduced-motion`.
 
 ## Dữ liệu
 
@@ -58,7 +70,7 @@ raw + curated/ + stories/ ──data:build (Zod)──▶ packages/data/dist/ �
 ```
 
 - `pnpm data:fetch` cần mạng, chỉ chạy khi muốn cập nhật nguồn; build thường không cần mạng.
-- `curated/`: dữ liệu tự biên soạn (hợp chất, tinh thể, ngọn lửa, lăng kính, phản ứng lab, học liệu, lịch sử). Mốc dòng thời gian và chủ đề quiz có trường `domain` (`chemistry` mặc định, `biology`); mốc có thể có `page` để tiêu đề dẫn tới trang trong site.
+- `curated/`: dữ liệu tự biên soạn (hợp chất, tinh thể, ngọn lửa, lăng kính, phản ứng lab, học liệu, lịch sử). Mốc dòng thời gian và chủ đề quiz có trường `domain` (`chemistry` mặc định, `physics`, `biology`, `astronomy`); mốc có thể có `page` để tiêu đề dẫn tới trang trong site.
   `stories/`: câu chuyện 118 nguyên tố. Sai schema thì build dừng và chỉ rõ chỗ sai. Các script `check-*.ts`
   kiểm tra thêm (phản ứng cân bằng, cid tồn tại, ảnh thư viện…).
 - Dữ liệu **lite** (cho bảng, nhúng vào HTML) và **full** (từng nguyên tố, tải khi mở).
@@ -68,6 +80,15 @@ raw + curated/ + stories/ ──data:build (Zod)──▶ packages/data/dist/ �
 ## Quy ước code
 
 - Component server là mặc định; `"use client"` chỉ ở component lá cần tương tác.
+- **Ảnh thật (`@science/photos`):** mỗi bộ là một file `packages/photos/data/<bộ>.json` (id, nguồn, tác giả, giấy
+  phép, ghi chú). `pnpm --filter @science/photos images` (cần mạng; `--force` để tải lại) đối chiếu giấy phép với
+  Commons hoặc iNaturalist rồi mới tải, nén WebP 480/1200 px vào `images/<bộ>/` (có commit), ghi kích thước vào
+  `data/sizes.json`. `sync-data` kiểm đủ ảnh rồi chép sang `public/images/photos` (không commit). `getPhoto` báo lỗi
+  khi thiếu ảnh, `findPhoto` dùng cho ảnh không bắt buộc. Hiển thị bằng `components/ui/Photo.tsx`, chỉ gọi ở server
+  component để danh sách ghi công không vào JS (component client nhận ảnh dựng sẵn qua prop).
+- **Bài học** (`packages/data/src/lesson.ts`): bài Hoá học bắt buộc có lớp và SGK; bài của mảng khác có `domain`,
+  `order` tính riêng trong mảng, và khối `explore` dẫn tới trang mô phỏng. Thêm bài thì thêm id vào `expected`
+  trong `scripts/check-lessons.ts`.
 - `three`, `3dmol`, `@rdkit/rdkit` không import ở cấp module; luôn `dynamic` hoặc `await import`, tải khi cần.
   RDKit (WASM ≈ 7 MB) chép vào `public/rdkit`, không commit, nạp bằng thẻ script ở trang builder.
 - Dữ liệu từ bên ngoài đi qua Zod. `@science/chem` trả `Result<T, E>` thay vì throw.
@@ -88,7 +109,8 @@ raw + curated/ + stories/ ──data:build (Zod)──▶ packages/data/dist/ �
    đường dẫn.
 4. `messages/{vi,en}.json`: `domains.<id>.{name,eyebrow,blurb}`, `nav.*`, `meta.<id>`. Chuỗi riêng của mảng để
    trong namespace của mảng, thêm namespace đó vào `DOMAIN_OWNED` (`src/i18n/client-messages.ts`) và tạo
-   `app/[locale]/<id>/layout.tsx` gọi `clientMessages('<id>')`: layout gốc không gửi chuỗi của mảng xuống client,
+   `app/[locale]/<id>/layout.tsx` (hoặc layout của từng nhánh, như `biology/immunity`, `biology/plants`) bọc nội dung
+   bằng `<MoreMessages messages={await messagesAt('<id>')}>`: layout gốc không gửi chuỗi của mảng xuống client,
    nên trang của mảng khác nhẹ hơn. Chuỗi mà ⌘K cần thì thêm vào `PALETTE_KEYS`.
 5. `components/home/DomainCards.tsx`: hình minh hoạ (`ART`).
 6. SEO: trang tĩnh vào `STATIC_PATHS` (`lib/seo.ts`), trang động vào `app/sitemap.ts`; metadata qua

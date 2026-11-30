@@ -70,6 +70,24 @@ export default function CommandPalette({
         subtitle: t('domains.physics.name'),
       },
       {
+        id: 'p:quantum',
+        href: `/${locale}/physics/quantum/`,
+        title: t('physics.quantum.title'),
+        subtitle: t('domains.physics.name'),
+      },
+      {
+        id: 'p:hadrons',
+        href: `/${locale}/physics/hadrons/`,
+        title: t('physics.builder.title'),
+        subtitle: t('domains.physics.name'),
+      },
+      {
+        id: 'p:higgs',
+        href: `/${locale}/physics/higgs/`,
+        title: t('physics.higgsHunt.title'),
+        subtitle: t('domains.physics.name'),
+      },
+      {
         id: 'p:biology',
         href: `/${locale}/biology/`,
         title: t('biology.hub.title'),
@@ -118,6 +136,12 @@ export default function CommandPalette({
         subtitle: t('astronomy.hub.title'),
       },
       {
+        id: 'p:zodiac-history',
+        href: `/${locale}/astronomy/zodiac/history/`,
+        title: t('astronomy.history.title'),
+        subtitle: t('astronomy.hub.title'),
+      },
+      {
         id: 'p:zodiac-sky',
         href: `/${locale}/astronomy/zodiac/sky-today/`,
         title: t('astronomy.sky.title'),
@@ -157,6 +181,24 @@ export default function CommandPalette({
         id: 'p:leaf-colors',
         href: `/${locale}/biology/plants/leaf-colors/`,
         title: t('plants.leaf.title'),
+        subtitle: t('nav.plants'),
+      },
+      {
+        id: 'p:photosynthesis',
+        href: `/${locale}/biology/plants/photosynthesis/`,
+        title: t('plants.photo.title'),
+        subtitle: t('nav.plants'),
+      },
+      {
+        id: 'p:plant-care',
+        href: `/${locale}/biology/plants/care/`,
+        title: t('plants.care.title'),
+        subtitle: t('nav.plants'),
+      },
+      {
+        id: 'p:terrarium',
+        href: `/${locale}/biology/plants/terrarium/`,
+        title: t('plants.jar.title'),
         subtitle: t('nav.plants'),
       },
       {

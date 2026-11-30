@@ -1,7 +1,6 @@
-import type { AbstractIntlMessages } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 
-type Messages = Record<string, AbstractIntlMessages>;
+import { merge, type Messages } from './merge-messages';
 
 /** Không gửi xuống client ở layout gốc: trang tự cấp (learn, lab…) hoặc layout của mảng cấp (physics…) */
 const PAGE_OWNED = ['meta', 'learn', 'offline', 'timeline', 'lab'] as const;
@@ -11,6 +10,9 @@ const DOMAIN_OWNED = ['physics', 'biology', 'plants', 'astronomy'] as const;
 const PALETTE_KEYS = [
   'physics.hub.title',
   'physics.sm.title',
+  'physics.quantum.title',
+  'physics.builder.title',
+  'physics.higgsHunt.title',
   'physics.sm.kind',
   'biology.hub.title',
   'biology.immunity.title',
@@ -24,8 +26,12 @@ const PALETTE_KEYS = [
   'biology.branch',
   'plants.hub.title',
   'plants.leaf.title',
+  'plants.photo.title',
+  'plants.care.title',
+  'plants.jar.title',
   'astronomy.hub.title',
   'astronomy.zodiac.title',
+  'astronomy.history.title',
   'astronomy.sky.title',
   'astronomy.tests.title',
 ];
@@ -44,28 +50,18 @@ function pick(all: Messages, paths: readonly string[]): Messages {
   return out;
 }
 
-function merge(a: Messages, b: Messages): Messages {
-  const out: Messages = { ...a };
-  for (const [k, v] of Object.entries(b)) {
-    const prev = out[k];
-    out[k] =
-      prev && typeof prev === 'object' && typeof v === 'object'
-        ? (merge(prev as Messages, v as Messages) as AbstractIntlMessages)
-        : v;
-  }
-  return out;
-}
-
 /**
- * Chuỗi dịch gửi xuống client. Mặc định chỉ phần dùng chung; truyền tên mảng để thêm chuỗi của mảng
- * đó (layout của mảng gọi). NextIntlClientProvider lồng nhau không gộp, nên layout mảng phải gửi cả
- * phần chung.
+ * Chuỗi dùng chung cho layout gốc. Chuỗi riêng của mảng do layout của mảng thêm vào bằng
+ * `messagesAt()` và <MoreMessages>.
  */
-export async function clientMessages(
-  ...domains: (typeof DOMAIN_OWNED)[number][]
-): Promise<Messages> {
+export async function clientMessages(): Promise<Messages> {
   const all = (await getMessages()) as Messages;
   const skip = new Set<string>([...PAGE_OWNED, ...DOMAIN_OWNED]);
   const shared = Object.fromEntries(Object.entries(all).filter(([k]) => !skip.has(k)));
-  return merge(merge(shared, pick(all, PALETTE_KEYS)), pick(all, domains));
+  return merge(shared, pick(all, PALETTE_KEYS));
+}
+
+/** Chỉ lấy các nhánh chuỗi dịch được nêu, ví dụ `messagesAt('plants', 'biology.myths')`. */
+export async function messagesAt(...paths: string[]): Promise<Messages> {
+  return pick((await getMessages()) as Messages, paths);
 }

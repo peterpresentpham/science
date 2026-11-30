@@ -24,6 +24,7 @@ const config: NextConfig = {
     '@science/bio',
     '@science/chem',
     '@science/data',
+    '@science/photos',
     '@science/physics',
   ],
   reactStrictMode: true,

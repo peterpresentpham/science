@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-import { ElementSymbol, LearningId, learningText as text } from './learning.ts';
+import { Domain, ElementSymbol, LearningId, learningText as text } from './learning.ts';
 
 export const WIDGETS = [
   'atom-model',
@@ -63,20 +63,36 @@ export const Block = z.union([
   z.object({ type: z.literal('text'), md: text(1500), source: z.url() }),
   Widget.and(z.object({ type: z.literal('widget') })),
   z.object({ type: z.literal('quiz'), ids: z.array(LearningId).min(1).max(5) }),
+  /** Dẫn sang mô phỏng trên một trang của site (đường dẫn không có mã ngôn ngữ) */
+  z.object({
+    type: z.literal('explore'),
+    page: z.string().regex(/^(\/[a-z0-9-]+)+$/),
+    title: text(80),
+    md: text(400),
+  }),
   z.object({ type: z.literal('tip'), md: text(400), source: z.url() }),
 ]);
-export const Lesson = z.object({
+const lessonBase = {
   id: LearningId,
-  grade: z.literal(10),
+  /** Thứ tự trong mảng */
   order: z.number().int().positive(),
-  textbook: text(200),
-  textbookSource: z.url(),
-  textbookLessons: z.array(text(160)).min(1).max(8),
   title: text(80),
   goals: z.array(text(160)).min(2).max(5),
   readingMinutes: z.number().int().min(5).max(10),
   blocks: z.array(Block).min(6),
   sources: z.array(z.url()).min(1),
-});
+};
+/** Bài Hoá học bám SGK; bài của mảng khác là nội dung mở rộng, không gắn lớp hay SGK. */
+export const Lesson = z.union([
+  z.strictObject({
+    ...lessonBase,
+    domain: z.literal('chemistry').default('chemistry'),
+    grade: z.literal(10),
+    textbook: text(200),
+    textbookSource: z.url(),
+    textbookLessons: z.array(text(160)).min(1).max(8),
+  }),
+  z.strictObject({ ...lessonBase, domain: Domain.exclude(['chemistry']) }),
+]);
 export type Lesson = z.infer<typeof Lesson>;
 export const defineLesson = (lesson: z.input<typeof Lesson>) => lesson;

@@ -5,14 +5,19 @@ import { Lesson } from '../src/lesson.ts';
 import { Quiz } from '../src/quiz.ts';
 import { curatedCompoundIndex, ensure, loadCurated, unique } from './learning-utils.ts';
 
-const expected = [
-  'atomic-structure',
-  'periodic-trends',
-  'chemical-bonding',
-  'redox-reactions',
-  'chemical-energy',
-  'reaction-rate',
-];
+/** Thứ tự bài trong từng mảng */
+const expected: Partial<Record<Lesson['domain'], string[]>> = {
+  chemistry: [
+    'atomic-structure',
+    'periodic-trends',
+    'chemical-bonding',
+    'redox-reactions',
+    'chemical-energy',
+    'reaction-rate',
+  ],
+  physics: ['quantum-and-particles'],
+  biology: ['immune-response', 'immune-memory', 'plant-light-water'],
+};
 const lessons = await loadCurated('lessons', Lesson);
 const quizzes = await loadCurated('quiz', Quiz);
 const questions = new Map(
@@ -24,26 +29,32 @@ unique(
   'ID bài đọc'
 );
 unique(
-  lessons.map(({ data }) => String(data.order)),
+  lessons.map(({ data }) => `${data.domain} ${data.order}`),
   'Thứ tự bài đọc'
 );
-ensure(lessons.length === expected.length, 'Cần đúng sáu bài lớp 10');
+ensure(lessons.length === Object.values(expected).flat().length, 'Số bài khác danh sách expected');
 let widgetCount = 0;
 let referenceCount = 0;
 for (const { file, data: lesson } of lessons) {
   ensure(file === `${lesson.id}.ts`, `${file}: tên file không khớp ID`);
-  ensure(expected[lesson.order - 1] === lesson.id, `${lesson.id}: sai thứ tự chương`);
+  ensure(
+    expected[lesson.domain]?.[lesson.order - 1] === lesson.id,
+    `${lesson.id}: sai thứ tự trong mảng`
+  );
   const sources = new Set(lesson.sources);
-  ensure(sources.has(lesson.textbookSource), `${lesson.id}: thiếu nguồn SGK trong sources`);
+  if (lesson.domain === 'chemistry')
+    ensure(sources.has(lesson.textbookSource), `${lesson.id}: thiếu nguồn SGK trong sources`);
   const textBlocks = lesson.blocks.filter((block) => block.type === 'text');
   // Đây là hàng rào tránh bài chỉ có dàn ý; thời gian thực còn phụ thuộc người đọc và widget.
   const vi = textBlocks.reduce((n, b) => n + b.md.vi.trim().split(/\s+/).length, 0);
   const en = textBlocks.reduce((n, b) => n + b.md.en.trim().split(/\s+/).length, 0);
-  ensure(vi >= 1100 && en >= 900, `${lesson.id}: phần đọc quá ngắn (${vi} vi / ${en} en)`);
+  // Bài ngoài Hoá học ngắn hơn vì phần khám phá nằm ở trang mô phỏng
+  const [minVi, minEn] = lesson.domain === 'chemistry' ? [1100, 900] : [450, 350];
+  ensure(vi >= minVi && en >= minEn, `${lesson.id}: phần đọc quá ngắn (${vi} vi / ${en} en)`);
   ensure(vi <= 2500 && en <= 1800, `${lesson.id}: phần đọc vượt phạm vi bài ngắn`);
   ensure(
-    lesson.blocks.some((b) => b.type === 'widget'),
-    `${lesson.id}: thiếu widget`
+    lesson.blocks.some((b) => b.type === (lesson.domain === 'chemistry' ? 'widget' : 'explore')),
+    `${lesson.id}: thiếu phần tương tác`
   );
   ensure(
     lesson.blocks.some((b) => b.type === 'quiz'),
@@ -55,11 +66,13 @@ for (const { file, data: lesson } of lessons) {
       for (const id of block.ids) {
         const question = questions.get(id);
         ensure(question, `${lesson.id}: câu hỏi ${id} không tồn tại`);
-        ensure(question.grade === lesson.grade, `${lesson.id}: câu ${id} không cùng lớp`);
+        if (lesson.domain === 'chemistry')
+          ensure(question.grade === lesson.grade, `${lesson.id}: câu ${id} không cùng lớp`);
         referenceCount++;
       }
       continue;
     }
+    if (block.type === 'explore') continue;
     ensure(sources.has(block.source), `${lesson.id}: nguồn block chưa có trong sources`);
     if (block.type !== 'widget') continue;
     widgetCount++;

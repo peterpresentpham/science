@@ -57,7 +57,7 @@ test.describe('M9: thư viện ảnh, lịch sử, bài học, quiz chủ đề,
 
   test('lessons list, interactive balance widget and practice quiz', async ({ page }) => {
     await page.goto('/vi/lessons/');
-    await expect(page.getByRole('listitem').filter({ hasText: 'phút đọc' })).toHaveCount(6);
+    await expect(page.getByRole('listitem').filter({ hasText: 'phút đọc' })).toHaveCount(10);
 
     await page.goto('/vi/lessons/redox-reactions/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('electron');

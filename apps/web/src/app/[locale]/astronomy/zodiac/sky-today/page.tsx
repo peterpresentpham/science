@@ -19,8 +19,8 @@ const SOURCES = [
   { title: 'Wikipedia: Ophiuchus', href: 'https://en.wikipedia.org/wiki/Ophiuchus' },
   { title: 'Wikipedia: Ayanamsa', href: 'https://en.wikipedia.org/wiki/Ayanamsa' },
   {
-    title: 'NASA Space Place: Constellations and the zodiac',
-    href: 'https://spaceplace.nasa.gov/starfinder2/en/',
+    title: 'NASA Space Place: What Are Constellations?',
+    href: 'https://spaceplace.nasa.gov/constellations/en/',
   },
   {
     title:

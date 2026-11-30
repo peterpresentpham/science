@@ -22,6 +22,7 @@
     "@science/chem": "workspace:*",
     "@science/data": "workspace:*",
     "@science/astro": "workspace:*",
+    "@science/photos": "workspace:*",
     "@science/physics": "workspace:*",
     "@dnd-kit/core": "^6.3.1",
     "@radix-ui/react-dialog": "^1.3.1",

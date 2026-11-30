@@ -1,5 +1,6 @@
 import { ExternalLink } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
+import type { ReactNode } from 'react';
 
 import { type Branch, branchColor, cellAnchor, cellsByBranch, type ImmuneCell } from '@/lib/bio';
 import { formatNumber } from '@/lib/format';
@@ -10,11 +11,14 @@ export function CellCard({
   cell,
   locale,
   as: Tag = 'li',
+  media,
 }: {
   cell: ImmuneCell;
   locale: 'vi' | 'en';
   /** `div` khi hiện trong khung chi tiết (không gắn id neo, tránh trùng với thẻ trong lưới) */
   as?: 'li' | 'div';
+  /** Ảnh hiển vi thật, dựng sẵn ở server; vài tế bào chưa có */
+  media?: ReactNode;
 }) {
   const t = useTranslations('biology');
   const color = branchColor(cell.branch);
@@ -35,6 +39,7 @@ export function CellCard({
           <p className="hud-label text-muted">{t(`lineage.${cell.lineage}`)}</p>
         </div>
       </div>
+      {media}
       <p>{cell.role[locale]}</p>
       <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
         <dt className="text-muted">{t('cell.where')}</dt>

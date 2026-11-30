@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ThemeProvider } from 'next-themes';
+import { ViewTransition } from 'react';
 
 import { DomainScope } from '@/components/layout/DomainScope';
 import { ServiceWorker } from '@/components/layout/ServiceWorker';
@@ -93,7 +94,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
             <ServiceWorker />
             <DomainScope>
               <SiteHeader locale={locale} />
-              <main className="mx-auto max-w-[92rem] px-4 py-6">{children}</main>
+              <ViewTransition default="none" update={{ page: 'page-fade', default: 'none' }}>
+                <main className="mx-auto max-w-[92rem] px-4 py-6">{children}</main>
+              </ViewTransition>
               <footer className="mx-auto flex max-w-[92rem] flex-wrap justify-between gap-2 px-4 py-8 font-mono text-[0.7rem] text-muted">
                 <span>{t('data')}</span>
                 <span className="flex gap-4">

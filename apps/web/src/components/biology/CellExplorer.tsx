@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { useMemo, useState } from 'react';
+import { type ReactNode, useMemo, useState } from 'react';
 
 import {
   type Branch,
@@ -278,7 +278,7 @@ function Chips<T extends string>({
  * Bảng tế bào: cây biệt hoá (bấm một nút để xem đường đi từ tế bào gốc và chi tiết) và lưới thẻ có
  * bộ lọc. Nút đang chọn nằm trên URL (?cell=).
  */
-export function CellExplorer() {
+export function CellExplorer({ photos }: { photos: Readonly<Record<string, ReactNode>> }) {
   const t = useTranslations('biology');
   const locale = useLocale() as 'vi' | 'en';
   const [param] = useUrlParam('cell');
@@ -329,7 +329,13 @@ export function CellExplorer() {
             ))}
           </ol>
           {cell ? (
-            <CellCard key={cell.slug} cell={cell} locale={locale} as="div" />
+            <CellCard
+              key={cell.slug}
+              cell={cell}
+              locale={locale}
+              as="div"
+              media={photos[cell.slug]}
+            />
           ) : (
             <StemPanel id={selected} />
           )}
@@ -378,7 +384,7 @@ export function CellExplorer() {
         </p>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {cells.map((c) => (
-            <CellCard key={c.slug} cell={c} locale={locale} />
+            <CellCard key={c.slug} cell={c} locale={locale} media={photos[c.slug]} />
           ))}
         </ul>
       </section>

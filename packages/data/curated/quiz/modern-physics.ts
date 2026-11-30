@@ -1,0 +1,453 @@
+import { defineQuiz } from '../../src/quiz.ts';
+
+/**
+ * Vật lý lượng tử và vật lý hạt; khớp nội dung các trang /physics. Phần lớn là nội dung mở rộng; `grade` là
+ * trường bắt buộc nên xếp tạm lớp 12.
+ */
+export default defineQuiz({
+  id: 'modern-physics',
+  domain: 'physics',
+  title: { vi: 'Lượng tử và hạt cơ bản', en: 'Quantum and particle physics' },
+  questions: [
+    {
+      id: 'modern-physics-001',
+      grade: 12,
+      difficulty: 1,
+      q: {
+        vi: 'Proton gồm những quark hoá trị nào?',
+        en: 'Which valence quarks make up a proton?',
+      },
+      explain: {
+        vi: 'Hai quark up và một quark down có tổng điện tích +2/3 + 2/3 − 1/3 = +1.',
+        en: 'Two up quarks and one down quark give a total charge of +2/3 + 2/3 − 1/3 = +1.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Quark_model',
+      type: 'single',
+      options: [
+        { vi: 'uud', en: 'uud' },
+        { vi: 'udd', en: 'udd' },
+        { vi: 'uuu', en: 'uuu' },
+        { vi: 'sss', en: 'sss' },
+      ],
+      answer: 0,
+    },
+    {
+      id: 'modern-physics-002',
+      grade: 12,
+      difficulty: 1,
+      q: {
+        vi: 'Neutron gồm những quark hoá trị nào?',
+        en: 'Which valence quarks make up a neutron?',
+      },
+      explain: {
+        vi: 'Một quark up và hai quark down có tổng điện tích bằng 0.',
+        en: 'One up quark and two down quarks have a total charge of 0.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Quark_model',
+      type: 'single',
+      options: [
+        { vi: 'uud', en: 'uud' },
+        { vi: 'udd', en: 'udd' },
+        { vi: 'ddd', en: 'ddd' },
+        { vi: 'uds', en: 'uds' },
+      ],
+      answer: 1,
+    },
+    {
+      id: 'modern-physics-003',
+      grade: 12,
+      difficulty: 1,
+      q: { vi: 'Quark up có điện tích bao nhiêu?', en: 'What is the charge of an up quark?' },
+      explain: {
+        vi: 'Các quark up, charm và top có điện tích +2/3 e. Các quark down, strange và bottom có điện tích −1/3 e.',
+        en: 'Up, charm and top quarks have a charge of +2/3 e. Down, strange and bottom quarks have −1/3 e.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Quark',
+      type: 'single',
+      options: [
+        { vi: '−1/3 e', en: '−1/3 e' },
+        { vi: '+1 e', en: '+1 e' },
+        { vi: '+2/3 e', en: '+2/3 e' },
+        { vi: '0', en: '0' },
+      ],
+      answer: 2,
+    },
+    {
+      id: 'modern-physics-004',
+      grade: 12,
+      difficulty: 1,
+      q: {
+        vi: 'Trong thí nghiệm hai khe, một electron đơn lẻ để lại dấu gì trên màn?',
+        en: 'In the double-slit experiment, what does a single electron leave on the screen?',
+      },
+      explain: {
+        vi: 'Mỗi electron để lại một chấm. Vân giao thoa chỉ hiện rõ khi có nhiều chấm.',
+        en: 'Each electron leaves one dot. The fringes become clear only after many dots.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Double-slit_experiment',
+      type: 'single',
+      options: [
+        { vi: 'Một dải sáng liên tục', en: 'A continuous bright band' },
+        { vi: 'Cả bộ vân giao thoa', en: 'The whole set of fringes' },
+        { vi: 'Hai chấm đối xứng', en: 'Two symmetrical dots' },
+        { vi: 'Một chấm', en: 'One dot' },
+      ],
+      answer: 3,
+    },
+    {
+      id: 'modern-physics-005',
+      grade: 12,
+      difficulty: 1,
+      q: {
+        vi: 'Phản hạt của electron tên là gì?',
+        en: 'What is the antiparticle of the electron called?',
+      },
+      explain: {
+        vi: 'Positron có cùng khối lượng với electron nhưng mang điện tích dương.',
+        en: 'A positron has the same mass as an electron but a positive charge.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Positron',
+      type: 'single',
+      options: [
+        { vi: 'Positron', en: 'Positron' },
+        { vi: 'Neutron', en: 'Neutron' },
+        { vi: 'Muon', en: 'Muon' },
+        { vi: 'Photon', en: 'Photon' },
+      ],
+      answer: 0,
+    },
+    {
+      id: 'modern-physics-006',
+      grade: 12,
+      difficulty: 1,
+      q: { vi: 'Meson thông thường gồm những gì?', en: 'What is an ordinary meson made of?' },
+      explain: {
+        vi: 'Meson thông thường gồm một quark hoá trị và một phản quark hoá trị.',
+        en: 'An ordinary meson has one valence quark and one valence antiquark.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Meson',
+      type: 'single',
+      options: [
+        { vi: 'Ba quark', en: 'Three quarks' },
+        { vi: 'Một quark và một phản quark', en: 'A quark and an antiquark' },
+        { vi: 'Hai electron', en: 'Two electrons' },
+        { vi: 'Một proton và một neutron', en: 'A proton and a neutron' },
+      ],
+      answer: 1,
+    },
+    {
+      id: 'modern-physics-007',
+      grade: 12,
+      difficulty: 1,
+      q: {
+        vi: 'Trong Mô hình Chuẩn, hạt nào truyền lực điện từ?',
+        en: 'In the Standard Model, which particle carries the electromagnetic force?',
+      },
+      explain: {
+        vi: 'Photon truyền lực điện từ, gluon truyền lực mạnh, còn W và Z truyền lực yếu.',
+        en: 'Photons carry the electromagnetic force, gluons the strong force, and W and Z bosons the weak force.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Standard_Model',
+      type: 'single',
+      options: [
+        { vi: 'Gluon', en: 'The gluon' },
+        { vi: 'Boson W', en: 'The W boson' },
+        { vi: 'Photon', en: 'The photon' },
+        { vi: 'Boson Higgs', en: 'The Higgs boson' },
+      ],
+      answer: 2,
+    },
+    {
+      id: 'modern-physics-008',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Nếu ghi được hạt đi qua khe nào thì vân giao thoa hai khe sẽ ra sao?',
+        en: 'What happens to two-slit fringes if the path of each particle is recorded?',
+      },
+      explain: {
+        vi: 'Khi có đủ thông tin về đường đi, vân giao thoa hai khe biến mất. Điều này không cần con người nhìn vào.',
+        en: 'With full which-path information, the two-slit fringes vanish. No human observer is needed.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Double-slit_experiment',
+      type: 'single',
+      options: [
+        { vi: 'Sáng hơn và sát nhau hơn', en: 'They become brighter and closer' },
+        { vi: 'Không thay đổi', en: 'They stay the same' },
+        { vi: 'Đổi sang màu khác', en: 'They change colour' },
+        { vi: 'Biến mất', en: 'They vanish' },
+      ],
+      answer: 3,
+    },
+    {
+      id: 'modern-physics-009',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Tăng khoảng cách giữa hai khe, giữ nguyên mọi thứ khác, thì các vân thế nào?',
+        en: 'If only the distance between the slits increases, what happens to the fringes?',
+      },
+      explain: {
+        vi: 'Khoảng cách giữa hai vân sáng là λL/d. Khi d tăng, các vân sát nhau hơn.',
+        en: 'Bright fringes are λL/d apart. As d increases, they move closer together.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Double-slit_experiment',
+      type: 'single',
+      options: [
+        { vi: 'Sát nhau hơn', en: 'They get closer together' },
+        { vi: 'Xa nhau hơn', en: 'They get further apart' },
+        { vi: 'Biến mất hết', en: 'They all vanish' },
+        { vi: 'Không đổi', en: 'They do not change' },
+      ],
+      answer: 0,
+    },
+    {
+      id: 'modern-physics-010',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Hạt trong hộp có thành cao vô hạn. Chiều dài hộp tăng gấp đôi thì năng lượng mỗi mức thế nào?',
+        en: 'For a particle in a box with infinitely high walls, what happens to each energy level if the length doubles?',
+      },
+      explain: {
+        vi: 'Năng lượng tỉ lệ với 1/L². Khi L gấp đôi, năng lượng còn một phần tư.',
+        en: 'Energy is proportional to 1/L². Doubling L leaves one quarter of the energy.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Particle_in_a_box',
+      type: 'single',
+      options: [
+        { vi: 'Tăng gấp đôi', en: 'It doubles' },
+        { vi: 'Còn một phần tư', en: 'It falls to one quarter' },
+        { vi: 'Còn một nửa', en: 'It halves' },
+        { vi: 'Tăng gấp bốn', en: 'It quadruples' },
+      ],
+      answer: 1,
+    },
+    {
+      id: 'modern-physics-011',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Trong hộp có thành cao vô hạn, mức n = 3 có năng lượng gấp mấy lần mức n = 1?',
+        en: 'In a box with infinitely high walls, how many times the energy of n = 1 is n = 3?',
+      },
+      explain: {
+        vi: 'Năng lượng tỉ lệ với n², nên tỉ số là 3² = 9.',
+        en: 'Energy is proportional to n², so the ratio is 3² = 9.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Particle_in_a_box',
+      type: 'single',
+      options: [
+        { vi: '3', en: '3' },
+        { vi: '6', en: '6' },
+        { vi: '9', en: '9' },
+        { vi: '27', en: '27' },
+      ],
+      answer: 2,
+    },
+    {
+      id: 'modern-physics-012',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Kính hiển vi quét xuyên hầm (STM) rất nhạy với điều gì?',
+        en: 'What is a scanning tunnelling microscope (STM) extremely sensitive to?',
+      },
+      explain: {
+        vi: 'Dòng điện xuyên hầm thay đổi rất mạnh khi khoảng cách giữa đầu dò và bề mặt thay đổi.',
+        en: 'Tunnelling current changes sharply with the distance between the tip and the surface.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Scanning_tunneling_microscope',
+      type: 'single',
+      options: [
+        { vi: 'Màu của mẫu', en: 'The colour of the sample' },
+        { vi: 'Trọng lượng của mẫu', en: 'The weight of the sample' },
+        { vi: 'Mùi của mẫu', en: 'The smell of the sample' },
+        { vi: 'Khoảng cách từ đầu dò tới bề mặt', en: 'The distance from tip to surface' },
+      ],
+      answer: 3,
+    },
+    {
+      id: 'modern-physics-013',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: '"Không màu" trong vật lý hạt nói về điều gì?',
+        en: 'What does "colour-neutral" refer to in particle physics?',
+      },
+      explain: {
+        vi: 'Màu ở đây là điện tích của lực mạnh, không liên quan tới màu nhìn thấy.',
+        en: 'Here colour is the charge of the strong force. It has nothing to do with visible colour.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Color_confinement',
+      type: 'single',
+      options: [
+        { vi: 'Điện tích màu của lực mạnh', en: 'The colour charge of the strong force' },
+        { vi: 'Hạt trong suốt', en: 'Transparent particles' },
+        { vi: 'Hạt không phát sáng', en: 'Particles that do not glow' },
+        { vi: 'Điện tích bằng 0', en: 'Zero electric charge' },
+      ],
+      answer: 0,
+    },
+    {
+      id: 'modern-physics-014',
+      grade: 12,
+      difficulty: 2,
+      q: {
+        vi: 'Khối lượng bất biến của bốn lepton được tính từ gì?',
+        en: 'What is used to calculate the invariant mass of four leptons?',
+      },
+      explain: {
+        vi: 'Cộng năng lượng và động lượng của bốn lepton rồi tính khối lượng của cả hệ.',
+        en: 'Their energies and momenta are added, and the mass of the whole system is then calculated.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Invariant_mass',
+      type: 'single',
+      options: [
+        { vi: 'Chỉ từ điện tích', en: 'Their charges alone' },
+        { vi: 'Năng lượng và động lượng', en: 'Their energies and momenta' },
+        { vi: 'Màu của vết hạt', en: 'The colour of their tracks' },
+        { vi: 'Chỉ từ số hạt', en: 'The number of particles alone' },
+      ],
+      answer: 1,
+    },
+    {
+      id: 'modern-physics-015',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Vì sao quark top thường không tạo thành hadron?',
+        en: 'Why do top quarks usually not form hadrons?',
+      },
+      explain: {
+        vi: 'Quark top thường phân rã trước khi kịp kết hợp thành hadron.',
+        en: 'A top quark usually decays before it can become part of a hadron.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Top_quark',
+      type: 'single',
+      options: [
+        { vi: 'Nó không có khối lượng', en: 'It has no mass' },
+        { vi: 'Nó không chịu lực mạnh', en: 'It does not feel the strong force' },
+        { vi: 'Nó phân rã quá nhanh', en: 'It decays too quickly' },
+        { vi: 'Nó chỉ có trong nguyên tử', en: 'It exists only in atoms' },
+      ],
+      answer: 2,
+    },
+    {
+      id: 'modern-physics-016',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Phần lớn khối lượng proton đến từ đâu?',
+        en: 'Where does most of the mass of a proton come from?',
+      },
+      explain: {
+        vi: 'Tổng khối lượng các quark hoá trị chỉ bằng khoảng 1% khối lượng proton. Phần lớn còn lại đến từ năng lượng của quark và gluon.',
+        en: 'Valence-quark masses add up to only about 1% of the mass of a proton. Most of the rest comes from the energy of quarks and gluons.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Proton',
+      type: 'single',
+      options: [
+        { vi: 'Khối lượng của các electron', en: 'The masses of electrons' },
+        { vi: 'Khối lượng của ba quark hoá trị', en: 'The masses of its three valence quarks' },
+        { vi: 'Khối lượng của photon', en: 'The masses of photons' },
+        { vi: 'Năng lượng của quark và gluon', en: 'The energy of quarks and gluons' },
+      ],
+      answer: 3,
+    },
+    {
+      id: 'modern-physics-017',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Vì sao không thể kết luận một sự kiện bốn lepton riêng lẻ chắc chắn đến từ Higgs?',
+        en: 'Why can you not be sure that a single four-lepton event came from a Higgs boson?',
+      },
+      explain: {
+        vi: 'Các quá trình khác cũng tạo ra bốn lepton. Cần so cả phân bố với phần nền dự đoán.',
+        en: 'Other processes also produce four leptons. The whole distribution must be compared with the predicted background.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Higgs_boson',
+      type: 'single',
+      options: [
+        {
+          vi: 'Quá trình khác cũng tạo ra bốn lepton',
+          en: 'Other processes also make four leptons',
+        },
+        { vi: 'Higgs không thể phân rã', en: 'Higgs bosons cannot decay' },
+        { vi: 'Không đo được năng lượng lepton', en: 'Lepton energy cannot be measured' },
+        { vi: 'Lepton không có động lượng', en: 'Leptons have no momentum' },
+      ],
+      answer: 0,
+    },
+    {
+      id: 'modern-physics-018',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Năng lượng electron cao hơn một rào chữ nhật một chút. Cơ học lượng tử nói gì?',
+        en: 'An electron has slightly more energy than a rectangular barrier. What does quantum mechanics say?',
+      },
+      explain: {
+        vi: 'Electron vẫn có thể bị phản xạ. Ở một số năng lượng nhất định, xác suất đi qua bằng 1.',
+        en: 'The electron can still be reflected. At certain energies, its chance of getting through is 1.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Rectangular_potential_barrier',
+      type: 'single',
+      options: [
+        { vi: 'Nó luôn dừng trước rào', en: 'It always stops at the barrier' },
+        { vi: 'Nó vẫn có thể bị phản xạ', en: 'It can still be reflected' },
+        { vi: 'Nó không bao giờ bị phản xạ', en: 'It is never reflected' },
+        { vi: 'Nó biến thành photon', en: 'It turns into a photon' },
+      ],
+      answer: 1,
+    },
+    {
+      id: 'modern-physics-019',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Những tổ hợp quark hoá trị nào có thể không màu?',
+        en: 'Which combinations of valence quarks can be colour-neutral?',
+      },
+      explain: {
+        vi: 'Baryon thông thường gồm ba quark, meson gồm một quark và một phản quark.',
+        en: 'An ordinary baryon has three quarks, and a meson has a quark and an antiquark.',
+      },
+      source: 'https://en.wikipedia.org/wiki/Color_confinement',
+      type: 'multi',
+      options: [
+        { vi: 'Một quark đơn lẻ', en: 'A single quark' },
+        { vi: 'Ba quark', en: 'Three quarks' },
+        { vi: 'Hai quark', en: 'Two quarks' },
+        { vi: 'Một quark và một phản quark', en: 'A quark and an antiquark' },
+      ],
+      answer: [1, 3],
+    },
+    {
+      id: 'modern-physics-020',
+      grade: 12,
+      difficulty: 3,
+      q: {
+        vi: 'Những câu nào đúng về biểu đồ 278 sự kiện bốn lepton của CMS trên trang này?',
+        en: 'Which statements are true of the chart of 278 CMS four-lepton events on this site?',
+      },
+      explain: {
+        vi: 'Đó là dữ liệu thật được chọn cho giáo dục. Biểu đồ không có phần nền dự đoán nên không đủ để khẳng định khám phá.',
+        en: 'These are real data selected for education. The chart has no predicted background, so it cannot establish a discovery.',
+      },
+      source: 'https://opendata.cern.ch/record/5200',
+      type: 'multi',
+      options: [
+        { vi: 'Đây là dữ liệu thật', en: 'The data are real' },
+        { vi: 'Mọi sự kiện chắc chắn là Higgs', en: 'Every event is certainly a Higgs' },
+        {
+          vi: 'Riêng biểu đồ này không đủ để khẳng định khám phá',
+          en: 'This chart alone cannot establish a discovery',
+        },
+        { vi: 'Nó không có sự kiện nào gần 91 GeV', en: 'It has no events near 91 GeV' },
+      ],
+      answer: [0, 2],
+    },
+  ],
+});

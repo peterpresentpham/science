@@ -1,9 +1,10 @@
 import type { Lesson } from '@science/data/lesson';
 import type { Question } from '@science/data/quiz';
-import { Lightbulb } from 'lucide-react';
+import { ArrowRight, Lightbulb } from 'lucide-react';
 import { NextIntlClientProvider, useLocale, useTranslations } from 'next-intl';
 
 import { TopicQuiz } from '@/components/learn/TopicQuiz';
+import { Link } from '@/i18n/navigation';
 
 import { LessonWidget } from './LessonWidgets';
 
@@ -64,6 +65,21 @@ export function LessonBlocks({
                 <Rich md={b.md[locale]} />
               </div>
             </aside>
+          );
+        if (b.type === 'explore')
+          return (
+            <Link
+              key={i}
+              href={b.page}
+              className="group block max-w-prose space-y-1 rounded-2xl border border-accent/40 bg-accent/5 p-4 outline-none hover:border-accent focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              <span className="hud-label text-accent">{t('explore')}</span>
+              <span className="flex items-center gap-2 font-display text-lg font-semibold">
+                {b.title[locale]}
+                <ArrowRight className="size-4 transition group-hover:translate-x-1" aria-hidden />
+              </span>
+              <span className="block text-sm">{b.md[locale]}</span>
+            </Link>
           );
         if (b.type === 'widget') return <LessonWidget key={i} block={b} />;
         // b.type === 'quiz'

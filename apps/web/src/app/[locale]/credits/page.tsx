@@ -3,8 +3,14 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { ElementPhoto } from '@/components/ui/ElementPhoto';
 import { Link } from '@/i18n/navigation';
+import { ARTIFACT_IDS, SIGN_PHOTOS } from '@/lib/artifacts';
+import { CELL_BY_SLUG, cellHref } from '@/lib/bio';
+import { BY_CID, compoundName } from '@/lib/compounds';
 import { readElement } from '@/lib/element-data.server';
 import { ELEMENTS } from '@/lib/elements';
+import { getPhoto, type Photo, PHOTOS } from '@/lib/photos';
+import { PARTICLE_BY_SLUG, particleHref } from '@/lib/physics';
+import { plantAnchor, PLANTS } from '@/lib/plants';
 import { pageMetadata } from '@/lib/seo';
 
 export async function generateMetadata({
@@ -37,15 +43,74 @@ const LIBS = [
   ['Lucide', 'https://lucide.dev/', 'ISC'],
 ] as const;
 
+function PhotoRow({ photo, href, name }: { photo: Photo; href: string; name: string }) {
+  return (
+    <li className="flex flex-wrap items-baseline gap-x-3 px-3 py-2">
+      <Link href={href} className="min-w-0 flex-1 basis-60 hover:underline">
+        {name}
+      </Link>
+      <a
+        href={photo.sourceUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="min-w-0 [overflow-wrap:anywhere] text-muted hover:underline"
+      >
+        {photo.author}
+      </a>
+      {photo.licenseUrl ? (
+        <a
+          href={photo.licenseUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="shrink-0 font-mono text-xs hover:underline"
+        >
+          {photo.license}
+        </a>
+      ) : (
+        <span className="shrink-0 font-mono text-xs">{photo.license}</span>
+      )}
+    </li>
+  );
+}
+
 /** Ghi công ảnh (yêu cầu của giấy phép CC BY / CC BY-SA) và nguồn dữ liệu. */
 export default async function CreditsPage({ params }: PageProps<'/[locale]/credits'>) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('credits');
+  const a = await getTranslations('astronomy');
+  const h = await getTranslations('astronomy.history.photos');
   const full = await Promise.all(ELEMENTS.map((e) => readElement(e.slug)));
   const withPhoto = full.filter((e) => e.photoCredit);
   const without = full.filter((e) => !e.photoCredit);
   const withGallery = full.filter((e) => e.gallery.length > 0);
+  const l = locale === 'vi' ? 'vi' : 'en';
+  const others = [
+    {
+      key: 'cells' as const,
+      rows: PHOTOS.cells.map((photo) => ({
+        photo,
+        href: cellHref(photo.id),
+        name: CELL_BY_SLUG.get(photo.id)!.name[l],
+      })),
+    },
+    {
+      key: 'particles' as const,
+      rows: PHOTOS.particles.map((photo) => ({
+        photo,
+        href: particleHref(photo.id),
+        name: PARTICLE_BY_SLUG.get(photo.id)!.name[l],
+      })),
+    },
+    {
+      key: 'compounds' as const,
+      rows: PHOTOS.compounds.map((photo) => ({
+        photo,
+        href: `/chemistry/compound/${photo.id}`,
+        name: compoundName(BY_CID.get(Number(photo.id))!, l),
+      })),
+    },
+  ];
   const name = (e: (typeof full)[number]) => (locale === 'vi' ? e.name.vi : e.name.en);
 
   return (
@@ -149,6 +214,66 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
           )}
         </ul>
       </section>
+
+      <section className="space-y-3">
+        <h2 className="font-display text-xl font-semibold">{t('artifacts')}</h2>
+        <p className="text-sm text-muted">{t('artifactsIntro')}</p>
+        <ul className="divide-y divide-border rounded-2xl border border-border bg-surface text-sm shadow-card">
+          {ARTIFACT_IDS.map((id) => (
+            <PhotoRow
+              key={id}
+              photo={getPhoto('artifacts', id)}
+              href="/astronomy/zodiac/history"
+              name={h(id)}
+            />
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className="font-display text-xl font-semibold">{t('signs')}</h2>
+        <p className="text-sm text-muted">{t('signsIntro')}</p>
+        <ul className="divide-y divide-border rounded-2xl border border-border bg-surface text-sm shadow-card">
+          {SIGN_PHOTOS.flatMap(({ sign, card, sky }) =>
+            [card, sky].map((p) => (
+              <PhotoRow
+                key={p.id}
+                photo={p}
+                href={`/astronomy/zodiac/history#sign-${sign}`}
+                name={a(p === card ? 'history.cardAlt' : 'history.skyAlt', {
+                  name: a(`sign.${sign}`),
+                })}
+              />
+            ))
+          )}
+        </ul>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className="font-display text-xl font-semibold">{t('plants')}</h2>
+        <p className="text-sm text-muted">{t('plantsIntro')}</p>
+        <ul className="divide-y divide-border rounded-2xl border border-border bg-surface text-sm shadow-card">
+          {PLANTS.map((p) => (
+            <PhotoRow
+              key={p.slug}
+              photo={getPhoto('plants', p.slug)}
+              href={`/biology/plants#${plantAnchor(p.slug)}`}
+              name={locale === 'vi' ? p.name.vi : p.name.en}
+            />
+          ))}
+        </ul>
+      </section>
+
+      {others.map(({ key, rows }) => (
+        <section key={key} className="space-y-3">
+          <h2 className="font-display text-xl font-semibold">{t(key)}</h2>
+          <ul className="divide-y divide-border rounded-2xl border border-border bg-surface text-sm shadow-card">
+            {rows.map((r) => (
+              <PhotoRow key={r.photo.id} {...r} />
+            ))}
+          </ul>
+        </section>
+      ))}
 
       <section className="space-y-2 text-sm">
         <h2 className="font-display text-xl font-semibold">{t('data')}</h2>

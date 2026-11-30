@@ -4,6 +4,9 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { CellExplorer } from '@/components/biology/CellExplorer';
 import { ImmunityFooter, OPENSTAX_IMMUNE } from '@/components/biology/ImmunityFooter';
 import { breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
+import { PhotoFigure } from '@/components/ui/Photo';
+import { CELL_BY_SLUG } from '@/lib/bio';
+import { PHOTOS } from '@/lib/photos';
 import { pageMetadata } from '@/lib/seo';
 
 const SOURCES = [
@@ -55,7 +58,21 @@ export default async function ImmuneCellsPage({
         </h1>
         <p className="text-lg text-muted">{t('cells.intro')}</p>
       </header>
-      <CellExplorer />
+      <CellExplorer
+        photos={Object.fromEntries(
+          PHOTOS.cells.map((photo) => [
+            photo.id,
+            <PhotoFigure
+              key={photo.id}
+              photo={photo}
+              locale={locale as 'vi' | 'en'}
+              alt={CELL_BY_SLUG.get(photo.id)!.name[locale as 'vi' | 'en']}
+              sizes="(min-width: 1024px) 22rem, (min-width: 640px) 50vw, 100vw"
+              className="aspect-[3/2] h-auto w-full object-cover"
+            />,
+          ])
+        )}
+      />
       <ImmunityFooter sources={SOURCES} />
     </article>
   );

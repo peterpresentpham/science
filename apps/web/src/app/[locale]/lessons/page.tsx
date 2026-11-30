@@ -27,6 +27,7 @@ export default async function LessonsPage({ params }: PageProps<'/[locale]/lesso
   const l = locale === 'vi' ? 'vi' : 'en';
   const t = await getTranslations('lesson');
   const m = await getTranslations('meta');
+  const d = await getTranslations('domains');
   const lessons = await readLessons();
 
   return (
@@ -53,7 +54,10 @@ export default async function LessonsPage({ params }: PageProps<'/[locale]/lesso
                 <h2 className="font-display text-xl font-semibold">{lesson.title[l]}</h2>
                 <span className="flex items-center gap-1 text-xs text-muted">
                   <Clock className="size-3.5" aria-hidden />
-                  {t('minutes', { n: lesson.readingMinutes })} · {t('grade', { n: lesson.grade })}
+                  {t('minutes', { n: lesson.readingMinutes })} ·{' '}
+                  {lesson.domain === 'chemistry'
+                    ? t('grade', { n: lesson.grade })
+                    : d(`${lesson.domain}.name`)}
                 </span>
               </div>
               <ul className="list-inside list-disc text-sm text-muted">

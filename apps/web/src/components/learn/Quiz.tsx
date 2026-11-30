@@ -247,9 +247,9 @@ export function Quiz({
                   >
                     <span className="block font-display font-semibold">
                       {x.title[locale === 'vi' ? 'vi' : 'en']}
-                      {x.domain === 'biology' && (
+                      {x.domain !== 'chemistry' && (
                         <span className="ml-2 rounded-full bg-surface-2 px-2 py-0.5 align-middle font-sans text-[0.65rem] font-normal text-muted">
-                          {t('quiz.biologyTag')}
+                          {t(`quiz.domainTag.${x.domain}`)}
                         </span>
                       )}
                     </span>

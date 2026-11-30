@@ -18,7 +18,7 @@ const SOURCES = [
   {
     title:
       'Dean G., Kelly I. W. (2003). Is astrology relevant to consciousness and psi? Journal of Consciousness Studies 10 (6–7), 175–198',
-    href: 'https://www.ingentaconnect.com/content/imp/jcs/2003/00000010/f0020006/1365',
+    href: 'http://skepticalmedia.com/astrology/Is_Astrology_Relevant_to_Consciousness_and_Psi.pdf',
   },
   {
     title:

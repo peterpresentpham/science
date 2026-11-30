@@ -32,8 +32,8 @@
       }
     },
     "timelineDescription": "Dòng thời gian khoa học: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn, năm phát hiện từng nguyên tố và các mốc miễn dịch học.",
-    "lessonsDescription": "Sáu bài học Hoá học 10: cấu tạo nguyên tử, bảng tuần hoàn, liên kết, oxi hoá khử, năng lượng, tốc độ phản ứng.",
-    "labDescription": "Phòng thí nghiệm hoá học ảo: 50 phản ứng kết tủa, khí, oxi hoá khử, cháy, phân huỷ, với hoạt cảnh màu sắc, bọt khí, nhiệt và ánh sáng.",
+    "lessonsDescription": "Sáu bài Hoá học 10 (cấu tạo nguyên tử, bảng tuần hoàn, liên kết, oxi hoá khử, năng lượng, tốc độ phản ứng) và bốn bài về vật lý, miễn dịch, cây cảnh.",
+    "labDescription": "Phòng thí nghiệm hoá học ảo: 60 phản ứng kết tủa, khí, oxi hoá khử, cháy, phân huỷ, với hoạt cảnh màu sắc, bọt khí, nhiệt và ánh sáng.",
     "chemistry": "Hoá học",
     "physics": "Vật lý",
     "siteTitle": "Khoa học: hoá học, vật lý và sinh học tương tác",
@@ -45,7 +45,7 @@
     "biology": "Sinh học",
     "biologyDescription": "Sinh học trực quan: hệ miễn dịch của con người, hai lớp phòng thủ bẩm sinh và thu được, các tế bào miễn dịch và cách chúng phối hợp.",
     "immunityDescription": "Chuyện gì xảy ra sau một vết xước? Theo chân bạch cầu trung tính, đại thực bào, tế bào tua, tế bào T, B và kháng thể từ phút đầu tới nhiều năm sau, bằng hình tương tác.",
-    "plantsDescription": "Cây cảnh nhỏ và bình kín: 12 cây mẫu với nhu cầu ánh sáng, nước, độ ẩm, có hợp bình kín không, và lời giải thích khoa học cho màu lá.",
+    "plantsDescription": "Cây cảnh nhỏ và bình kín: 30 cây mẫu với nhu cầu ánh sáng, nước, độ ẩm, có hợp bình kín không, và lời giải thích khoa học cho màu lá.",
     "leafColorsDescription": "Vì sao lá xanh, vì sao có lá đỏ, tím, đốm trắng hay ánh lam? Máy quang phổ lá tương tác: chỉnh diệp lục, carotenoid, anthocyanin và xem màu lá thay đổi.",
     "immuneCellsDescription": "Cây biệt hoá của 13 tế bào miễn dịch: từ tế bào gốc trong tuỷ xương qua dòng tuỷ và dòng lympho. Bấm từng tế bào để xem nó làm gì, sống ở đâu, sống bao lâu.",
     "memoryDescription": "Vì sao lần thứ hai gặp cùng mầm bệnh bạn thường không ốm, và vaccine dạy hệ miễn dịch thế nào. Mô phỏng kháng thể IgM, IgG và mầm bệnh sau lần 1, lần 2.",
@@ -58,7 +58,14 @@
     "astronomyDescription": "Thiên văn học bằng hình ảnh tương tác: đường đi của Mặt Trời qua các chòm sao, tuế sai, và câu chuyện thật phía sau 12 cung hoàng đạo.",
     "zodiacDescription": "Vì sao có 12 cung hoàng đạo: Mặt Trời đi qua 13 chòm sao rộng hẹp không đều, người Babylon chia đều 12 × 30°. Kéo ngày để xem Mặt Trời, Mặt Trăng, hành tinh trên nền sao thật.",
     "zodiacSkyDescription": "Tuế sai làm điểm xuân phân trôi từ Bạch Dương sang Song Ngư và đổi sao Bắc Cực. Nhập ngày sinh để so cung tử vi với chòm sao Mặt Trời thật sự đứng trước, kể cả chòm thứ 13 Xà Phu.",
-    "zodiacTestsDescription": "Chiêm tinh đã được kiểm chứng nhiều lần: thí nghiệm mù đôi của Carlson, cặp song sinh thời gian, hiệu ứng Sao Hoả, tháng sinh và Nam bán cầu, lực hút của bác sĩ so với Sao Hoả, và hiệu ứng Forer."
+    "zodiacTestsDescription": "Chiêm tinh đã được kiểm chứng nhiều lần: thí nghiệm mù đôi của Carlson, cặp song sinh thời gian, hiệu ứng Sao Hoả, tháng sinh và Nam bán cầu, lực hút của bác sĩ so với Sao Hoả, và hiệu ứng Forer.",
+    "zodiacHistoryDescription": "Lịch sử 12 cung hoàng đạo qua ảnh hiện vật thật: MUL.APIN, kudurru, vòng Dendera, Atlas Farnese, tên Babylon gốc của từng cung, 28 tú, nakshatra và 12 con giáp.",
+    "photosynthesisDescription": "Chỉnh ánh sáng, CO₂ và nhiệt độ để xem lá lãi hay lỗ, yếu tố nào đang kìm quang hợp, và vì sao lá ưa bóng sống được ở góc phòng tối.",
+    "plantCareDescription": "Vì sao lá vàng, cháy mép hay cây rũ xuống? Chọn dấu hiệu để xem nguyên nhân thường gặp và cách xử lý, rồi kiểm tra 10 lời đồn về cây cảnh.",
+    "terrariumDescription": "Mô phỏng CO₂, nước và nhiệt độ trong bình cây suốt 7 ngày. Chọn cây và kiểm tra chúng có hợp trồng chung trong bình kín hay bình hở không.",
+    "quantumDescription": "Ba mô phỏng lượng tử tương tác: thí nghiệm khe Young với từng hạt, electron trong hộp và hiện tượng xuyên hầm.",
+    "hadronsDescription": "Ghép quark và phản quark thành baryon hoặc meson. Xem vì sao hadron phải không màu, điện tích của nó và các hạt như proton, pion, J/psi.",
+    "higgsDescription": "Khám phá 278 sự kiện bốn lepton thật từ dữ liệu mở của CMS. Lọc dữ liệu, đổi độ rộng cột và xem các nhóm quanh khối lượng boson Z và Higgs."
   },
   "nav": {
     "table": "Bảng tuần hoàn",
@@ -92,7 +99,14 @@
     "astronomyHome": "Tổng quan",
     "zodiac": "12 cung hoàng đạo",
     "zodiacSky": "Bầu trời đã đổi",
-    "zodiacTests": "Chiêm tinh và khoa học"
+    "zodiacTests": "Chiêm tinh và khoa học",
+    "zodiacHistory": "Lịch sử 12 cung",
+    "photosynthesis": "Quang hợp",
+    "plantCare": "Bác sĩ cây",
+    "terrarium": "Bình cây",
+    "quantum": "Lượng tử",
+    "hadrons": "Dựng hadron",
+    "higgs": "Đi tìm Higgs"
   },
   "table": {
     "label": "Bảng tuần hoàn các nguyên tố hoá học",
@@ -206,7 +220,9 @@
   "photo": {
     "alt": "Ảnh {name}",
     "credit": "Ảnh:",
-    "none": "Chưa ai từng thu được đủ lượng nguyên tố này để chụp ảnh."
+    "none": "Chưa ai từng thu được đủ lượng nguyên tố này để chụp ảnh.",
+    "open": "Mở ảnh lớn: {caption}",
+    "by": "Ảnh:"
   },
   "credits": {
     "title": "Ghi công",
@@ -227,7 +243,16 @@
     "pdb": "mô hình 3D kháng thể",
     "openstax": "tham khảo cho phần hệ miễn dịch (viết lại, không chép)",
     "sky": "vị trí sao Hipparcos, đường nối và ranh giới chòm sao IAU",
-    "jpl": "phần tử quỹ đạo gần đúng của các hành tinh"
+    "jpl": "phần tử quỹ đạo gần đúng của các hành tinh",
+    "artifacts": "Ảnh hiện vật (lịch sử 12 cung)",
+    "artifactsIntro": "Ảnh từ Wikimedia Commons, đã thu nhỏ và chuyển sang WebP. Tên tác giả dẫn tới trang gốc của ảnh.",
+    "signs": "Ảnh 12 cung",
+    "signsIntro": "Thẻ Urania's Mirror (ra mắt năm 1824) và ảnh bầu trời của Till Credner, lấy từ Wikimedia Commons, đã thu nhỏ hoặc chuyển sang WebP.",
+    "plants": "Ảnh cây cảnh",
+    "plantsIntro": "Ảnh từ Wikimedia Commons và iNaturalist, đã thu nhỏ và chuyển sang WebP.",
+    "cells": "Ảnh tế bào miễn dịch",
+    "particles": "Ảnh về hạt cơ bản",
+    "compounds": "Ảnh hợp chất"
   },
   "friendly": {
     "roomTemp": "{phase} ở nhiệt độ phòng",
@@ -722,7 +747,9 @@
     "loading": "Đang tải từ PubChem…",
     "notFound": "PubChem không tìm thấy “{q}”. Thử tên tiếng Anh (vd. “caffeine”) hoặc số CID.",
     "networkError": "Không kết nối được PubChem. Kiểm tra mạng rồi thử lại.",
-    "curatedLink": "Chất này có trang riêng trên site →"
+    "curatedLink": "Chất này có trang riêng trên site →",
+    "photoTitle": "Ảnh thật",
+    "photoAlt": "Ảnh thật của {name}"
   },
   "isotope": {
     "cardTitle": "Đồng vị",
@@ -954,14 +981,18 @@
       "allPlaced": "Đã xếp hết",
       "sortResult": "Đúng {score}/{total} nguyên tố",
       "topics": "Theo chủ đề",
-      "topicsIntro": "Ngân hàng câu hỏi theo chương trình lớp 10–12: trắc nghiệm, chọn nhiều đáp án, tính toán, đoán nguyên tố. Mỗi lượt 10 câu ngẫu nhiên.",
+      "topicsIntro": "Ngân hàng câu hỏi theo chương trình lớp 10–12: trắc nghiệm, chọn nhiều đáp án, tính toán, đoán nguyên tố. Mỗi lượt 10 câu ngẫu nhiên. Chủ đề 12 cung hoàng đạo là nội dung mở rộng, không thuộc chương trình.",
       "topicCount": "{count} câu",
       "backToModes": "Về danh sách",
       "multiHint": "Chọn tất cả đáp án đúng.",
       "numberHint": "Nhập số (dấu . hoặc , đều được) {unit}",
       "elementHint": "Nhập ký hiệu hoặc tên nguyên tố",
       "correct": "Chính xác!",
-      "biologyTag": "Sinh học"
+      "domainTag": {
+        "biology": "Sinh học",
+        "astronomy": "Thiên văn",
+        "physics": "Vật lý"
+      }
     },
     "progress": {
       "stats": {
@@ -1132,7 +1163,7 @@
   },
   "timeline": {
     "title": "Dòng thời gian khoa học",
-    "intro": "Từ vaccine của Jenner và bảng của Lavoisier đến nay: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn, năm phát hiện từng nguyên tố và các mốc của miễn dịch học.",
+    "intro": "Từ danh mục sao của Babylon đến nay: các mốc lý thuyết, mô hình nguyên tử, bảng tuần hoàn, năm phát hiện từng nguyên tố, miễn dịch học, thiên văn, thực vật và vật lý hiện đại.",
     "filter": "Lọc theo loại",
     "count": "{count} mốc",
     "century": "Thế kỷ {n}",
@@ -1146,12 +1177,16 @@
       "atom-model": "Mô hình nguyên tử",
       "industry": "Công nghiệp",
       "naming": "Đặt tên",
-      "immunology": "Miễn dịch học"
-    }
+      "immunology": "Miễn dịch học",
+      "astronomy": "Thiên văn",
+      "botany": "Thực vật",
+      "modern-physics": "Vật lý hiện đại"
+    },
+    "centuryBce": "Thế kỷ {n} TCN"
   },
   "lesson": {
     "title": "Bài học",
-    "intro": "Sáu bài đọc ngắn (5–10 phút) bám theo chương trình Hoá học 10, có mô hình tương tác và câu hỏi luyện tập.",
+    "intro": "Sáu bài bám theo Hoá học 10, cùng bốn bài mở rộng về vật lý, miễn dịch và cây. Mỗi bài có phần tương tác hoặc liên kết tới mô phỏng, kèm câu hỏi luyện tập.",
     "minutes": "{n} phút đọc",
     "grade": "Lớp {n}",
     "goals": "Sau bài này bạn sẽ",
@@ -1179,7 +1214,8 @@
     "molarElement": "Nguyên tố",
     "molarCount": "Số nguyên tử",
     "molarAtomic": "Nguyên tử khối",
-    "molarSubtotal": "Khối lượng (g/mol)"
+    "molarSubtotal": "Khối lượng (g/mol)",
+    "explore": "Thử trên trang"
   },
   "lab": {
     "title": "Phòng thí nghiệm ảo",
@@ -1273,7 +1309,10 @@
       "safe": "An toàn",
       "care": "Cần cẩn thận",
       "danger": "Nguy hiểm: chỉ làm ở phòng thí nghiệm có giáo viên"
-    }
+    },
+    "copyLink": "Sao chép link",
+    "linkCopied": "Đã sao chép link tới thí nghiệm này.",
+    "copyFailed": "Trình duyệt không cho sao chép. Bạn có thể sao chép link trên thanh địa chỉ."
   },
   "privacy": {
     "title": "Quyền riêng tư",
@@ -1382,7 +1421,11 @@
       "forcesIntro": "Mọi tương tác trong tự nhiên quy về bốn lực. Ba lực được truyền bởi các boson trong Mô hình Chuẩn; hấp dẫn thì chưa.",
       "forcesNote": "Độ mạnh tương đối là bậc độ lớn ở khoảng cách cỡ proton, lấy lực mạnh làm 1.",
       "scaleTitle": "Nằm ở đâu trong nguyên tử?",
-      "scaleIntro": "Đi từ phân tử xuống quark. Ba bậc đầu thuộc mảng Hoá học, hai bậc cuối là vật lý hạt."
+      "scaleIntro": "Đi từ phân tử xuống quark. Ba bậc đầu thuộc mảng Hoá học, hai bậc cuối là vật lý hạt.",
+      "labsTitle": "Tự làm thí nghiệm",
+      "quantumBlurb": "Bắn từng hạt qua hai khe, nhốt electron trong hộp và cho nó xuyên qua rào.",
+      "hadronsBlurb": "Ghép quark và phản quark, xem điện tích và các hadron có thật.",
+      "higgsBlurb": "Xem 278 sự kiện thật của CMS và tìm nhóm sự kiện quanh 125 GeV."
     },
     "sm": {
       "title": "Bảng Mô hình Chuẩn",
@@ -1440,7 +1483,8 @@
       "hadrons": "Có mặt trong",
       "hadronsIntro": "Một vài hadron (hạt gồm quark) có chứa quark này hoặc phản quark của nó. Khối lượng hadron lớn hơn nhiều tổng khối lượng quark: phần lớn đến từ năng lượng của gluon.",
       "baryon": "Baryon",
-      "meson": "Meson"
+      "meson": "Meson",
+      "photoAlt": "Ảnh thật liên quan tới {name}"
     },
     "force": {
       "strong": "Lực mạnh",
@@ -1453,6 +1497,144 @@
       "range": "Tầm",
       "infinite": "Vô hạn",
       "graviton": "Graviton (giả thuyết)"
+    },
+    "quantum": {
+      "eyebrow": "Vật lý lượng tử",
+      "title": "Thế giới lượng tử qua ba thí nghiệm",
+      "intro": "Hạt để lại từng chấm riêng lẻ nhưng cùng tạo thành vân sóng. Hạt bị nhốt chỉ có một số mức năng lượng, và đôi khi vượt được rào tưởng như không thể qua. Cả ba mô phỏng đều dùng công thức vật lý, không phải hình vẽ minh hoạ.",
+      "slit": {
+        "title": "Khe Young, từng hạt một",
+        "intro": "Bắn một hạt, rồi 100, rồi 1.000. Mỗi hạt rơi vào một chỗ không đoán trước được, nhưng phân bố của nhiều hạt lại có quy luật.",
+        "mode": "Cách làm",
+        "modes": {
+          "both": "Mở hai khe",
+          "one": "Mở một khe",
+          "watched": "Hai khe, ghi lại đường đi"
+        },
+        "wavelength": "Bước sóng",
+        "separation": "Khoảng cách hai khe",
+        "fire": "{n, plural, one {Bắn # hạt} other {Bắn # hạt}}",
+        "reset": "Xoá màn",
+        "count": "{n}/{max} hạt",
+        "aria": "Các chấm trên màn, bên dưới là số hạt ở từng vị trí so với đường lý thuyết",
+        "spacing": "Hai vân sáng cạnh nhau cách nhau khoảng {mm} mm (λL/d).",
+        "explain": {
+          "one": "Chỉ còn một dải rộng do nhiễu xạ qua một khe, không còn các vân hẹp.",
+          "watched": "Khi có thông tin hạt đã đi qua khe nào, các vân hẹp biến mất. Nguyên nhân là hạt đã liên kết với thiết bị ghi lại đường đi, không cần có người nhìn."
+        },
+        "note": "Mỗi khe rộng 20 µm, màn cách khe 1 m, gần đúng góc nhỏ. Chiều cao của chấm trên màn chỉ để các chấm không đè lên nhau. Khi mở một khe, mô phỏng coi tâm dải sáng nằm giữa màn. Mỗi lần bắn, vị trí được chọn ngẫu nhiên theo xác suất tính được."
+      },
+      "box": {
+        "title": "Hạt trong hộp",
+        "intro": "Nhốt một electron giữa hai vách rất cao. Nó chỉ có thể có một số mức năng lượng nhất định; hộp càng hẹp, các mức càng cách xa nhau.",
+        "length": "Chiều dài hộp",
+        "level": "Mức năng lượng",
+        "aria": "Năm mức năng lượng trong hộp và xác suất tìm thấy electron ở mức đang chọn",
+        "energy": "Mức {n} có năng lượng {e} eV.",
+        "ground": "Đây là mức thấp nhất. Năng lượng của electron không thể bằng 0.",
+        "photon": "Khi electron xuống mức {to}, chênh lệch năng lượng ứng với ánh sáng có bước sóng khoảng {nm} nm ({band}).",
+        "band": {
+          "uv": "tử ngoại",
+          "visible": "nhìn thấy được",
+          "ir": "hồng ngoại"
+        },
+        "note": "Đường cong là xác suất tìm thấy electron, được vẽ trên mức đang chọn; chiều cao của nó không phải năng lượng. Mô hình một chiều, vách cao vô hạn. Nguyên tử thật phức tạp hơn, nhưng các mức năng lượng rời rạc cũng tạo ra phổ vạch."
+      },
+      "tunnel": {
+        "title": "Xuyên hầm",
+        "intro": "Theo vật lý cổ điển, hạt không vượt được rào cao hơn năng lượng của nó. Trong thế giới lượng tử, vẫn có một xác suất nhỏ để hạt đi qua.",
+        "energy": "Năng lượng electron",
+        "barrier": "Độ cao rào",
+        "width": "Độ dày rào",
+        "chance": "Xác suất đi qua",
+        "below": "Năng lượng thấp hơn rào: đây là xuyên hầm. Rào dày thêm một chút, xác suất có thể giảm rất mạnh.",
+        "above": "Năng lượng không thấp hơn rào, nhưng electron vẫn có thể bị phản xạ. Đây là hiệu ứng lượng tử, không phải xuyên hầm.",
+        "aria": "Đồ thị xác suất đi qua theo độ dày rào, trục dọc thang log",
+        "note": "Electron gặp một rào thế chữ nhật, theo một chiều. Kính hiển vi quét xuyên hầm (STM) tận dụng việc dòng điện xuyên hầm thay đổi rất mạnh theo khoảng cách."
+      },
+      "draft": "Lời giải thích đang ở dạng bản nháp, chờ duyệt. Các con số được tính từ những mô hình đã nêu.",
+      "sourcesTitle": "Nguồn tham khảo"
+    },
+    "builder": {
+      "eyebrow": "Vật lý hạt",
+      "title": "Dựng hạt từ quark",
+      "intro": "Proton và neutron được tạo từ quark. Hãy ghép quark và phản quark để xem tổ hợp nào có thể thành hadron và có điện tích bao nhiêu.",
+      "examples": "Thử nhanh",
+      "quarks": "Quark",
+      "antis": "Phản quark",
+      "anti": "Phản {name}",
+      "chosen": "Đã chọn {n}/{max}",
+      "remove": "Bỏ {name}",
+      "clear": "Xoá hết",
+      "result": {
+        "incomplete": "Chưa đủ. Hãy ghép 3 quark, 3 phản quark, hoặc 1 quark với 1 phản quark.",
+        "coloured": "Tổ hợp này không thể không màu nên không tạo thành hadron.",
+        "baryon": "Baryon: ba quark",
+        "antibaryon": "Phản baryon: ba phản quark",
+        "meson": "Meson: một quark và một phản quark"
+      },
+      "charge": "Điện tích: {q}",
+      "known": "Một hadron có thành phần này: {name} ({symbol}), khối lượng {mass}.",
+      "unknown": "Tổ hợp này thoả điều kiện không màu, nhưng chưa có trong danh sách 8 hadron của trang. Điều đó không có nghĩa là nó không tồn tại.",
+      "note": "Cùng thành phần quark có thể ứng với nhiều hadron khác nhau về spin hoặc mức năng lượng; một số meson trung hoà còn là trạng thái trộn lẫn. Trang chỉ xét quark hoá trị và chưa xét các hadron lạ có 4 hay 5 quark.",
+      "factsTitle": "Vì sao lại như vậy?",
+      "facts": {
+        "colour": {
+          "title": "\"Màu\" không phải màu nhìn thấy",
+          "text": "Màu là tên của một loại điện tích trong lực mạnh. Hadron phải không màu: ba quark kết hợp ba màu, còn quark và phản quark kết hợp màu với phản màu."
+        },
+        "mass": {
+          "title": "Phần lớn khối lượng không đến từ khối lượng quark",
+          "text": "Tổng khối lượng của các quark hoá trị chỉ bằng khoảng 1% khối lượng proton. Phần lớn còn lại đến từ năng lượng của quark và gluon."
+        },
+        "top": {
+          "title": "Vì sao không có quark top?",
+          "text": "Quark top phân rã quá nhanh, thường trước khi kịp kết hợp thành hadron."
+        }
+      },
+      "draft": "Lời giải thích đang ở dạng bản nháp, chờ duyệt. Khối lượng hadron theo PDG 2024.",
+      "sourcesTitle": "Nguồn tham khảo"
+    },
+    "higgsHunt": {
+      "eyebrow": "Vật lý hạt · dữ liệu thật",
+      "title": "Đi tìm hạt Higgs",
+      "intro": "Boson Higgs có thể phân rã thành hai boson Z, rồi thành bốn lepton. Bạn sẽ xem 278 sự kiện thật do máy dò CMS ghi lại, với khối lượng tính từ năng lượng và động lượng của bốn lepton.",
+      "labTitle": "278 sự kiện bốn lepton",
+      "years": "Năm",
+      "channels": "Lepton",
+      "channel": {
+        "4mu": "4 muon",
+        "2e2mu": "2 electron + 2 muon",
+        "4e": "4 electron"
+      },
+      "width": "Độ rộng cột",
+      "marks": "Hiện khối lượng Z và Higgs",
+      "mark": {
+        "z": "Z (91,2 GeV)",
+        "higgs": "Higgs (125,2 GeV)"
+      },
+      "axis": "Khối lượng bốn lepton (GeV)",
+      "aria": "Biểu đồ số sự kiện theo khối lượng bốn lepton, từ 70 tới 180 GeV",
+      "bin": "Từ {from} tới {to} GeV: {n} sự kiện.",
+      "total": "{shown} sự kiện nằm trong khoảng 70–180 GeV, trên tổng số {total} sự kiện đang chọn.",
+      "note": "Trong nhóm này, electron và muon gồm cả phản hạt của chúng. Vạch dọc trên mỗi cột là √N, ước lượng đơn giản cho độ dao động của số đếm. CMS chọn các sự kiện này cho giáo dục và ghi rõ chúng không phù hợp cho phân tích đầy đủ. Biểu đồ không có phần nền dự đoán, nên không thể dùng riêng nó để khẳng định đã tìm thấy Higgs.",
+      "factsTitle": "Đọc biểu đồ thế nào?",
+      "facts": {
+        "mass": {
+          "title": "Ghép lại khối lượng",
+          "text": "Nếu bốn lepton đến từ cùng một hạt, khối lượng bất biến của chúng sẽ gần khối lượng hạt đó. Nhóm quanh 91 GeV ứng với boson Z. Một nhóm nhỏ hơn nằm quanh 125 GeV."
+        },
+        "background": {
+          "title": "Không phải sự kiện nào cũng là Higgs",
+          "text": "Các quá trình khác cũng tạo ra bốn lepton. Nhìn một sự kiện riêng lẻ không thể biết chắc nó đến từ Higgs; phải so cả phân bố với phần nền dự đoán."
+        },
+        "sigma": {
+          "title": "Một gò nhỏ chưa đủ",
+          "text": "Khi số đếm ít, dữ liệu có thể tạo ra gò một cách ngẫu nhiên. Thử đổi độ rộng cột để thấy hình dạng thay đổi. Năm 2012, CMS kết hợp nhiều kênh phân rã và báo cáo mức ý nghĩa 5 sigma; ATLAS cũng công bố quan sát một hạt mới."
+        }
+      },
+      "draft": "Lời giải thích đang ở dạng bản nháp, chờ duyệt. Dữ liệu sự kiện là dữ liệu thật của CMS.",
+      "sourcesTitle": "Nguồn tham khảo"
     }
   },
   "biology": {
@@ -2332,8 +2514,11 @@
       "partABlurb": "Chỉnh lượng diệp lục, carotenoid, anthocyanin trong lá và xem phổ ánh sáng cùng màu lá thay đổi. Năm cơ chế tạo màu, từ lá đốm tới lá ánh lam.",
       "partB": "Chăm cây cảnh",
       "plantsTitle": "Cây mẫu",
-      "partBBlurb": "12 cây cảnh nhỏ dễ mua: cần bao nhiêu sáng, tưới thế nào, có hợp bình kín không, và vì sao lá có màu đó.",
-      "plantsIntro": "Nhu cầu ghi ở đây là mức chung; cây thật tuỳ giống và điều kiện nhà bạn. Lá minh hoạ được tô bằng màu tính từ sắc tố, không phải ảnh chụp."
+      "partBBlurb": "30 cây cảnh dễ gặp: cần bao nhiêu sáng, tưới thế nào, có hợp bình kín không, và vì sao lá có màu đó.",
+      "plantsIntro": "Nhu cầu ghi ở đây là mức chung; cây thật tuỳ giống và điều kiện nhà bạn. Ảnh là ảnh chụp cây thật, bấm vào để xem bản lớn. Cùng một loài, màu lá có thể khác ảnh tuỳ giống và ánh sáng.",
+      "photoBlurb": "Chỉnh ánh sáng, CO₂ và nhiệt độ, xem lá lãi hay lỗ và yếu tố nào đang kìm nó lại.",
+      "careBlurb": "Chọn dấu hiệu bạn thấy để biết nên kiểm tra nguyên nhân nào trước, rồi thử 10 câu hiểu lầm hay sự thật.",
+      "jarBlurb": "Xem CO₂, nước và nhiệt độ trong bình thay đổi suốt 7 ngày, rồi thử chọn cây để dựng bình của bạn."
     },
     "light": {
       "low": "Chịu được ít sáng (góc phòng, xa cửa sổ)",
@@ -2354,7 +2539,135 @@
       "light": "Ánh sáng",
       "water": "Tưới",
       "humidity": "Độ ẩm",
-      "terrarium": "Bình"
+      "terrarium": "Bình",
+      "temperature": "Nhiệt độ",
+      "soil": "Đất",
+      "title": "Bác sĩ cây và những lời đồn",
+      "intro": "Cùng một dấu hiệu có thể có nhiều nguyên nhân. Hãy nhìn lá, sờ đất và xem chỗ đặt cây trước khi vội tưới thêm nước.",
+      "draft": "Nội dung đang ở dạng bản nháp, chờ duyệt. Công cụ chỉ gợi ý các nguyên nhân thường gặp, không thay cho người có chuyên môn.",
+      "doctor": {
+        "title": "Bác sĩ cây",
+        "intro": "Chọn mọi dấu hiệu bạn thấy. Kiểm tra đất rất quan trọng: thiếu nước và úng đều có thể làm cây rũ.",
+        "reset": "Chọn lại",
+        "results": "Nguyên nhân nên kiểm tra trước",
+        "empty": "Chọn ít nhất một dấu hiệu để xem gợi ý.",
+        "unclear": "Chưa đủ dấu hiệu để gợi ý. Hãy kiểm tra thêm đất và chỗ đặt cây.",
+        "try": "Thử:",
+        "because": "Dấu hiệu ủng hộ: {clues}.",
+        "note": "Thứ tự dựa trên cách cộng điểm đơn giản, không phải xác suất. Cây có thể gặp nhiều vấn đề cùng lúc.",
+        "group": {
+          "leaf": "Nhìn lá và thân",
+          "soil": "Kiểm tra đất và rễ",
+          "place": "Chỗ đặt và các chi tiết khác"
+        },
+        "clue": {
+          "yellowLower": "Lá phía dưới vàng",
+          "brownTips": "Chóp hoặc mép lá khô nâu",
+          "drooping": "Cây rũ xuống",
+          "bleached": "Mảng lá bạc màu hoặc cháy ở phía có nắng",
+          "leggy": "Thân vươn dài, các lá cách xa nhau",
+          "fading": "Màu hoặc đốm trên lá nhạt dần",
+          "sticky": "Lá dính, có côn trùng hoặc tơ mảnh",
+          "suddenDrop": "Lá rụng nhiều đột ngột",
+          "soggy": "Đất ướt lâu ngày",
+          "boneDry": "Đất khô cứng, chậu nhẹ",
+          "mushy": "Gốc hoặc rễ mềm, sẫm màu, có mùi",
+          "gnats": "Có ruồi nhỏ bay quanh đất",
+          "dim": "Đặt xa cửa sổ hoặc chỗ tối",
+          "directSun": "Nắng chiếu thẳng vào lá",
+          "airCon": "Gần điều hoà hoặc lò sưởi",
+          "draught": "Gần gió lạnh hoặc vừa bị lạnh",
+          "onlyOldest": "Chỉ một hai lá già nhất bị, lá mới vẫn khoẻ"
+        },
+        "cause": {
+          "overwatering": {
+            "name": "Úng nước",
+            "why": "Đất ướt lâu thiếu không khí, rễ yếu hoặc thối nên không hút được nước.",
+            "fix": "ngừng tưới, kiểm tra lỗ thoát nước; nếu rễ thối, cắt phần hỏng và thay đất thoáng."
+          },
+          "underwatering": {
+            "name": "Thiếu nước",
+            "why": "Rễ không lấy đủ nước để bù lượng mất qua lá.",
+            "fix": "tưới đẫm cho nước chảy ra đáy chậu, rồi đổ nước thừa trong đĩa."
+          },
+          "lowLight": {
+            "name": "Thiếu sáng",
+            "why": "Lá tạo ít đường, thân vươn dài tìm ánh sáng.",
+            "fix": "đưa cây tới gần cửa sổ hoặc dùng đèn trồng cây, và cho cây quen dần."
+          },
+          "sunburn": {
+            "name": "Cháy nắng",
+            "why": "Ánh sáng quá mạnh làm hỏng mô lá, nhất là khi vừa chuyển từ chỗ tối ra.",
+            "fix": "tránh nắng gắt, rồi tăng sáng từ từ. Phần cháy sẽ không xanh lại."
+          },
+          "dryAir": {
+            "name": "Không khí khô",
+            "why": "Mép và chóp lá mất nước nhanh hơn lượng nước cây đưa tới. Muối trong đất hoặc nước tưới cũng có thể gây dấu hiệu tương tự.",
+            "fix": "tránh luồng gió điều hoà, dùng máy tạo ẩm cho cây ưa ẩm và kiểm tra lượng phân bón."
+          },
+          "cold": {
+            "name": "Lạnh hoặc gió lùa",
+            "why": "Nhiều cây cảnh gốc nhiệt đới bị tổn thương khi lạnh hoặc nhiệt độ đổi đột ngột.",
+            "fix": "tránh gió lạnh và xem mức nhiệt tối thiểu ở thẻ cây."
+          },
+          "pests": {
+            "name": "Côn trùng hại cây",
+            "why": "Rệp và một số côn trùng hút nhựa để lại chất dính; nhện đỏ có thể để lại tơ mảnh.",
+            "fix": "để riêng cây, kiểm tra mặt dưới lá, rửa hoặc lau lá rồi xác định loài trước khi xử lý."
+          },
+          "aging": {
+            "name": "Lá già tự nhiên",
+            "why": "Cây thường bỏ dần vài lá già nhất trong khi lá mới vẫn khoẻ.",
+            "fix": "cắt lá vàng và theo dõi; nếu lá mới cũng bị, hãy kiểm tra lại các nguyên nhân khác."
+          }
+        }
+      },
+      "myths": {
+        "title": "Hiểu lầm hay sự thật về cây?",
+        "intro": "10 câu hay nghe. Đoán trước rồi xem giải thích và nguồn.",
+        "items": {
+          "cleanAir": {
+            "claim": "Vài chậu cây có thể lọc sạch không khí trong nhà.",
+            "explain": "Một tổng quan năm 2019 tính rằng để lọc chất hữu cơ bay hơi nhanh bằng thông gió thông thường, cần khoảng 10 tới 1.000 cây trên mỗi mét vuông sàn. Mở cửa hoặc thông gió hiệu quả hơn."
+          },
+          "redLeaf": {
+            "claim": "Lá đỏ hoặc tím không quang hợp được.",
+            "explain": "Nhiều lá đỏ tím vẫn có diệp lục, chỉ bị anthocyanin che bớt."
+          },
+          "cam": {
+            "claim": "Một số cây lấy CO₂ chủ yếu vào ban đêm.",
+            "explain": "Cây CAM, như ngọc bích, mở khí khổng chủ yếu ban đêm để bớt mất nước và giữ CO₂ đến ban ngày."
+          },
+          "gravel": {
+            "claim": "Lót sỏi dưới đáy chậu giúp đất thoát nước tốt hơn.",
+            "explain": "Nước khó đi từ lớp đất mịn xuống lớp sỏi thô cho tới khi đất phía trên gần như bão hoà, nên vùng ướt còn nằm cao hơn. Hãy dùng chậu có lỗ và đất phù hợp."
+          },
+          "terrarium": {
+            "claim": "Nước trong bình kín có thể được dùng đi dùng lại.",
+            "explain": "Nước bay hơi từ đất và lá, đọng trên thành bình rồi chảy xuống. Bình vẫn cần ánh sáng và thỉnh thoảng phải chăm."
+          },
+          "droop": {
+            "claim": "Cây rũ lá nghĩa là cần tưới thêm.",
+            "explain": "Cây bị úng cũng có thể rũ vì rễ hỏng không hút được nước. Hãy kiểm tra đất trước."
+          },
+          "drops": {
+            "claim": "Giọt nước trên mọi loại lá đều làm cháy lá dưới nắng.",
+            "explain": "Thí nghiệm năm 2010 cho thấy giọt nước trên lá nhẵn không gây cháy nắng. Trên lá có lông sáp giữ giọt nước cách mặt lá thì cháy nắng có thể xảy ra."
+          },
+          "lean": {
+            "claim": "Cây có thể mọc nghiêng về phía ánh sáng.",
+            "explain": "Đó là tính hướng sáng: phía khuất sáng dài ra nhanh hơn nên thân cong về phía sáng. Xoay chậu giúp cây mọc cân hơn."
+          },
+          "bedroom": {
+            "claim": "Đặt vài chậu cây trong phòng ngủ sẽ làm ta thiếu oxy.",
+            "explain": "Ban đêm cây có hô hấp, nhưng vài chậu cây dùng ít oxy hơn nhiều so với một người."
+          },
+          "leggy": {
+            "claim": "Cây thiếu sáng có thể cao nhanh nhưng yếu hơn.",
+            "explain": "Cây vươn dài tìm ánh sáng, nên thân mảnh và lá thưa. Cao nhanh không có nghĩa là khoẻ."
+          }
+        }
+      }
     },
     "whyColor": "Vì sao lá màu này?",
     "source": "Nguồn",
@@ -2406,8 +2719,8 @@
           "body": "Ở vùng trắng hay vàng, tế bào thiếu diệp lục, thường do một lớp tế bào khác về di truyền. Không còn sắc tố thì mọi màu bị hắt lại thành trắng; còn carotenoid thì ra vàng. Vùng này không quang hợp, nên cây lá đốm lớn chậm hơn và cần sáng hơn."
         },
         "structural": {
-          "title": "Màu cấu trúc: ánh lam",
-          "body": "Giống bong bóng xà phòng hay cánh bướm: các lớp mỏng cỡ bước sóng ánh sáng làm ánh sáng giao thoa và tăng cường màu lam. Màu đổi khi nhìn nghiêng, và không chiết ra được như chất màu."
+          "title": "Màu cấu trúc: ánh lam, mảng bạc",
+          "body": "Giống bong bóng xà phòng hay cánh bướm: các lớp mỏng cỡ bước sóng ánh sáng làm ánh sáng giao thoa và tăng cường màu lam. Màu đổi khi nhìn nghiêng, và không chiết ra được như chất màu. Mảng bạc trên lá một số cây như thu hải đường cũng do cấu trúc, nhưng theo cách khác: khoảng khí nhỏ dưới bề mặt lá tán xạ ánh sáng."
         },
         "condition": {
           "title": "Màu đổi theo điều kiện",
@@ -2439,7 +2752,208 @@
           "answer": "b",
           "explain": "Các nhà nghiên cứu thấy ánh lam chỉ hiện khi cây sống gần như trong tối và nhạt dần ngoài sáng: cấu trúc này giúp thu ánh sáng yếu, ở chỗ sáng thì không cần nữa."
         }
-      }
+      },
+      "photoCaption": "Ảnh thật để so với lá vẽ phía trên; màu trong ảnh còn tuỳ ánh sáng và máy ảnh."
+    },
+    "photo": {
+      "title": "Nhà máy lá: quang hợp",
+      "intro": "Lá dùng năng lượng ánh sáng để biến CO₂ và nước thành đường, đồng thời vẫn hô hấp và thải CO₂. Cây chỉ lớn được khi phần lấy vào nhiều hơn phần thải ra.",
+      "labTitle": "Vận hành nhà máy lá",
+      "labIntro": "Kéo từng thanh và tìm yếu tố đang kìm lá lại. Khi ánh sáng là chỗ nghẽn, thêm CO₂ giúp ít hơn; khi lá đã đủ sáng, thêm ánh sáng gần như vô ích.",
+      "presets": "Thử nhanh",
+      "preset": {
+        "night": "Ban đêm",
+        "corner": "Góc phòng tối",
+        "window": "Gần cửa sổ",
+        "noon": "Nắng trưa",
+        "greenhouse": "Nhà kính giàu CO₂",
+        "heat": "Nắng nóng 42 °C"
+      },
+      "factor": {
+        "light": "Ánh sáng",
+        "co2": "CO₂",
+        "temp": "Nhiệt độ lá"
+      },
+      "unit": {
+        "light": "µmol/m²/s",
+        "co2": "ppm",
+        "temp": "°C"
+      },
+      "color": "Màu ánh sáng",
+      "colors": {
+        "white": "Trắng",
+        "red": "Đỏ",
+        "blue": "Xanh lam",
+        "green": "Xanh lục"
+      },
+      "leaf": "Loại lá",
+      "leaves": {
+        "sun": "Lá ưa sáng",
+        "shade": "Lá ưa bóng"
+      },
+      "net": "Lượng CO₂ lá lấy vào sau khi trừ hô hấp",
+      "netUnit": "µmol CO₂/m²/s",
+      "state": {
+        "gain": "Lá đang có lãi.",
+        "loss": "Lá đang lỗ: thải CO₂ nhiều hơn lấy vào.",
+        "even": "Lá vừa hoà vốn."
+      },
+      "limit": {
+        "lightUp": "Tăng ánh sáng sẽ giúp nhiều nhất.",
+        "co2Up": "Thêm CO₂ sẽ giúp nhiều nhất.",
+        "tempUp": "Làm ấm lá sẽ giúp nhiều nhất.",
+        "tempDown": "Làm mát lá sẽ giúp nhiều nhất.",
+        "none": "Đổi riêng từng yếu tố lúc này không giúp thêm đáng kể."
+      },
+      "respiration": "Hô hấp đang thải {v} µmol CO₂/m²/s.",
+      "breakEven": "Với CO₂, nhiệt độ và màu sáng này, lá cần ít nhất khoảng {v} µmol photon/m²/s để hoà vốn.",
+      "breakEvenNone": "Với CO₂ và nhiệt độ này, sáng mấy lá cũng lỗ.",
+      "axis": "Vẽ đồ thị theo",
+      "chartAria": "Đồ thị lượng CO₂ lá lấy vào sau khi trừ hô hấp, theo {factor}",
+      "readout": "{x}: {y} µmol CO₂/m²/s",
+      "note": "Mô hình Farquhar–von Caemmerer–Berry cho một chiếc lá cây C3, đã đơn giản hoá: khí khổng không đóng khi khô nóng, hai loại lá dùng giá trị điển hình. Cây mọng nước kiểu CAM và cây C4 như ngô hoạt động khác. Vùng đỏ trên đồ thị là lúc lá lỗ.",
+      "q": {
+        "double": {
+          "q": "Lá đang ở giữa nắng trưa. Tăng ánh sáng gấp đôi thì quang hợp thế nào?",
+          "a": "Tăng gấp đôi",
+          "b": "Gần như không tăng",
+          "c": "Dừng hẳn",
+          "answer": "b",
+          "explain": "Lá đã bão hoà ánh sáng. Lúc này chỗ nghẽn là CO₂ và enzyme Rubisco, nên thêm ánh sáng gần như không giúp gì; nắng quá gắt còn có thể làm hại lá."
+        },
+        "dark": {
+          "q": "Trong góc phòng rất tối, cây còn xanh có chắc là đang lớn không?",
+          "a": "Có, còn xanh là còn lớn",
+          "b": "Không, có thể nó đang dùng dần đường dự trữ",
+          "c": "Có, cây lớn nhờ phân bón",
+          "answer": "b",
+          "explain": "Dưới điểm bù ánh sáng, lá hô hấp nhiều hơn quang hợp. Cây vẫn có thể xanh một thời gian nhờ đường dự trữ, rồi yếu dần."
+        }
+      },
+      "factsTitle": "Ít người để ý",
+      "facts": {
+        "green": {
+          "title": "Ánh sáng lục không vô dụng",
+          "text": "Lá phản xạ ánh sáng lục nhiều hơn đỏ và lam, nhưng vẫn hấp thụ phần lớn. Ánh sáng lục còn đi sâu hơn vào lá, tới các tế bào bên dưới."
+        },
+        "shade": {
+          "title": "Lá ưa bóng sống tiết kiệm",
+          "text": "Lá ưa bóng hô hấp ít nên hoà vốn ở chỗ tối hơn. Đổi lại, nó sớm bão hoà và không tận dụng được nắng gắt."
+        },
+        "rubisco": {
+          "title": "Rubisco hay bắt nhầm",
+          "text": "Rubisco đôi khi gắn oxy thay vì CO₂, khiến lá mất một phần CO₂ đã cố định. Trời càng nóng, lỗi này càng nhiều. Nó gọi là hô hấp sáng."
+        },
+        "night": {
+          "title": "Ban đêm cây cũng thải CO₂",
+          "text": "Khi trời tối, cây hô hấp và thải CO₂. Vài chậu cây trong phòng ngủ thải ít hơn nhiều so với một người đang ngủ."
+        }
+      },
+      "draft": "Nội dung đang ở dạng bản nháp, chờ duyệt. Số liệu là kết quả của một mô hình đơn giản hoá, không phải số đo trên cây của bạn."
+    },
+    "minTemp": "Nên giữ trên khoảng {c} °C",
+    "soil": {
+      "standard": "Đất trồng thường, giữ ẩm nhưng thoát nước",
+      "airy": "Đất tơi thoáng, trộn vỏ cây hoặc đá trân châu (perlite)",
+      "gritty": "Đất nhiều sỏi hoặc cát, thoát nước nhanh",
+      "none": "Không cần đất"
+    },
+    "dryness": {
+      "moist": "Giữ đất hơi ẩm đều",
+      "topsoil": "Tưới khi đất mặt khô",
+      "dry": "Để khô hẳn rồi mới tưới"
+    },
+    "filter": {
+      "light": "Chỗ đặt",
+      "dryness": "Cách tưới",
+      "terrarium": "Bình",
+      "all": "Tất cả",
+      "count": "{n}/{total} cây",
+      "clear": "Bỏ lọc"
+    },
+    "jar": {
+      "title": "Bình cây: một thế giới nhỏ",
+      "intro": "Trong bình kín, nước đi theo một vòng và CO₂ đổi theo ngày đêm. Thử đổi nắp, ánh sáng, lượng lá và nước để xem bình thay đổi thế nào.",
+      "q": {
+        "q": "Trong bình kín, đèn bật vài giờ thì CO₂ thường thay đổi thế nào?",
+        "a": "Gần như không đổi",
+        "b": "Giảm rõ rệt",
+        "c": "Tăng liên tục",
+        "answer": "b",
+        "explain": "Nếu đủ sáng, lá lấy CO₂ nhanh hơn đất và lá thải ra. Bình nhỏ nên CO₂ giảm rất nhanh. Đèn tắt, CO₂ tăng lại."
+      },
+      "labTitle": "Bình cây trong 7 ngày",
+      "labIntro": "Bình 5 lít đặt trong phòng 24 °C, đèn bật 12 giờ rồi tắt 12 giờ mỗi ngày. Dải nền sẫm trên đồ thị là lúc đèn tắt.",
+      "lid": "Nắp",
+      "lids": {
+        "sealed": "Đóng kín",
+        "ajar": "Hé nắp",
+        "open": "Không nắp"
+      },
+      "slider": {
+        "light": "Ánh sáng khi đèn bật",
+        "leafCm2": "Tổng diện tích lá",
+        "waterMl": "Nước trong đất lúc đầu"
+      },
+      "unit": {
+        "light": "µmol/m²/s",
+        "leafCm2": "cm²",
+        "waterMl": "mL"
+      },
+      "advice": {
+        "hot": "Quá nóng: ánh sáng mạnh làm trong bình vượt 32 °C. Đưa bình ra khỏi nắng trực tiếp.",
+        "dark": "Quá tối: phần lá lấy vào ban ngày không đủ bù hô hấp ban đêm. Cần thêm ánh sáng.",
+        "drying": "Đang khô dần: sau 7 ngày mất hơn 30% nước. Cần tưới thêm hoặc đậy kín hơn.",
+        "balanced": "Khá cân bằng: không quá nóng, đủ sáng và giữ được phần lớn nước trong 7 ngày."
+      },
+      "readout": "Ngày {day}, giờ {h} từ lúc bật đèn: CO₂ {co2} ppm, độ ẩm {rh}%, {temp} °C, nước trong đất {soil} mL, nước trên kính {glass} mL.",
+      "chart": {
+        "co2": "CO₂ (ppm)",
+        "water": "Nước trong đất và trên kính (mL)",
+        "temp": "Nhiệt độ (°C)"
+      },
+      "chartAria": "Đồ thị trong 7 ngày: {name}",
+      "day": "Ngày {n}",
+      "note": "Mô hình đơn giản hoá để thấy xu hướng: coi không khí trộn đều, đất thải CO₂ với tốc độ cố định. Tốc độ trao đổi khí, bay hơi và nóng lên là ước lượng, không phải số đo trên bình thật.",
+      "builder": {
+        "title": "Tự dựng bình",
+        "intro": "Chọn kiểu bình và các cây để xem chúng có hợp nhau không. Đây là gợi ý ban đầu, chưa tính kích thước và tốc độ lớn của cây.",
+        "kind": "Kiểu bình",
+        "kinds": {
+          "closed": "Bình kín",
+          "open": "Bình hở"
+        },
+        "pick": "Đã chọn {n}/{max} cây",
+        "plants": "Chọn cây",
+        "empty": "Chọn ít nhất một cây.",
+        "ok": "Không thấy điểm nào lệch về loại bình, ánh sáng và cách tưới.",
+        "issue": {
+          "unsuitable": "{plant} nên trồng trong chậu riêng.",
+          "tooHumid": "{plant} hợp bình hở hơn bình kín.",
+          "light": "Nhu cầu ánh sáng của các cây quá khác nhau.",
+          "water": "Có cây cần đất ẩm đều, có cây cần đất khô hẳn giữa hai lần tưới."
+        }
+      },
+      "factsTitle": "Điều gì đang diễn ra trong bình?",
+      "facts": {
+        "co2": {
+          "title": "CO₂ đổi theo ngày đêm",
+          "text": "Khi đủ sáng, cây lấy CO₂. Trong bóng tối, cây và vi sinh vật trong đất thải CO₂."
+        },
+        "water": {
+          "title": "Vòng nước thu nhỏ",
+          "text": "Nước bay hơi từ đất và thoát qua lá, đọng trên kính rồi chảy về đất. Kính lúc nào cũng mờ nước có thể là dấu hiệu bình quá ẩm."
+        },
+        "sun": {
+          "title": "Nắng có thể làm bình quá nóng",
+          "text": "Ánh sáng đi qua kính và làm ấm bên trong, còn nắp kín cản khí nóng thoát ra. Vì vậy không nên đặt bình kín dưới nắng trực tiếp."
+        },
+        "ward": {
+          "title": "Từ bình kính tới những chuyến tàu",
+          "text": "Thế kỷ 19, bác sĩ Nathaniel Bagshaw Ward ở London phổ biến thùng kính kín để trồng cây. \"Thùng Ward\" giúp cây sống sót trong những chuyến tàu biển dài."
+        }
+      },
+      "draft": "Nội dung đang ở dạng bản nháp, chờ duyệt. Kết quả của mô hình chỉ cho thấy xu hướng."
     }
   },
   "astronomy": {
@@ -2456,9 +2970,8 @@
       "intro": "Bầu trời là chiếc đồng hồ và cuốn lịch đầu tiên của loài người. Mảng này bắt đầu từ một thứ ai cũng biết tên mà ít ai biết gốc: 12 cung hoàng đạo.",
       "zodiacBlurb": "Mặt Trời đi qua dải sao nào trong năm, vì sao người Babylon chia thành 12 phần, và những thứ trên trời thật sự nằm ở đâu.",
       "skyBlurb": "Trục Trái Đất lắc rất chậm: điểm xuân phân đã trôi sang chòm khác, sao Bắc Cực cũng đổi. Nhập ngày sinh để xem bầu trời hôm đó.",
-      "comingTitle": "Sắp có",
-      "coming": "Lịch sử 12 cung qua hiện vật thật (bảng đất sét Babylon, hoàng đạo Dendera…) và các biến thể ở Ấn Độ, Trung Hoa, Việt Nam.",
-      "testsBlurb": "Các phép thử khoa học với chiêm tinh: thí nghiệm mù đôi, song sinh thời gian, tháng sinh, lực hút của bác sĩ và hiệu ứng Forer."
+      "testsBlurb": "Các phép thử khoa học với chiêm tinh: thí nghiệm mù đôi, song sinh thời gian, tháng sinh, lực hút của bác sĩ và hiệu ứng Forer.",
+      "historyBlurb": "Từ bảng đất sét Babylon tới vòng Dendera, 28 tú và năm con mèo, kể qua ảnh hiện vật thật."
     },
     "con": {
       "Ari": "Bạch Dương",
@@ -2576,7 +3089,10 @@
         }
       },
       "nextTitle": "Đọc tiếp",
-      "nextText": "Vì sao ngày 1/1 không còn là Ma Kết? Bầu trời đã đổi từ thời người Babylon đặt tên cung."
+      "nextText": "Vì sao ngày 1/1 không còn là Ma Kết? Bầu trời đã đổi từ thời người Babylon đặt tên cung.",
+      "historyNext": "Ai nghĩ ra 12 cung, và chúng đã đi khắp thế giới thế nào?",
+      "galleryTitle": "Gương mặt của 12 cung",
+      "galleryIntro": "Các hình này lấy từ Urania's Mirror, bộ 32 thẻ chòm sao do Sidney Hall khắc, ra mắt năm 1824. Trên thẻ gốc, các ngôi sao được đục lỗ: soi lên đèn là thấy chòm sao. Vài thẻ vẽ thêm chòm bên cạnh, có chòm ngày nay không còn dùng, như Musca Borealis (con ruồi) phía trên Bạch Dương. Bấm vào một thẻ để xem nguồn gốc của cung."
     },
     "sky": {
       "title": "Bầu trời đã đổi từ thời Babylon",
@@ -2713,8 +3229,8 @@
           "twins": {
             "title": "Dean & Kelly 2003: \"song sinh thời gian\"",
             "where": "Journal of Consciousness Studies 10 (6–7)",
-            "method": "Dùng dữ liệu theo dõi suốt đời của hơn 2.000 người sinh ở London tháng 3 năm 1958, nhiều người chào đời cách nhau chỉ vài phút, nên có lá số gần như y hệt. So hơn 100 đặc điểm: trí tuệ, tính cách, nghề nghiệp, sức khoẻ, hôn nhân…",
-            "result": "Những người sinh gần nhau không giống nhau hơn người sinh cách xa. Geoffrey Dean từng là nhà chiêm tinh trước khi làm nghiên cứu này."
+            "method": "Dùng dữ liệu của 2.101 người sinh ở London từ ngày 3 đến 9/3/1958, trung bình cách nhau 4,8 phút nên lá số gần như giống hệt. So 110 đặc điểm đo lúc 11, 16 và 23 tuổi: IQ, tính cách, thể chất, nghề nghiệp, hôn nhân…",
+            "result": "Người sinh gần nhau không giống nhau hơn mức ngẫu nhiên: mối tương quan gần như bằng 0. Geoffrey Dean từng là nhà chiêm tinh trước khi làm nghiên cứu này."
           },
           "hartmann": {
             "title": "Hartmann và cộng sự 2006: hơn 15.000 người",
@@ -2725,7 +3241,7 @@
           "selfattr": {
             "title": "Eysenck: khi người ta biết cung của mình",
             "where": "Mayo, White & Eysenck 1978; Eysenck & Nias 1982",
-            "method": "Nghiên cứu đầu tiên với khoảng 2.000 người thấy người sinh cung \"dương\" hướng ngoại hơn một chút, đúng như chiêm tinh nói. Các nghiên cứu sau tách người biết chiêm tinh khỏi người không biết.",
+            "method": "Nghiên cứu đầu tiên với 2.324 người thấy người sinh cung \"dương\" hướng ngoại hơn một chút, đúng như chiêm tinh nói. Các nghiên cứu sau tách người biết chiêm tinh khỏi người không biết.",
             "result": "Liên hệ chỉ xuất hiện ở người biết đặc điểm \"của cung mình\". Họ vô tình tự mô tả cho khớp. Đây gọi là tự quy gán: chiêm tinh có tác động thật, nhưng qua niềm tin chứ không qua hành tinh."
           },
           "mars": {
@@ -2752,8 +3268,8 @@
         "title": "3. Tháng sinh có ảnh hưởng thật, nhưng không phải cung",
         "intro": "Một số thứ thật sự khác nhau theo tháng sinh. Câu hỏi là do cung hay do điều gì khác đi cùng tháng sinh.",
         "boland": {
-          "title": "1,7 triệu hồ sơ bệnh án",
-          "text": "Boland và cộng sự (2015) xét hồ sơ của khoảng 1,7 triệu bệnh nhân ở New York và thấy 55 bệnh có liên hệ với tháng sinh. Nhiều liên hệ khớp với điều kiện lúc mang thai và sơ sinh: ánh nắng, phấn hoa, mùa cúm."
+          "title": "1,75 triệu hồ sơ bệnh án",
+          "text": "Boland và cộng sự (2015) xét hồ sơ của khoảng 1,75 triệu bệnh nhân ở New York và thấy 55 bệnh có liên hệ với tháng sinh. Nhóm tác giả cho rằng những yếu tố theo mùa ở giai đoạn phát triển sớm có thể góp phần. Đây là mối liên hệ thống kê, chưa chứng minh được nguyên nhân."
         },
         "rae": {
           "title": "Hiệu ứng tuổi tương đối",
@@ -2836,6 +3352,244 @@
       "summaryTitle": "Tóm lại",
       "summary": "Qua các phép thử có kiểm soát, cung và lá số không dự đoán được tính cách hay số phận tốt hơn đoán mò. Những tác động thật mà người ta gán cho cung đến từ mùa sinh, ngày chốt lứa tuổi, hoặc từ chính niềm tin của người đọc. Điều đó không làm 12 cung kém thú vị: chúng là một trong những hệ đo bầu trời lâu đời nhất của loài người.",
       "sources": "Nguồn"
+    },
+    "history": {
+      "title": "Lịch sử 12 cung hoàng đạo",
+      "intro": "12 cung ra đời từ nhu cầu làm lịch và theo dõi hành tinh ở Lưỡng Hà, rồi đi qua Ai Cập, Hy Lạp, Ấn Độ, thế giới Hồi giáo và châu Âu. Mỗi ảnh ở đây là ảnh chụp hoặc bản quét hiện vật thật, không có ảnh dựng hay ảnh do AI tạo.",
+      "q": {
+        "aries": {
+          "q": "Trong danh mục sao MUL.APIN của Babylon, các sao của chòm Bạch Dương ngày nay mang hình gì?",
+          "a": "Con cừu đực",
+          "b": "Người làm thuê",
+          "c": "Cái cày",
+          "answer": "b",
+          "explain": "Tên của nó là LÚ.ḪUN.GÁ, \"Người làm thuê\" (người làm đồng). Hình con cừu thay thế về sau, có lẽ vì chòm này ngày càng gắn với Dumuzi, vị thần chăn cừu. \"Cái cày\" (MUL.APIN) là một chòm khác, đứng đầu danh mục."
+        }
+      },
+      "timelineTitle": "Hành trình qua các hiện vật",
+      "timelineIntro": "Xếp theo thời gian của hiện vật. Bấm vào ảnh để xem bản lớn.",
+      "signsTitle": "12 cung: tên gốc và ngày thật",
+      "signsIntro": "Tên chữ hoa là tên chòm trong MUL.APIN, viết bằng chữ tượng hình Sumer dùng trong văn bản Babylon. Ngày được tính cho năm nay. Mỗi cung có một thẻ chòm sao Urania's Mirror (ra mắt năm 1824) và một ảnh chụp bầu trời thật; đường nối và tên chòm trên ảnh do tác giả vẽ thêm.",
+      "signDates": "Ngày theo tử vi",
+      "realDates": "Mặt Trời ở chòm này",
+      "brightest": "Sao sáng nhất của chòm",
+      "variantsTitle": "Các biến thể",
+      "variantsIntro": "Nhiều nền văn minh cũng chia bầu trời hay thời gian thành từng phần, nhưng không phải hệ nào cũng theo đường đi của Mặt Trời.",
+      "draft": "Niên đại của nhiều hiện vật cổ là ước tính và có thể còn tranh luận.",
+      "nextText": "Từ công cụ làm lịch, 12 cung trở thành công cụ bói toán. Khi đem ra thử nghiệm, chiêm tinh cho kết quả thế nào?",
+      "items": {
+        "kudurru": {
+          "when": "Thế kỷ 12 TCN",
+          "title": "Biểu tượng thần linh trên bia đá",
+          "text": "Kudurru là bia ghi việc vua ban đất, khắc biểu tượng các vị thần để bảo vệ thoả thuận. Trăng lưỡi liềm, ngôi sao và Mặt Trời nằm trên đỉnh tấm bia này. Một số hình trên các kudurru, như dê-cá, giống các chòm sao về sau, nhưng giới nghiên cứu chưa thống nhất chúng có phải là chòm sao hay không."
+        },
+        "mulapin": {
+          "when": "Khoảng 1000 TCN",
+          "title": "MUL.APIN: 17 hoặc 18 chòm, chưa phải 12",
+          "text": "MUL.APIN được soạn khoảng năm 1000 TCN, liệt kê 66 sao và chòm sao. Trên đường đi của Mặt Trăng có tới 17 hoặc 18 chòm. Văn bản này dùng một năm lý tưởng gồm 12 tháng, mỗi tháng 30 ngày; về sau, 12 cung 30° được chia theo mẫu đó. Bản chép cổ nhất tìm thấy có niên đại 686 TCN."
+        },
+        "twelve": {
+          "when": "Khoảng 409–398 TCN",
+          "title": "Mười hai cung đều nhau ra đời",
+          "text": "Cuối thế kỷ 5 TCN, khi Babylon thuộc đế quốc Ba Tư, các nhà thiên văn chia hoàng đạo thành 12 cung 30°. Tính toán hiện đại đặt thời điểm này trong khoảng 409–398 TCN. Đây là hệ toạ độ bầu trời đầu tiên được biết đến, giúp ghi và dự đoán vị trí hành tinh bằng con số. Người Babylon neo các cung vào những ngôi sao cố định, không neo vào điểm xuân phân."
+        },
+        "seleucid": {
+          "when": "Khoảng 330–138 TCN",
+          "title": "Từ điềm báo cho vua tới vận mệnh mỗi người",
+          "text": "Bảng đất sét từ Uruk này chứa các điềm báo: một số dự đoán cuộc đời theo lúc sinh, số khác về việc nước. Cùng với các lá số Babylon, những văn bản như vậy cho thấy hoàng đạo đã bắt đầu được dùng để nói về từng cá nhân."
+        },
+        "dendera": {
+          "when": "Khoảng 50 TCN",
+          "title": "Vòng hoàng đạo Dendera",
+          "text": "Phù điêu trên trần một nhà nguyện thờ Osiris trong đền Hathor. Cừu, bò, bọ cạp và dê-cá gần với hình Hy Lạp–La Mã, còn Bảo Bình là thần lũ Hapi đổ nước từ hai chiếc bình. Vị trí các hành tinh và hai lần thực được khắc trên đó giúp định tuổi bức phù điêu khoảng 50 TCN. Năm 1821, nó bị cắt rời bằng cưa và thuốc súng để chở về Paris."
+        },
+        "farnese": {
+          "when": "Khoảng năm 150",
+          "title": "Bầu trời trên vai Atlas",
+          "text": "Đây là một trong những hình ảnh cổ nhất còn lại về thiên cầu với các chòm sao Hy Lạp: quả cầu khắc 41 hoặc 42 trong 48 chòm cổ điển, như nhìn từ bên ngoài bầu trời. Có giả thuyết cho rằng hình khắc dựa trên dữ liệu của Hipparchus, nhưng giả thuyết này bị phản bác mạnh."
+        },
+        "ptolemy": {
+          "when": "Thế kỷ 2",
+          "title": "Ptolemy gắn cung với mùa",
+          "text": "Ptolemy giải thích rõ hoàng đạo \"nhiệt đới\": các cung bắt đầu từ điểm xuân phân, không theo chòm sao cùng tên. Ông biết về tuế sai nhờ Hipparchus. Cuốn Tetrabiblos của ông đặt nền cho chiêm tinh phương Tây, nên tử vi phương Tây ngày nay vẫn dùng cách chia này."
+        },
+        "bethalpha": {
+          "when": "Thế kỷ 6",
+          "title": "Hoàng đạo trên sàn hội đường Do Thái",
+          "text": "Sàn khảm của hội đường Beth Alpha có thần Mặt Trời Helios trên cỗ xe bốn ngựa, xung quanh là 12 cung ghi tên tiếng Hebrew, bốn góc là bốn mùa. Các nhà nghiên cứu vẫn tranh luận vì sao hình này xuất hiện ở nhiều hội đường: để làm lịch, vì tín ngưỡng hay chỉ để trang trí."
+        },
+        "sufi": {
+          "when": "Sách thế kỷ 10, bản chép 1100–1125",
+          "title": "Al-Sufi và Sách các ngôi sao cố định",
+          "text": "Các nhà thiên văn thời Abbas dịch sách Hy Lạp sang tiếng Ả Rập rồi tự quan sát để sửa số liệu của Ptolemy. Al-Sufi mô tả 48 chòm sao, chia thành chòm hoàng đạo, chòm phía bắc và chòm phía nam. Trang trong ảnh nói về Bắc Miện và Mục Phu. Nhiều sao vẫn mang tên gốc Ả Rập, như Deneb Algedi (\"đuôi con dê\")."
+        },
+        "chartres": {
+          "when": "Thế kỷ 13",
+          "title": "12 cung trong nhà thờ lớn Chartres",
+          "text": "Cửa kính này ghép các cung với công việc từng tháng trong năm, như một cuốn lịch nhà nông. Riêng tháng Giêng là Janus hai mặt, nhìn về cả năm cũ lẫn năm mới. Với người thời đó, hoàng đạo trước hết là cách đánh dấu thời gian."
+        },
+        "prague": {
+          "when": "Từ năm 1410",
+          "title": "Đồng hồ thiên văn Praha",
+          "text": "Vòng hoàng đạo trên mặt đồng hồ quay để chỉ vị trí Mặt Trời trên hoàng đạo. Nó nằm lệch tâm vì mặt đồng hồ dùng phép chiếu lập thể từ cực Bắc. Phần cổ nhất của đồng hồ có từ năm 1410."
+        },
+        "tresriches": {
+          "when": "Đầu thế kỷ 15",
+          "title": "Cơ thể người theo 12 cung",
+          "text": "Trong sách kinh Très Riches Heures của Công tước xứ Berry, mỗi cung ứng với một phần cơ thể, từ Bạch Dương ở đầu tới Song Ngư ở chân. Y học trung cổ từng dùng cách ghép này, nhưng nó không có cơ sở khoa học."
+        },
+        "bayer": {
+          "when": "1603",
+          "title": "Xà Phu trong atlas Uranometria",
+          "text": "Johann Bayer vẽ Xà Phu, người giữ rắn, trong atlas sao Uranometria. Đây là một trong 48 chòm của Ptolemy, nên chòm hoàng đạo \"thứ 13\" đã được biết tới từ gần 2.000 năm trước. Nó chưa bao giờ là một trong 12 cung đều nhau."
+        },
+        "kepler": {
+          "when": "1608",
+          "title": "Kepler luận giải lá số",
+          "text": "Johannes Kepler, người tìm ra các định luật chuyển động của hành tinh, cũng từng lập lá số. Trang này thuộc bản luận giải đầu tiên ông viết cho Wallenstein, về sau là một vị tướng nổi tiếng; ghi chú bên lề là của chính Wallenstein. Khi đó, thiên văn và chiêm tinh chưa tách hẳn nhau."
+        }
+      },
+      "photos": {
+        "kudurru": "Kudurru của vua Meli-Shipak, Bảo tàng Louvre (Sb 22)",
+        "mulapin": "Mảnh bảng MUL.APIN thời Tân Babylon, Bảo tàng Louvre (AO 7540)",
+        "seleucid": "Bảng đất sét thời Seleukos từ Uruk, có khắc một hình tròn, Bảo tàng Hoàng gia Nghệ thuật và Lịch sử, Bỉ (O 176)",
+        "dendera": "Vòng hoàng đạo Dendera, Bảo tàng Louvre (E 13482)",
+        "farnese": "Tượng Atlas Farnese, Bảo tàng Khảo cổ Quốc gia Napoli",
+        "bethalpha": "Sàn khảm hội đường Beth Alpha, Israel; vòng hoàng đạo ở phía trên",
+        "sufi": "Sách các ngôi sao cố định của al-Sufi, bản chép ở Iraq, 1100–1125",
+        "chartres": "Cửa kính Hoàng đạo, Nhà thờ Đức Bà Chartres, Pháp",
+        "prague": "Mặt thiên văn của đồng hồ Praha, Séc",
+        "tresriches": "Người hoàng đạo, anh em nhà Limbourg, sách Très Riches Heures",
+        "bayer": "Chòm Xà Phu trong Uranometria của Johann Bayer, 1603",
+        "kepler": "Một trang trong bản luận giải của Kepler cho Wallenstein, 1608",
+        "jaipur": "Các đồng hồ Rashi Yantra ở đài thiên văn Jantar Mantar, Jaipur, Ấn Độ",
+        "dunhuang": "Bản đồ sao Đôn Hoàng, khoảng năm 700, Thư viện Anh (Or.8210/S.3326)",
+        "suzhou": "Bản dập bản đồ sao Tô Châu, có vạch chia 28 tú",
+        "tang": "Tượng tuỳ táng thời Đường: rồng, rắn, dê và gà, Bảo tàng Thủ đô Bắc Kinh",
+        "cat": "Tượng mèo mừng Tết Tân Mão 2011, đường hoa Nguyễn Huệ, TP.HCM",
+        "ewer": "Đế bình đồng thau khảm bạc và đồng, trang trí các cung hoàng đạo, có thể làm ở Iran, nửa đầu thế kỷ 13 (The Met 91.1.530); thấy rõ Thiên Bình ở giữa"
+      },
+      "signs": {
+        "aries": {
+          "meaning": "Người làm thuê",
+          "text": "Hình con cừu chỉ xuất hiện về sau, có lẽ do chòm này gắn với Dumuzi, vị thần chăn cừu."
+        },
+        "taurus": {
+          "meaning": "Bò của Trời",
+          "text": "Cũng là tên con quái vật trong sử thi Gilgamesh. Trong MUL.APIN, danh sách chòm trên đường Mặt Trăng bắt đầu từ cụm Thất Nữ (Pleiades), nay thuộc chòm này."
+        },
+        "gemini": {
+          "meaning": "Cặp song sinh lớn",
+          "text": "Tên đã có từ các nguồn thời Cổ Babylon. Người Hy Lạp về sau gọi hai sao sáng nhất là Castor và Pollux."
+        },
+        "cancer": {
+          "meaning": "Con tôm hoặc cua",
+          "text": "Chòm mờ nhất trong 12 chòm. Khoảng 2.000 năm trước, Mặt Trời ở gần đây vào hạ chí; chí tuyến Bắc vì thế có tên tiếng Anh là Tropic of Cancer."
+        },
+        "leo": {
+          "meaning": "Sư tử",
+          "text": "Hình sư tử được giữ gần như nguyên vẹn từ Lưỡng Hà tới nay. Sao Regulus nằm rất gần hoàng đạo nên đôi khi bị Mặt Trăng che."
+        },
+        "virgo": {
+          "meaning": "Luống cày",
+          "text": "Tên gốc gắn với đồng ruộng. Sao sáng nhất là Spica, tiếng Latin nghĩa là bông lúa, vẫn giữ dấu vết đó."
+        },
+        "libra": {
+          "meaning": "Cái cân",
+          "text": "Người Babylon vừa gọi là cái cân, vừa gọi là càng của Bọ Cạp. Hai sao chính nay vẫn mang tên Ả Rập nghĩa là \"càng phía nam\" và \"càng phía bắc\"."
+        },
+        "scorpio": {
+          "meaning": "Con bọ cạp",
+          "text": "Hình bọ cạp gần như không đổi. Phần hoàng đạo thuộc chòm này theo ranh giới IAU rất ngắn, nên Mặt Trời chỉ ở đây khoảng một tuần."
+        },
+        "sagittarius": {
+          "meaning": "Thần Pabilsag",
+          "text": "Pabilsag là một vị thần Lưỡng Hà, về sau được vẽ thành người bắn cung nửa người nửa thú. Tâm Ngân Hà nằm theo hướng chòm này."
+        },
+        "capricorn": {
+          "meaning": "Dê-cá",
+          "text": "Hình nửa dê nửa cá là biểu tượng của thần Ea, đã có trên con dấu từ khoảng thế kỷ 21 TCN."
+        },
+        "aquarius": {
+          "meaning": "Người Vĩ Đại",
+          "text": "Thường được hiểu là thần Ea với dòng nước tuôn chảy. Ở Dendera, hình này trở thành thần lũ Hapi của Ai Cập."
+        },
+        "pisces": {
+          "meaning": "Những cái đuôi",
+          "text": "Vùng này từng gồm những hình khác nhau, trong đó có nữ thần Anunitu. Ngày nay điểm xuân phân nằm trong chòm Song Ngư."
+        }
+      },
+      "variants": {
+        "india": {
+          "title": "Ấn Độ: 12 rashi và 27 nakshatra",
+          "text": "Ấn Độ có 12 cung (rashi) với biểu tượng gần giống Hy Lạp, nhưng neo theo sao chứ không theo mùa. Ngoài ra còn 27 (đôi khi 28) nakshatra dọc hoàng đạo, gắn với đường đi của Mặt Trăng. Ở đài Jantar Mantar, 12 đồng hồ Rashi Yantra dùng để đo toạ độ hoàng đạo, mỗi chiếc ứng với một cung."
+        },
+        "mansions": {
+          "title": "Trung Hoa: 28 tú",
+          "text": "28 tú (xiu) theo dõi Mặt Trăng trong chu kỳ khoảng 27,3 ngày so với nền sao. Chúng rộng hẹp khác nhau và chia thành bốn nhóm 7 tú: Thanh Long, Huyền Vũ, Bạch Hổ, Chu Tước. Bản đồ Đôn Hoàng được xem là atlas sao hoàn chỉnh cổ nhất còn lại; bản đồ Tô Châu vẽ cả hoàng đạo lẫn 28 tú."
+        },
+        "animals": {
+          "title": "12 con giáp: đếm năm, không chia trời",
+          "text": "12 con giáp gắn với 12 địa chi, dùng để đếm năm, tháng và giờ, chứ không phải 12 phần của hoàng đạo. Con số 12 giống nhau không có nghĩa là hai hệ chung nguồn gốc. Hệ này dần định hình và được chuẩn hoá vào thời Hán."
+        },
+        "cat": {
+          "title": "Việt Nam: mèo thay thỏ",
+          "text": "Ở Việt Nam, năm Mão là năm con mèo, còn ở Trung Quốc là năm con thỏ. Một giả thuyết phổ biến là âm chữ Mão (卯) gần với \"mèo\", nhưng chưa có lời giải chắc chắn."
+        },
+        "islamic": {
+          "title": "Thế giới Hồi giáo: 12 cung, 28 trạm Mặt Trăng và tranh luận",
+          "text": "Các nhà thiên văn và chiêm tinh dùng 12 cung; truyền thống Ả Rập còn có các trạm Mặt Trăng (manāzil al-qamar), trong một hệ phổ biến là 28 trạm. Sách của Abu Ma'shar được dịch sang tiếng Latinh từ năm 1133. Nhiều học giả, như Ibn al-Haytham, al-Biruni và Avicenna, đã phản bác chiêm tinh vì cả lý do khoa học lẫn tôn giáo."
+        }
+      },
+      "table": {
+        "caption": "So sánh các hệ",
+        "system": "Hệ",
+        "parts": "Số phần",
+        "follows": "Theo dõi gì",
+        "anchor": "Neo vào đâu",
+        "rows": {
+          "babylon": {
+            "system": "Babylon",
+            "parts": "12 × 30°",
+            "follows": "Mặt Trời, Mặt Trăng, hành tinh",
+            "anchor": "Các sao cố định"
+          },
+          "west": {
+            "system": "Phương Tây (từ Ptolemy)",
+            "parts": "12 × 30°",
+            "follows": "Mặt Trời, Mặt Trăng, hành tinh",
+            "anchor": "Điểm xuân phân"
+          },
+          "rashi": {
+            "system": "Ấn Độ: rashi",
+            "parts": "12 × 30°",
+            "follows": "Mặt Trời, Mặt Trăng, hành tinh",
+            "anchor": "Các sao cố định"
+          },
+          "nakshatra": {
+            "system": "Ấn Độ: nakshatra",
+            "parts": "27 (đôi khi 28)",
+            "follows": "Mặt Trăng",
+            "anchor": "Các sao cố định"
+          },
+          "xiu": {
+            "system": "28 tú",
+            "parts": "28, rộng hẹp khác nhau",
+            "follows": "Mặt Trăng",
+            "anchor": "Các sao mốc"
+          },
+          "animals": {
+            "system": "12 con giáp",
+            "parts": "Chu kỳ 12",
+            "follows": "Năm, tháng, giờ",
+            "anchor": "Lịch, không phải bầu trời"
+          }
+        }
+      },
+      "cardLabel": "Thẻ Urania's Mirror",
+      "skyLabel": "Ảnh chụp bầu trời",
+      "cardAlt": "{name} trên thẻ Urania''s Mirror",
+      "skyAlt": "Ảnh chụp chòm sao ứng với cung {name}, có vẽ thêm đường nối"
     }
   }
 }

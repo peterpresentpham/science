@@ -30,7 +30,7 @@ function Logo() {
 export function SiteHeader({ locale }: { locale: string }) {
   const name = SITE_NAME[locale as keyof typeof SITE_NAME] ?? SITE_NAME.vi;
   return (
-    <header className="sticky top-0 z-30 px-3 pt-3">
+    <header className="site-header sticky top-0 z-30 px-3 pt-3">
       <div className="hud-rail relative mx-auto flex h-14 max-w-[92rem] items-center justify-between gap-4 rounded-2xl border border-border bg-surface/70 px-3 shadow-card backdrop-blur-xl">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo />

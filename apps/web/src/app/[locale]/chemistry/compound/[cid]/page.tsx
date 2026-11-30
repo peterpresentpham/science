@@ -7,11 +7,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { CompoundStructure } from '@/components/compound/CompoundStructure';
 import { breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
 import { FormulaText } from '@/components/tools/FormulaText';
+import { PhotoFigure } from '@/components/ui/Photo';
 import { Link } from '@/i18n/navigation';
 import { BY_CID, compoundName, COMPOUNDS, pubchemUrl, sdfUrl } from '@/lib/compounds';
 import { BY_SLUG, categoryColor } from '@/lib/elements';
 import { formatNumber } from '@/lib/format';
 import { MASSES } from '@/lib/masses';
+import { findPhoto } from '@/lib/photos';
 import { abs, pageMetadata } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -65,6 +67,8 @@ export default async function CompoundPage({
     )
     .slice(0, 8);
 
+  const photo = findPhoto('compounds', String(c.cid));
+
   return (
     <article className="mx-auto max-w-4xl space-y-6">
       <JsonLd
@@ -104,6 +108,19 @@ export default async function CompoundPage({
       <section className="rounded-3xl border border-border bg-surface p-5 shadow-card">
         <CompoundStructure sdfUrl={sdfUrl(c.cid)} dim={c.dim} crystal={c.crystal} name={name} />
       </section>
+
+      {photo && (
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-semibold">{t('photoTitle')}</h2>
+          <PhotoFigure
+            photo={photo}
+            locale={locale === 'vi' ? 'vi' : 'en'}
+            alt={t('photoAlt', { name })}
+            sizes="(min-width: 896px) 52rem, 100vw"
+            className="mx-auto h-auto max-h-96 w-full object-contain"
+          />
+        </section>
+      )}
 
       <section className="rounded-3xl border border-border bg-surface p-5 shadow-card">
         <dl className="grid gap-4 sm:grid-cols-2">

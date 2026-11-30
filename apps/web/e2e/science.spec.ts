@@ -220,7 +220,7 @@ test.describe('Sinh học: khi miễn dịch trục trặc, hiểu lầm, bản 
 test.describe('Sinh học: cây cảnh và màu lá', () => {
   test('plants page lists the example plants and links to the leaf lab', async ({ page }) => {
     await page.goto('/vi/biology/plants/');
-    await expect(page.locator('#plants li[id^="plant-"]')).toHaveCount(12);
+    await expect(page.locator('#plants li[id^="plant-"]')).toHaveCount(30);
     await page.locator('#plant-fittonia').getByRole('link', { name: 'Vì sao lá màu này?' }).click();
     await expect(page).toHaveURL(/\/vi\/biology\/plants\/leaf-colors\/\?plant=fittonia$/);
     const lab = page.getByRole('region', { name: 'Máy quang phổ lá' });
@@ -305,4 +305,134 @@ test.describe('Thiên văn: chiêm tinh và khoa học', () => {
     await forer.getByRole('button', { name: '4', exact: true }).click();
     await expect(forer.getByText(/4,30\/5/)).toBeVisible();
   });
+});
+
+test.describe('Thiên văn: lịch sử 12 cung', () => {
+  test('artefact photos with credits, 12 sign cards and the systems table', async ({ page }) => {
+    await page.goto('/vi/astronomy/zodiac/history/');
+    await expect(page.getByRole('figure')).toHaveCount(18);
+    const dendera = page.getByRole('figure').filter({ hasText: 'Vòng hoàng đạo Dendera' });
+    await expect(dendera.getByRole('link', { name: 'CC0' })).toBeVisible();
+    const photo = dendera.getByRole('img');
+    await photo.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() => photo.evaluate((el) => (el as HTMLImageElement).naturalWidth))
+      .toBeGreaterThan(0);
+    const signs = page.getByRole('list', { name: '12 cung: tên gốc và ngày thật' });
+    await expect(signs.getByRole('heading', { level: 3 })).toHaveCount(12);
+    await expect(signs.getByText('LÚ.ḪUN.GÁ')).toBeVisible();
+    await expect(page.getByRole('table').getByRole('rowheader')).toHaveCount(6);
+  });
+
+  test('the science timeline groups BCE events and links to the zodiac pages', async ({ page }) => {
+    await page.goto('/vi/timeline/');
+    await page.getByRole('button', { name: 'Thiên văn', exact: true }).click();
+    const century = page.getByRole('region', { name: 'Thế kỷ 5 TCN' });
+    await century.getByRole('link', { name: 'Hoàng đạo được chia thành 12 cung' }).click();
+    await expect(page).toHaveURL(/\/vi\/astronomy\/zodiac\/history\/$/);
+  });
+});
+
+test('zodiac quiz is listed with the astronomy tag and starts', async ({ page }) => {
+  await page.goto('/vi/learn/');
+  await page.getByRole('tab', { name: 'Quiz' }).click();
+  const topic = page.getByRole('button', { name: /12 cung hoàng đạo/ });
+  await expect(topic).toContainText('Thiên văn');
+  await expect(topic).toContainText('21 câu');
+  await topic.click();
+  await expect(page.getByText(/Câu 1\/10/)).toBeVisible();
+});
+
+test('plants and zodiac signs show real, credited photos', async ({ page }) => {
+  const loaded = (img: ReturnType<typeof page.locator>) =>
+    img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0);
+
+  await page.goto('/vi/biology/plants/');
+  await expect(page.locator('#plants li[id^="plant-"] img')).toHaveCount(30);
+  const begonia = page.locator('#plant-peacock-begonia');
+  await begonia.scrollIntoViewIfNeeded();
+  await expect.poll(() => loaded(begonia.locator('img'))).toBe(true);
+  await expect(begonia.getByRole('link', { name: 'CC BY-SA 4.0' })).toBeVisible();
+
+  await page.goto('/vi/astronomy/zodiac/');
+  const gallery = page.getByRole('list', { name: 'Gương mặt của 12 cung' });
+  await expect(gallery.locator('img')).toHaveCount(12);
+  await gallery.getByRole('link').first().click();
+  await expect(page).toHaveURL(/\/vi\/astronomy\/zodiac\/history\/?#sign-aries$/);
+  await expect(page.locator('#sign-aries img')).toHaveCount(2);
+});
+
+test('cell, particle and compound pages show real, credited photos', async ({ page }) => {
+  for (const [path, file] of [
+    ['/vi/biology/immunity/cells/?cell=neutrophil', 'cells/neutrophil-'],
+    ['/vi/physics/particle/higgs/', 'particles/higgs-'],
+    ['/vi/chemistry/compound/24462/', 'compounds/24462-'],
+  ] as const) {
+    await page.goto(path);
+    const img = page.locator(`img[src*="/images/photos/${file}"]`).first();
+    await img.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() => img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0))
+      .toBe(true);
+  }
+});
+
+test('the leaf factory names the limiting factor and keeps its state in the URL', async ({
+  page,
+}) => {
+  await page.goto('/vi/biology/plants/photosynthesis/');
+  const lab = page.getByRole('region', { name: 'Vận hành nhà máy lá' });
+  await lab.getByRole('button', { name: 'Ban đêm' }).click();
+  await expect(lab.getByText('Lá đang lỗ', { exact: false })).toBeVisible();
+  await lab.getByRole('button', { name: 'Nắng nóng 42 °C' }).click();
+  await expect(lab.getByText('Làm mát lá sẽ giúp nhiều nhất.')).toBeVisible();
+  await expect(page).toHaveURL(/temp=42/);
+});
+
+test('plant library filters and the plant doctor suggest causes', async ({ page }) => {
+  await page.goto('/vi/biology/plants/');
+  await page.getByRole('combobox', { name: 'Bình', exact: true }).selectOption('closed');
+  await expect(page).toHaveURL(/terrarium=closed/);
+  await expect(page.locator('#plant-fittonia')).toBeVisible();
+  await expect(page.locator('#plant-echeveria')).toHaveCount(0);
+
+  await page.goto('/vi/biology/plants/care/');
+  const doctor = page.getByRole('region', { name: 'Bác sĩ cây' });
+  await doctor.getByLabel('Cây rũ xuống').check();
+  await doctor.getByLabel('Đất ướt lâu ngày').check();
+  await expect(doctor.getByRole('listitem').first()).toContainText('Úng nước');
+  await expect(page).toHaveURL(/clues=/);
+});
+
+test('terrarium simulation warns about heat and the builder flags mismatches', async ({ page }) => {
+  await page.goto('/vi/biology/plants/terrarium/?light=1200');
+  const lab = page.getByRole('region', { name: 'Bình cây trong 7 ngày' });
+  await expect(lab.getByText(/Quá nóng/)).toBeVisible();
+  const builder = page.getByRole('region', { name: 'Tự dựng bình' });
+  await builder.getByRole('button', { name: 'Sen đá' }).click();
+  await expect(builder.getByText('Sen đá nên trồng trong chậu riêng.')).toBeVisible();
+  await expect(page).toHaveURL(/plants=echeveria/);
+});
+
+test('physics labs: single particles build up and quarks make a proton', async ({ page }) => {
+  await page.goto('/vi/physics/quantum/');
+  const slit = page.getByRole('region', { name: 'Khe Young, từng hạt một' });
+  await slit.getByRole('button', { name: 'Bắn 100 hạt' }).click();
+  await expect(slit.getByText('100/5000 hạt')).toBeVisible();
+
+  await page.goto('/vi/physics/hadrons/?quarks=up,up,down');
+  const builder = page.getByRole('region', { name: 'Dựng hạt từ quark' });
+  await expect(builder.getByText('Baryon: ba quark')).toBeVisible();
+  await expect(builder.getByText('Điện tích: +1 e')).toBeVisible();
+  await expect(builder.getByText(/Proton \(p\)/)).toBeVisible();
+});
+
+test('the Higgs page filters real CMS events', async ({ page }) => {
+  await page.goto('/vi/physics/higgs/');
+  const lab = page.getByRole('region', { name: '278 sự kiện bốn lepton' });
+  await expect(lab.getByText(/trên tổng số 278 sự kiện/)).toBeVisible();
+  await lab.getByRole('button', { name: '2012' }).click();
+  await expect(lab.getByText(/trên tổng số 38 sự kiện/)).toBeVisible();
+  await lab.getByRole('button', { name: 'Hiện khối lượng Z và Higgs' }).click();
+  await expect(lab.getByText('Higgs (125,2 GeV)')).toBeVisible();
 });

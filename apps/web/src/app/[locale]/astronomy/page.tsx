@@ -29,6 +29,11 @@ export default async function AstronomyHomePage({ params }: PageProps<'/[locale]
   const m = await getTranslations('meta');
   const cards = [
     { href: '/astronomy/zodiac', title: t('zodiac.title'), blurb: t('hub.zodiacBlurb') },
+    {
+      href: '/astronomy/zodiac/history',
+      title: t('history.title'),
+      blurb: t('hub.historyBlurb'),
+    },
     { href: '/astronomy/zodiac/sky-today', title: t('sky.title'), blurb: t('hub.skyBlurb') },
     {
       href: '/astronomy/zodiac/astrology-tests',
@@ -51,7 +56,7 @@ export default async function AstronomyHomePage({ params }: PageProps<'/[locale]
         </h1>
         <p className="text-lg text-muted">{t('hub.intro')}</p>
       </header>
-      <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-4 md:grid-cols-2">
         {cards.map((c, i) => (
           <li key={c.href}>
             <Link
@@ -68,10 +73,6 @@ export default async function AstronomyHomePage({ params }: PageProps<'/[locale]
           </li>
         ))}
       </ul>
-      <section className="max-w-3xl space-y-1 rounded-2xl border border-dashed border-border p-5">
-        <h2 className="font-display text-lg font-semibold">{t('hub.comingTitle')}</h2>
-        <p className="text-muted">{t('hub.coming')}</p>
-      </section>
     </article>
   );
 }

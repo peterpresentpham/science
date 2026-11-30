@@ -6,10 +6,17 @@ import { Prediction } from '@/components/biology/Prediction';
 import { LeafArt } from '@/components/plants/LeafArt';
 import { LeafLab, PickPlant } from '@/components/plants/LeafLab';
 import { articleLd, breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
+import { PhotoCredit, PhotoLink } from '@/components/ui/Photo';
+import { getPhoto } from '@/lib/photos';
 import { MECHANISMS, PLANT_COLORS, PLANTS } from '@/lib/plants';
 import { pageMetadata } from '@/lib/seo';
 
 const SOURCES = [
+  {
+    title:
+      'Sheue et al. (2012), Annals of Botany: natural foliar variegation without costs? Begonia',
+    href: 'https://pubmed.ncbi.nlm.nih.gov/22362664/',
+  },
   {
     title: 'HyperPhysics: Light absorption for photosynthesis',
     href: 'https://hyperphysics.gsu.edu/hbase/Biology/ligabs.html',
@@ -91,7 +98,30 @@ export default async function LeafColorsPage({
           <h2 className="font-display text-2xl font-semibold">{t('leaf.labTitle')}</h2>
           <p className="text-muted">{t('leaf.labIntro')}</p>
         </div>
-        <LeafLab />
+        <LeafLab
+          photos={Object.fromEntries(
+            PLANTS.map((p) => {
+              const photo = getPhoto('plants', p.slug);
+              return [
+                p.slug,
+                <figure key={p.slug} className="space-y-1">
+                  <PhotoLink
+                    photo={photo}
+                    alt={p.name[l]}
+                    sizes="(min-width: 1024px) 28rem, 100vw"
+                    className="aspect-[3/2] h-auto w-full object-cover"
+                  />
+                  <figcaption className="text-xs text-muted">
+                    <span className="block text-fg">
+                      {t('leaf.photoCaption')} {photo.note?.[l]}
+                    </span>
+                    <PhotoCredit photo={photo} />
+                  </figcaption>
+                </figure>,
+              ];
+            })
+          )}
+        />
       </section>
 
       <section className="space-y-4">

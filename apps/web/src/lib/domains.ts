@@ -39,6 +39,9 @@ export const DOMAINS: readonly Domain[] = [
     nav: [
       { href: '/physics', key: 'physicsHome', primary: true },
       { href: '/physics/particles', key: 'particles', primary: true },
+      { href: '/physics/quantum', key: 'quantum', primary: true },
+      { href: '/physics/hadrons', key: 'hadrons' },
+      { href: '/physics/higgs', key: 'higgs' },
     ],
   },
   {
@@ -56,6 +59,9 @@ export const DOMAINS: readonly Domain[] = [
       { href: '/biology/immunity/myths', key: 'myths' },
       { href: '/biology/plants', key: 'plants', primary: true },
       { href: '/biology/plants/leaf-colors', key: 'leafColors' },
+      { href: '/biology/plants/photosynthesis', key: 'photosynthesis' },
+      { href: '/biology/plants/care', key: 'plantCare' },
+      { href: '/biology/plants/terrarium', key: 'terrarium' },
     ],
   },
   {
@@ -64,6 +70,7 @@ export const DOMAINS: readonly Domain[] = [
     nav: [
       { href: '/astronomy', key: 'astronomyHome', primary: true },
       { href: '/astronomy/zodiac', key: 'zodiac', primary: true },
+      { href: '/astronomy/zodiac/history', key: 'zodiacHistory' },
       { href: '/astronomy/zodiac/sky-today', key: 'zodiacSky' },
       { href: '/astronomy/zodiac/astrology-tests', key: 'zodiacTests' },
     ],

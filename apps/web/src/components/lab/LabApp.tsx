@@ -6,6 +6,7 @@ import { REACTION_CATEGORIES } from '@science/data/reaction';
 import {
   Flame,
   FlaskConical,
+  Link2,
   Pause,
   Play,
   RotateCcw,
@@ -33,7 +34,7 @@ import {
 } from '@/lib/lab/match';
 import { actualSigns, scorePrediction, type Sign, SIGNS } from '@/lib/lab/observe';
 import { useLearning } from '@/lib/learn/content';
-import { useUrlParam } from '@/lib/url-state';
+import { flushUrlParams, useUrlParam } from '@/lib/url-state';
 import { useMediaQuery } from '@/lib/use-media-query';
 
 import { EquationText } from './EquationText';
@@ -176,6 +177,17 @@ export function LabApp() {
     reset();
     setHeat(false);
     setCatalyst(null);
+  };
+
+  const copyLink = async () => {
+    // URL được ghi trễ 250 ms: ghi ngay để link có đúng thí nghiệm vừa chọn
+    flushUrlParams();
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setMessage(t('linkCopied'));
+    } catch {
+      setMessage(t('copyFailed'));
+    }
   };
 
   const mixGuided = () => {
@@ -416,6 +428,12 @@ export function LabApp() {
                 <p className="text-lg">
                   <EquationText text={shown.equation} />
                 </p>
+                {mode === 'guided' && (
+                  <button type="button" className={ghost} onClick={() => void copyLink()}>
+                    <Link2 className="mr-1 inline size-4" aria-hidden />
+                    {t('copyLink')}
+                  </button>
+                )}
               </header>
             )}
 

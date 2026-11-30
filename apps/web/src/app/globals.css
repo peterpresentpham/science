@@ -624,6 +624,25 @@ body::before {
   animation-duration: 220ms;
 }
 
+/* ---------- Chuyển trang bằng link: nội dung mờ dần, header đứng yên phía trên ---------- */
+::view-transition-old(.page-fade),
+::view-transition-new(.page-fade) {
+  animation-duration: 180ms;
+}
+:root:active-view-transition-type(page) .site-header {
+  view-transition-name: site-header;
+}
+::view-transition-group(site-header) {
+  z-index: 10;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 /* Ngọn lửa thử màu (FlameTest): lay động nhẹ quanh chân ngọn lửa */
 .flame-flicker {
   transform-origin: 50% 92%;

@@ -11,6 +11,8 @@ test-results
 # Dữ liệu: snapshot tải về và JSON sinh ra, không format tay
 packages/data/raw
 packages/astro/data
+packages/photos/data
+packages/photos/images
 apps/web/public/data
 
 # Tài liệu viết tay: giữ nguyên định dạng bảng markdown

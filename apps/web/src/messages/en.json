@@ -32,8 +32,8 @@
       }
     },
     "timelineDescription": "Science timeline: milestones in theory, atomic models, the periodic table, the discovery year of each element, and immunology.",
-    "lessonsDescription": "Six Chemistry 10 lessons: atomic structure, the periodic table, bonding, redox, energy and reaction rate.",
-    "labDescription": "Virtual chemistry lab: 50 reactions (precipitation, gas, redox, combustion, decomposition) with animated colours, bubbles, heat and light.",
+    "lessonsDescription": "Six Chemistry 10 lessons (atoms, the periodic table, bonding, redox, energy and reaction rates), plus four on physics, immunity and houseplants.",
+    "labDescription": "Virtual chemistry lab: 60 reactions (precipitation, gas, redox, combustion, decomposition) with animated colours, bubbles, heat and light.",
     "chemistry": "Chemistry",
     "physics": "Physics",
     "siteTitle": "Science: interactive chemistry, physics and biology",
@@ -45,7 +45,7 @@
     "biology": "Biology",
     "biologyDescription": "Visual biology: the human immune system, its innate and adaptive lines of defence, the immune cells and how they work together.",
     "immunityDescription": "What happens after a scratch? Follow neutrophils, macrophages, dendritic cells, T cells, B cells and antibodies from the first minute to years later, interactively.",
-    "plantsDescription": "Small houseplants and terrariums: 12 example plants with light, water and humidity needs, terrarium suitability, and the science behind their leaf colours.",
+    "plantsDescription": "Small houseplants and terrariums: 30 example plants with light, water and humidity needs, terrarium suitability, and the science behind their leaf colours.",
     "leafColorsDescription": "Why are leaves green, and why are some red, purple, white-patched or shimmering blue? An interactive leaf spectrometer: tune chlorophyll, carotenoids and anthocyanins and watch the colour change.",
     "immuneCellsDescription": "The family tree of 13 immune cells: from stem cells in the bone marrow through the myeloid and lymphoid lines. Click each cell to see what it does, where it lives and how long.",
     "memoryDescription": "Why you usually don't get sick the second time you meet the same germ, and how vaccines train the immune system. Simulate IgM, IgG and germ levels after a first and second encounter.",
@@ -58,7 +58,14 @@
     "astronomyDescription": "Astronomy through interactive visuals: the Sun's path through the constellations, precession, and the real story behind the 12 zodiac signs.",
     "zodiacDescription": "Why there are 12 zodiac signs: the Sun crosses 13 constellations of very unequal width, and the Babylonians split its path into 12 × 30°. Drag the date to see the Sun, Moon and planets against real stars.",
     "zodiacSkyDescription": "Precession moved the spring equinox from Aries into Pisces and changes the pole star. Enter your birthday to compare your horoscope sign with the constellation the Sun was really in, including Ophiuchus.",
-    "zodiacTestsDescription": "Astrology has been tested many times: Carlson's double-blind experiment, time twins, the Mars effect, birth month and the southern hemisphere, the doctor's pull versus Mars, and the Forer effect."
+    "zodiacTestsDescription": "Astrology has been tested many times: Carlson's double-blind experiment, time twins, the Mars effect, birth month and the southern hemisphere, the doctor's pull versus Mars, and the Forer effect.",
+    "zodiacHistoryDescription": "The history of the 12 zodiac signs through photos of real objects: MUL.APIN, kudurru, Dendera, the Farnese Atlas, original Babylonian names, the 28 mansions, nakshatras and the 12 animals.",
+    "photosynthesisDescription": "Adjust light, CO₂ and temperature to see whether a leaf gains or loses carbon, what limits photosynthesis, and why shade plants survive in dim rooms.",
+    "plantCareDescription": "Why are leaves yellow or brown, or the plant drooping? Pick the signs to see common causes and fixes, then test ten popular beliefs about houseplants.",
+    "terrariumDescription": "Simulate CO₂, water and temperature in a terrarium over seven days, then choose plants and check whether they suit a closed or open jar.",
+    "quantumDescription": "Three interactive quantum simulations: Young's slits with single particles, an electron in a box, and quantum tunnelling.",
+    "hadronsDescription": "Combine quarks and antiquarks into baryons or mesons. See why hadrons must be colour-neutral, find their charge and meet the proton, pion and J/psi.",
+    "higgsDescription": "Explore 278 real four-lepton events from CMS open data. Filter them, change the bin width and look for groups near the Z and Higgs boson masses."
   },
   "nav": {
     "table": "Periodic table",
@@ -92,7 +99,14 @@
     "astronomyHome": "Overview",
     "zodiac": "The 12 zodiac signs",
     "zodiacSky": "A shifted sky",
-    "zodiacTests": "Astrology and science"
+    "zodiacTests": "Astrology and science",
+    "zodiacHistory": "History of the signs",
+    "photosynthesis": "Photosynthesis",
+    "plantCare": "Plant doctor",
+    "terrarium": "Terrariums",
+    "quantum": "Quantum",
+    "hadrons": "Build hadrons",
+    "higgs": "Hunt for the Higgs"
   },
   "table": {
     "label": "Periodic table of the chemical elements",
@@ -206,7 +220,9 @@
   "photo": {
     "alt": "Photo of {name}",
     "credit": "Photo:",
-    "none": "Nobody has ever made enough of this element to photograph it."
+    "none": "Nobody has ever made enough of this element to photograph it.",
+    "open": "Open large photo: {caption}",
+    "by": "Image:"
   },
   "credits": {
     "title": "Credits",
@@ -227,7 +243,16 @@
     "pdb": "3D antibody model",
     "openstax": "reference for the immune-system pages (rewritten, not copied)",
     "sky": "Hipparcos star positions, IAU constellation lines and boundaries",
-    "jpl": "approximate orbital elements of the planets"
+    "jpl": "approximate orbital elements of the planets",
+    "artifacts": "Artefact photos (zodiac history)",
+    "artifactsIntro": "Images from Wikimedia Commons, resized and converted to WebP. Each author's name links to the original page.",
+    "signs": "Zodiac sign images",
+    "signsIntro": "Urania's Mirror cards (first published in 1824) and sky photos by Till Credner, from Wikimedia Commons, resized or converted to WebP.",
+    "plants": "Houseplant photos",
+    "plantsIntro": "Photos from Wikimedia Commons and iNaturalist, resized and converted to WebP.",
+    "cells": "Immune cell images",
+    "particles": "Particle physics photos",
+    "compounds": "Compound photos"
   },
   "friendly": {
     "roomTemp": "{phase} at room temperature",
@@ -722,7 +747,9 @@
     "loading": "Loading from PubChem…",
     "notFound": "PubChem found nothing for “{q}”. Try another name or a CID.",
     "networkError": "Could not reach PubChem. Check your connection and try again.",
-    "curatedLink": "This compound has its own page on this site →"
+    "curatedLink": "This compound has its own page on this site →",
+    "photoTitle": "Real photo",
+    "photoAlt": "Photo of {name}"
   },
   "isotope": {
     "cardTitle": "Isotopes",
@@ -954,14 +981,18 @@
       "allPlaced": "All placed",
       "sortResult": "{score}/{total} elements correct",
       "topics": "By topic",
-      "topicsIntro": "A question bank for grades 10–12: multiple choice, select-all, calculations, name the element. 10 random questions per round.",
+      "topicsIntro": "A question bank for grades 10–12: multiple choice, select-all, calculations, name the element. 10 random questions per round. The zodiac topic is extra and not part of the curriculum.",
       "topicCount": "{count} questions",
       "backToModes": "Back to list",
       "multiHint": "Select all correct answers.",
       "numberHint": "Enter a number (. or , both work) {unit}",
       "elementHint": "Enter the element's symbol or name",
       "correct": "Correct!",
-      "biologyTag": "Biology"
+      "domainTag": {
+        "biology": "Biology",
+        "astronomy": "Astronomy",
+        "physics": "Physics"
+      }
     },
     "progress": {
       "stats": {
@@ -1132,7 +1163,7 @@
   },
   "timeline": {
     "title": "Science timeline",
-    "intro": "From Jenner's vaccine and Lavoisier's table to today: milestones in theory, atomic models, the periodic table, the discovery year of every element, and milestones in immunology.",
+    "intro": "From Babylonian star lists to today: milestones in theory, atomic models, the periodic table, the discovery year of every element, immunology, astronomy, plants and modern physics.",
     "filter": "Filter by type",
     "count": "{count} events",
     "century": "Century {n}",
@@ -1146,12 +1177,16 @@
       "atom-model": "Atomic models",
       "industry": "Industry",
       "naming": "Naming",
-      "immunology": "Immunology"
-    }
+      "immunology": "Immunology",
+      "astronomy": "Astronomy",
+      "botany": "Plants",
+      "modern-physics": "Modern physics"
+    },
+    "centuryBce": "Century {n} BCE"
   },
   "lesson": {
     "title": "Lessons",
-    "intro": "Six short readings (5–10 minutes) following the Chemistry 10 curriculum, with interactive models and practice questions.",
+    "intro": "Six readings follow Chemistry 10, with four extra lessons on physics, immunity and plants. Each has an interactive part or a link to a simulation, plus practice questions.",
     "minutes": "{n} min read",
     "grade": "Grade {n}",
     "goals": "After this lesson you can",
@@ -1179,7 +1214,8 @@
     "molarElement": "Element",
     "molarCount": "Atoms",
     "molarAtomic": "Atomic mass",
-    "molarSubtotal": "Mass (g/mol)"
+    "molarSubtotal": "Mass (g/mol)",
+    "explore": "Try it on this site"
   },
   "lab": {
     "title": "Virtual lab",
@@ -1273,7 +1309,10 @@
       "safe": "Safe",
       "care": "Handle with care",
       "danger": "Dangerous: only in a lab with a teacher"
-    }
+    },
+    "copyLink": "Copy link",
+    "linkCopied": "Link to this experiment copied.",
+    "copyFailed": "Your browser blocked copying. You can copy the link from the address bar."
   },
   "privacy": {
     "title": "Privacy",
@@ -1382,7 +1421,11 @@
       "forcesIntro": "Every interaction in nature comes down to four forces. Three are carried by bosons in the Standard Model; gravity is not (yet).",
       "forcesNote": "Relative strength is an order of magnitude at proton-sized distances, with the strong force set to 1.",
       "scaleTitle": "Where is it inside an atom?",
-      "scaleIntro": "From molecules down to quarks. The first three steps belong to Chemistry, the last two to particle physics."
+      "scaleIntro": "From molecules down to quarks. The first three steps belong to Chemistry, the last two to particle physics.",
+      "labsTitle": "Try it yourself",
+      "quantumBlurb": "Fire single particles through two slits, trap an electron in a box and send it through a barrier.",
+      "hadronsBlurb": "Combine quarks and antiquarks, then see their charge and some real hadrons.",
+      "higgsBlurb": "Explore 278 real CMS events and look for the group near 125 GeV."
     },
     "sm": {
       "title": "The Standard Model chart",
@@ -1440,7 +1483,8 @@
       "hadrons": "Found in",
       "hadronsIntro": "A few hadrons (particles made of quarks) containing this quark or its antiquark. A hadron weighs far more than its quarks: most of the mass is gluon energy.",
       "baryon": "Baryon",
-      "meson": "Meson"
+      "meson": "Meson",
+      "photoAlt": "Real photo related to {name}"
     },
     "force": {
       "strong": "Strong",
@@ -1453,6 +1497,144 @@
       "range": "Range",
       "infinite": "Infinite",
       "graviton": "Graviton (hypothetical)"
+    },
+    "quantum": {
+      "eyebrow": "Quantum physics",
+      "title": "The quantum world in three experiments",
+      "intro": "Particles land as separate dots, yet together they form wave-like fringes. A trapped particle can have only certain energies, and sometimes crosses a barrier that seems impossible to pass. All three simulations use physics formulas rather than illustrative drawings.",
+      "slit": {
+        "title": "Young's slits, one particle at a time",
+        "intro": "Fire one particle, then 100, then 1,000. You cannot predict where each one will land, but together they follow a pattern.",
+        "mode": "Set-up",
+        "modes": {
+          "both": "Both slits open",
+          "one": "One slit open",
+          "watched": "Both slits, path recorded"
+        },
+        "wavelength": "Wavelength",
+        "separation": "Distance between slits",
+        "fire": "{n, plural, one {Fire # particle} other {Fire # particles}}",
+        "reset": "Clear screen",
+        "count": "{n}/{max} particles",
+        "aria": "Dots on the screen, with the number of particles at each position compared with theory below",
+        "spacing": "Neighbouring bright fringes are about {mm} mm apart (λL/d).",
+        "explain": {
+          "one": "Only the broad band from single-slit diffraction remains; the narrow fringes are gone.",
+          "watched": "When information exists about which slit the particle used, the narrow fringes vanish. This happens because the particle is linked to the device that records its path. Nobody has to look."
+        },
+        "note": "Each slit is 20 µm wide and the screen is 1 m away, using the small-angle approximation. The height of a dot on the screen only keeps dots from overlapping. With one slit open, the simulation centres the bright band on the screen. Each landing position is chosen at random from the calculated probabilities."
+      },
+      "box": {
+        "title": "Particle in a box",
+        "intro": "Trap an electron between two very high walls. It can have only certain energies, and a narrower box spreads those energies further apart.",
+        "length": "Box length",
+        "level": "Energy level",
+        "aria": "Five energy levels in a box, with the probability of finding the electron in the selected level",
+        "energy": "Level {n} has an energy of {e} eV.",
+        "ground": "This is the lowest level. The electron's energy cannot be zero.",
+        "photon": "When the electron drops to level {to}, the energy difference matches light with a wavelength of about {nm} nm ({band}).",
+        "band": {
+          "uv": "ultraviolet",
+          "visible": "visible",
+          "ir": "infrared"
+        },
+        "note": "The curve shows the probability of finding the electron and is drawn on top of the selected level; its height is not an energy. This is a one-dimensional model with infinitely high walls. Real atoms are more complicated, but their separate energy levels also produce line spectra."
+      },
+      "tunnel": {
+        "title": "Quantum tunnelling",
+        "intro": "In classical physics, a particle cannot cross a barrier higher than its energy. In the quantum world, there is still a small chance that it will.",
+        "energy": "Electron energy",
+        "barrier": "Barrier height",
+        "width": "Barrier thickness",
+        "chance": "Chance of getting through",
+        "below": "The energy is below the barrier, so this is tunnelling. Making the barrier slightly thicker can cut the chance dramatically.",
+        "above": "The energy is not below the barrier, yet the electron can still be reflected. This is a quantum effect, but it is not tunnelling.",
+        "aria": "Chance of getting through against barrier thickness, on a logarithmic vertical axis",
+        "note": "An electron meets a rectangular potential barrier in one dimension. A scanning tunnelling microscope (STM) relies on tunnelling current changing sharply with distance."
+      },
+      "draft": "The explanations are a draft awaiting review. The numbers are calculated from the models described.",
+      "sourcesTitle": "Sources"
+    },
+    "builder": {
+      "eyebrow": "Particle physics",
+      "title": "Build particles from quarks",
+      "intro": "Protons and neutrons are made of quarks. Combine quarks and antiquarks to see which combinations can form a hadron, and with what charge.",
+      "examples": "Quick tries",
+      "quarks": "Quarks",
+      "antis": "Antiquarks",
+      "anti": "Anti-{name}",
+      "chosen": "{n}/{max} chosen",
+      "remove": "Remove {name}",
+      "clear": "Clear all",
+      "result": {
+        "incomplete": "Not finished yet. Combine 3 quarks, 3 antiquarks, or 1 quark with 1 antiquark.",
+        "coloured": "This combination cannot be colour-neutral, so it does not form a hadron.",
+        "baryon": "Baryon: three quarks",
+        "antibaryon": "Antibaryon: three antiquarks",
+        "meson": "Meson: one quark and one antiquark"
+      },
+      "charge": "Charge: {q}",
+      "known": "One hadron with this make-up: {name} ({symbol}), mass {mass}.",
+      "unknown": "This combination can be colour-neutral, but it is not among this page's 8 hadrons. That does not mean it does not exist.",
+      "note": "The same quarks can make several hadrons with different spins or energy levels, and some neutral mesons are mixtures of states. This page considers only valence quarks and leaves out exotic hadrons with 4 or 5 quarks.",
+      "factsTitle": "Why does it work this way?",
+      "facts": {
+        "colour": {
+          "title": "\"Colour\" is not a visible colour",
+          "text": "Colour is the name for a type of charge in the strong force. Hadrons must be colour-neutral: three quarks combine three colours, while a quark and antiquark combine a colour with its anticolour."
+        },
+        "mass": {
+          "title": "Most of the mass does not come from quark masses",
+          "text": "The masses of the valence quarks add up to only about 1% of a proton's mass. Most of the rest comes from the energy of quarks and gluons."
+        },
+        "top": {
+          "title": "Why is there no top quark?",
+          "text": "The top quark decays so quickly that this usually happens before it can become part of a hadron."
+        }
+      },
+      "draft": "The explanations are a draft awaiting review. Hadron masses come from PDG 2024.",
+      "sourcesTitle": "Sources"
+    },
+    "higgsHunt": {
+      "eyebrow": "Particle physics · real data",
+      "title": "Hunt for the Higgs boson",
+      "intro": "A Higgs boson can decay into two Z bosons and then into four leptons. Explore 278 real events recorded by the CMS detector, with masses calculated from the energy and momentum of the four leptons.",
+      "labTitle": "278 four-lepton events",
+      "years": "Year",
+      "channels": "Leptons",
+      "channel": {
+        "4mu": "4 muons",
+        "2e2mu": "2 electrons + 2 muons",
+        "4e": "4 electrons"
+      },
+      "width": "Bin width",
+      "marks": "Show Z and Higgs masses",
+      "mark": {
+        "z": "Z (91.2 GeV)",
+        "higgs": "Higgs (125.2 GeV)"
+      },
+      "axis": "Four-lepton mass (GeV)",
+      "aria": "Number of events by four-lepton mass, from 70 to 180 GeV",
+      "bin": "{from} to {to} GeV: {n} events.",
+      "total": "{shown} events fall between 70 and 180 GeV, out of {total} currently selected.",
+      "note": "Here, electrons and muons include their antiparticles. The vertical line on each bar is √N, a simple estimate of how much a count can fluctuate. CMS selected these events for education and says they are not suitable for a full analysis. The chart has no predicted background, so it cannot by itself show that the Higgs has been found.",
+      "factsTitle": "How do you read the chart?",
+      "facts": {
+        "mass": {
+          "title": "Putting the mass back together",
+          "text": "If four leptons come from one particle, their invariant mass will be close to its mass. The group near 91 GeV matches the Z boson. A smaller group sits near 125 GeV."
+        },
+        "background": {
+          "title": "Not every event is a Higgs",
+          "text": "Other processes also produce four leptons. You cannot be sure that a single event came from a Higgs; the whole distribution must be compared with the predicted background."
+        },
+        "sigma": {
+          "title": "A small bump is not enough",
+          "text": "With few events, bumps can appear by chance. Change the bin width and watch the shape change. In 2012, CMS combined several decay channels and reported a significance of 5 sigma, while ATLAS also announced that it had observed a new particle."
+        }
+      },
+      "draft": "The explanations are a draft awaiting review. The event data are real CMS data.",
+      "sourcesTitle": "Sources"
     }
   },
   "biology": {
@@ -2332,8 +2514,11 @@
       "partABlurb": "Tune the chlorophyll, carotenoids and anthocyanins in a leaf and watch the light spectrum and leaf colour change. Five ways a leaf gets its colour, from variegation to blue shimmer.",
       "partB": "Houseplant care",
       "plantsTitle": "Example plants",
-      "partBBlurb": "12 easy-to-find small houseplants: how much light, how to water, whether they suit a terrarium, and why their leaves look the way they do.",
-      "plantsIntro": "The needs listed are general; real plants vary by cultivar and by your home. The leaf drawings are coloured from their pigments, not photographs."
+      "partBBlurb": "30 common houseplants: how much light, how to water, whether they suit a terrarium, and why their leaves look the way they do.",
+      "plantsIntro": "The needs listed are general; real plants vary by cultivar and by your home. The photos show real plants; select one to see it larger. Leaf colours can differ from the photo depending on cultivar and light.",
+      "photoBlurb": "Adjust light, CO₂ and temperature to see whether a leaf gains or loses carbon, and what is holding it back.",
+      "careBlurb": "Tick the signs you see to learn which causes to check first, then try ten plant myths and facts.",
+      "jarBlurb": "Watch CO₂, water and temperature change over seven days, then choose plants for your own jar."
     },
     "light": {
       "low": "Copes with low light (corners, far from windows)",
@@ -2354,7 +2539,135 @@
       "light": "Light",
       "water": "Water",
       "humidity": "Humidity",
-      "terrarium": "Terrarium"
+      "terrarium": "Terrarium",
+      "temperature": "Temperature",
+      "soil": "Soil",
+      "title": "Plant doctor and plant myths",
+      "intro": "One symptom can have several causes. Look at the leaves, feel the soil and check the spot before reaching for the watering can.",
+      "draft": "This content is a draft awaiting review. The tool only suggests common causes; it does not replace expert help.",
+      "doctor": {
+        "title": "Plant doctor",
+        "intro": "Tick everything you can see. Checking the soil matters: both too little and too much water can make a plant droop.",
+        "reset": "Start over",
+        "results": "Check these causes first",
+        "empty": "Tick at least one sign to see suggestions.",
+        "unclear": "There is not enough to go on yet. Check the soil and the spot too.",
+        "try": "Try:",
+        "because": "Signs that support this: {clues}.",
+        "note": "The order comes from a simple points system, not a probability. A plant can have several problems at once.",
+        "group": {
+          "leaf": "Look at leaves and stems",
+          "soil": "Check the soil and roots",
+          "place": "Location and other details"
+        },
+        "clue": {
+          "yellowLower": "Lower leaves are yellow",
+          "brownTips": "Leaf tips or edges are brown and dry",
+          "drooping": "The plant is drooping",
+          "bleached": "Bleached or scorched patches on the sunny side",
+          "leggy": "Stretched stems with widely spaced leaves",
+          "fading": "Leaf colours or patterns are fading",
+          "sticky": "Sticky leaves, insects or fine webbing",
+          "suddenDrop": "Many leaves dropped suddenly",
+          "soggy": "Soil stays wet for a long time",
+          "boneDry": "Soil is bone dry and the pot feels light",
+          "mushy": "Stem base or roots are soft, dark or smelly",
+          "gnats": "Tiny flies hover around the soil",
+          "dim": "Far from a window or in a dim spot",
+          "directSun": "Sun shines directly on the leaves",
+          "airCon": "Near air conditioning or a heater",
+          "draught": "Near a cold draught or recently chilled",
+          "onlyOldest": "Only the oldest one or two leaves are affected; new ones look healthy"
+        },
+        "cause": {
+          "overwatering": {
+            "name": "Too much water",
+            "why": "Soil that stays wet holds little air, so roots weaken or rot and cannot take up water.",
+            "fix": "stop watering and check the drainage holes; if roots are rotting, trim them and repot in an airy mix."
+          },
+          "underwatering": {
+            "name": "Too little water",
+            "why": "The roots cannot replace the water lost through the leaves.",
+            "fix": "water thoroughly until it drains, then empty the saucer."
+          },
+          "lowLight": {
+            "name": "Too little light",
+            "why": "The leaves make little sugar, and stems stretch in search of light.",
+            "fix": "move it gradually towards a window or use a grow light."
+          },
+          "sunburn": {
+            "name": "Sunburn",
+            "why": "Strong light damages leaf tissue, especially just after a move from a dim spot.",
+            "fix": "move it out of harsh sun, then increase light gradually. Scorched areas will not turn green again."
+          },
+          "dryAir": {
+            "name": "Dry air",
+            "why": "Leaf tips and edges lose water faster than it arrives. Salts in soil or tap water can look similar.",
+            "fix": "move it out of the airflow, use a humidifier for humidity lovers and check how much fertiliser you use."
+          },
+          "cold": {
+            "name": "Cold or draughts",
+            "why": "Many houseplants come from the tropics and are harmed by cold or sudden temperature changes.",
+            "fix": "keep it away from cold draughts and check the minimum temperature on its card."
+          },
+          "pests": {
+            "name": "Pests",
+            "why": "Aphids and some other sap-feeding insects leave sticky residue; spider mites may leave fine webbing.",
+            "fix": "isolate the plant, check under the leaves, rinse or wipe them, then identify the pest before treating it."
+          },
+          "aging": {
+            "name": "Natural ageing",
+            "why": "Plants often shed a few of their oldest leaves while new growth stays healthy.",
+            "fix": "remove yellow leaves and keep watch; if new leaves are affected too, check the other causes."
+          }
+        }
+      },
+      "myths": {
+        "title": "Plant myth or fact?",
+        "intro": "Ten things people often say. Guess first, then read the explanation and source.",
+        "items": {
+          "cleanAir": {
+            "claim": "A few pot plants can clean the air in your home.",
+            "explain": "A 2019 review calculated that matching ordinary ventilation at removing volatile organic compounds would take roughly 10 to 1,000 plants per square metre of floor. Opening a window or ventilating works better."
+          },
+          "redLeaf": {
+            "claim": "Red or purple leaves cannot photosynthesise.",
+            "explain": "Many red and purple leaves still contain chlorophyll; anthocyanin simply hides some of it."
+          },
+          "cam": {
+            "claim": "Some plants take in CO₂ mainly at night.",
+            "explain": "CAM plants such as the jade plant open their pores mostly at night to save water, storing CO₂ for the day."
+          },
+          "gravel": {
+            "claim": "Gravel at the bottom of a pot improves drainage.",
+            "explain": "Water does not move easily from fine soil into coarse gravel until the soil above is almost saturated, so the wet zone sits higher. Use a pot with holes and a suitable mix."
+          },
+          "terrarium": {
+            "claim": "Water in a closed terrarium can be used over and over.",
+            "explain": "Water evaporates from soil and leaves, condenses on the glass and runs back down. The terrarium still needs light and occasional care."
+          },
+          "droop": {
+            "claim": "A drooping plant needs more water.",
+            "explain": "Overwatered plants can droop too, because damaged roots cannot take up water. Check the soil first."
+          },
+          "drops": {
+            "claim": "In the sun, water drops burn every kind of leaf.",
+            "explain": "Experiments published in 2010 found that drops on smooth leaves did not cause sunburn. It can happen on leaves whose waxy hairs hold drops above the surface."
+          },
+          "lean": {
+            "claim": "Plants can grow towards the light.",
+            "explain": "This is phototropism: the shaded side grows longer, bending the stem towards the light. Turning the pot keeps growth even."
+          },
+          "bedroom": {
+            "claim": "A few plants in the bedroom will leave you short of oxygen.",
+            "explain": "Plants do respire at night, but a few pot plants use far less oxygen than one person."
+          },
+          "leggy": {
+            "claim": "A plant short of light can grow tall quickly but be weaker.",
+            "explain": "It stretches in search of light, producing thin stems and widely spaced leaves. Growing tall quickly does not mean it is healthy."
+          }
+        }
+      }
     },
     "whyColor": "Why this leaf colour?",
     "source": "Source",
@@ -2406,8 +2719,8 @@
           "body": "In white or yellow zones the cells lack chlorophyll, often because of a genetically different cell layer. With no pigment every colour bounces back as white; with carotenoids left it looks yellow. These zones can't photosynthesise, so variegated plants grow more slowly and need more light."
         },
         "structural": {
-          "title": "Structural colour: blue shimmer",
-          "body": "Like soap bubbles or butterfly wings: thin layers about the size of a light wave make light interfere and reinforce blue. The colour shifts when viewed at an angle, and it can't be extracted like a pigment."
+          "title": "Structural colour: blue sheen, silver patches",
+          "body": "Like soap bubbles or butterfly wings: thin layers about the size of a light wave make light interfere and reinforce blue. The colour shifts when viewed at an angle, and it can't be extracted like a pigment. Silver patches on some leaves, such as begonias, are structural too, but in a different way: tiny air gaps beneath the surface scatter light."
         },
         "condition": {
           "title": "Colour that changes with conditions",
@@ -2439,7 +2752,208 @@
           "answer": "b",
           "explain": "Researchers found the blue sheen only appears when the plant lives in near darkness and fades in bright light: the structure helps catch dim light and isn't needed when light is plentiful."
         }
-      }
+      },
+      "photoCaption": "A real photo to compare with the drawn leaf above; colours in a photo also depend on the light and the camera."
+    },
+    "photo": {
+      "title": "The leaf factory: photosynthesis",
+      "intro": "Leaves use light energy to turn CO₂ and water into sugar, while they also respire and release CO₂. A plant can only grow when it takes in more than it gives off.",
+      "labTitle": "Run the leaf factory",
+      "labIntro": "Move each slider and find what is holding the leaf back. When light is the bottleneck, extra CO₂ helps less; once the leaf has plenty of light, more light does almost nothing.",
+      "presets": "Quick tries",
+      "preset": {
+        "night": "Night",
+        "corner": "Dark corner",
+        "window": "Near a window",
+        "noon": "Midday sun",
+        "greenhouse": "CO₂-rich greenhouse",
+        "heat": "Hot sun, 42 °C"
+      },
+      "factor": {
+        "light": "Light",
+        "co2": "CO₂",
+        "temp": "Leaf temperature"
+      },
+      "unit": {
+        "light": "µmol/m²/s",
+        "co2": "ppm",
+        "temp": "°C"
+      },
+      "color": "Light colour",
+      "colors": {
+        "white": "White",
+        "red": "Red",
+        "blue": "Blue",
+        "green": "Green"
+      },
+      "leaf": "Leaf type",
+      "leaves": {
+        "sun": "Sun leaf",
+        "shade": "Shade leaf"
+      },
+      "net": "CO₂ taken in, after respiration",
+      "netUnit": "µmol CO₂/m²/s",
+      "state": {
+        "gain": "The leaf is making a profit.",
+        "loss": "The leaf is running at a loss: it releases more CO₂ than it takes in.",
+        "even": "The leaf is just breaking even."
+      },
+      "limit": {
+        "lightUp": "More light would help most.",
+        "co2Up": "More CO₂ would help most.",
+        "tempUp": "Warming the leaf would help most.",
+        "tempDown": "Cooling the leaf would help most.",
+        "none": "Changing any single factor would not help much now."
+      },
+      "respiration": "Respiration is releasing {v} µmol CO₂/m²/s.",
+      "breakEven": "At this CO₂ level, temperature and light colour, the leaf needs at least about {v} µmol photons/m²/s to break even.",
+      "breakEvenNone": "At this CO₂ level and temperature, no amount of light lets the leaf break even.",
+      "axis": "Plot against",
+      "chartAria": "Chart of CO₂ taken in after respiration, against {factor}",
+      "readout": "{x}: {y} µmol CO₂/m²/s",
+      "note": "A simplified Farquhar–von Caemmerer–Berry model of one C3 leaf: its stomata never close in hot, dry conditions, and both leaf types use typical values. CAM succulents and C4 plants such as maize work differently. The red zone on the chart is where the leaf runs at a loss.",
+      "q": {
+        "double": {
+          "q": "A leaf is in full midday sun. What happens to photosynthesis if you double the light?",
+          "a": "It doubles",
+          "b": "It barely rises",
+          "c": "It stops",
+          "answer": "b",
+          "explain": "The leaf is already light-saturated. CO₂ and the enzyme Rubisco are now the bottleneck, so extra light barely helps, and too much can even damage the leaf."
+        },
+        "dark": {
+          "q": "A plant in a very dark corner is still green. Is it definitely growing?",
+          "a": "Yes, green means growing",
+          "b": "No, it may be using up stored sugar",
+          "c": "Yes, fertiliser makes it grow",
+          "answer": "b",
+          "explain": "Below the light compensation point, a leaf respires more than it photosynthesises. The plant can stay green for a while on stored sugar, then slowly weakens."
+        }
+      },
+      "factsTitle": "Easy to miss",
+      "facts": {
+        "green": {
+          "title": "Green light is not useless",
+          "text": "Leaves reflect more green light than red or blue, but still absorb most of it. Green light also reaches deeper into the leaf, to the cells below."
+        },
+        "shade": {
+          "title": "Shade leaves are thrifty",
+          "text": "Shade leaves respire slowly, so they break even in dimmer places. The trade-off is that they saturate early and cannot make use of strong sun."
+        },
+        "rubisco": {
+          "title": "Rubisco often grabs the wrong gas",
+          "text": "Rubisco sometimes binds oxygen instead of CO₂, and the leaf loses some of the carbon it had fixed. Heat makes this happen more often. It is called photorespiration."
+        },
+        "night": {
+          "title": "Plants release CO₂ at night",
+          "text": "In the dark, plants respire and release CO₂. A few pot plants in a bedroom release far less than one sleeping person."
+        }
+      },
+      "draft": "This content is a draft awaiting review. The numbers come from a simplified model, not from measurements of your plant."
+    },
+    "minTemp": "Best kept above about {c} °C",
+    "soil": {
+      "standard": "Ordinary potting mix that holds moisture but drains",
+      "airy": "Loose, airy mix with bark or perlite",
+      "gritty": "Gritty or sandy mix that drains fast",
+      "none": "No soil needed"
+    },
+    "dryness": {
+      "moist": "Keep slightly and evenly moist",
+      "topsoil": "Water when the topsoil is dry",
+      "dry": "Let it dry out fully before watering"
+    },
+    "filter": {
+      "light": "Where it will live",
+      "dryness": "Watering",
+      "terrarium": "Terrarium",
+      "all": "All",
+      "count": "{n}/{total} plants",
+      "clear": "Clear filters"
+    },
+    "jar": {
+      "title": "Terrariums: a tiny world",
+      "intro": "In a closed jar, water moves in a loop and CO₂ shifts between day and night. Change the lid, light, leaves and water to see what happens.",
+      "q": {
+        "q": "In a sealed jar, what usually happens to CO₂ a few hours after the light comes on?",
+        "a": "It barely changes",
+        "b": "It drops sharply",
+        "c": "It keeps rising",
+        "answer": "b",
+        "explain": "With enough light, the leaves take in CO₂ faster than the leaves and soil release it. The jar is small, so CO₂ falls quickly. It rises again when the light goes off."
+      },
+      "labTitle": "Seven days in a terrarium",
+      "labIntro": "A 5-litre jar in a 24 °C room, with the light on for 12 hours and off for 12 each day. Shaded bands on the charts show when the light is off.",
+      "lid": "Lid",
+      "lids": {
+        "sealed": "Sealed",
+        "ajar": "Ajar",
+        "open": "No lid"
+      },
+      "slider": {
+        "light": "Light when on",
+        "leafCm2": "Total leaf area",
+        "waterMl": "Water in the soil at the start"
+      },
+      "unit": {
+        "light": "µmol/m²/s",
+        "leafCm2": "cm²",
+        "waterMl": "mL"
+      },
+      "advice": {
+        "hot": "Too hot: strong light takes the jar above 32 °C. Move it out of direct sun.",
+        "dark": "Too dark: daytime gains cannot cover respiration at night. Add more light.",
+        "drying": "Drying out: more than 30% of the water is gone after 7 days. Add water or close the lid further.",
+        "balanced": "Fairly balanced: not too hot, bright enough, and most of the water is still there after 7 days."
+      },
+      "readout": "Day {day}, {h} h after lights-on: CO₂ {co2} ppm, humidity {rh}%, {temp} °C, {soil} mL of water in the soil, {glass} mL on the glass.",
+      "chart": {
+        "co2": "CO₂ (ppm)",
+        "water": "Water in the soil and on the glass (mL)",
+        "temp": "Temperature (°C)"
+      },
+      "chartAria": "Seven-day chart: {name}",
+      "day": "Day {n}",
+      "note": "A simplified model for showing trends. It assumes well-mixed air and soil that releases CO₂ at a constant rate. Rates of air exchange, evaporation and heating are estimates, not measurements of a real jar.",
+      "builder": {
+        "title": "Build your own terrarium",
+        "intro": "Pick a jar and plants to see whether they suit each other. This is a starting point and does not account for plant size or growth rate.",
+        "kind": "Type of jar",
+        "kinds": {
+          "closed": "Closed jar",
+          "open": "Open jar"
+        },
+        "pick": "{n}/{max} plants chosen",
+        "plants": "Choose plants",
+        "empty": "Pick at least one plant.",
+        "ok": "No mismatches found in jar type, light or watering.",
+        "issue": {
+          "unsuitable": "{plant} is better in its own pot.",
+          "tooHumid": "{plant} suits an open jar better than a closed one.",
+          "light": "These plants need very different amounts of light.",
+          "water": "Some plants need evenly moist soil, while others need it to dry out fully between waterings."
+        }
+      },
+      "factsTitle": "What is happening in the jar?",
+      "facts": {
+        "co2": {
+          "title": "CO₂ shifts between day and night",
+          "text": "With enough light, plants take in CO₂. In the dark, plants and soil microbes release it."
+        },
+        "water": {
+          "title": "A miniature water cycle",
+          "text": "Water evaporates from soil and leaves, condenses on the glass and runs back to the soil. Glass that is always fogged can mean the jar is too wet."
+        },
+        "sun": {
+          "title": "Sunlight can overheat a jar",
+          "text": "Light passes through the glass and warms the inside, while a tight lid keeps warm air from escaping. That is why closed jars should stay out of direct sun."
+        },
+        "ward": {
+          "title": "From glass jars to long voyages",
+          "text": "In the 19th century, London doctor Nathaniel Bagshaw Ward popularised sealed glass cases for growing plants. \"Wardian cases\" helped plants survive long sea voyages."
+        }
+      },
+      "draft": "This content is a draft awaiting review. The model only shows trends."
     }
   },
   "astronomy": {
@@ -2456,9 +2970,8 @@
       "intro": "The sky was humanity's first clock and calendar. This section starts with something everyone has heard of but few know the roots of: the 12 signs of the zodiac.",
       "zodiacBlurb": "Which band of stars the Sun crosses during the year, why the Babylonians divided it into 12, and where things in the sky really are.",
       "skyBlurb": "Earth's axis wobbles very slowly: the spring equinox has moved into another constellation and the pole star changes too. Enter a birthday to see that day's sky.",
-      "comingTitle": "Coming soon",
-      "coming": "The history of the 12 signs through real artefacts (Babylonian clay tablets, the Dendera zodiac…) and their variants in India, China and Vietnam.",
-      "testsBlurb": "Scientific tests of astrology: double-blind experiments, time twins, birth month, the doctor's pull and the Forer effect."
+      "testsBlurb": "Scientific tests of astrology: double-blind experiments, time twins, birth month, the doctor's pull and the Forer effect.",
+      "historyBlurb": "From Babylonian clay tablets to Dendera, the 28 mansions and the Year of the Cat, told through photos of real objects."
     },
     "con": {
       "Ari": "Aries",
@@ -2576,7 +3089,10 @@
         }
       },
       "nextTitle": "Read next",
-      "nextText": "Why is 1 January no longer in Capricornus? The sky has shifted since the Babylonians named the signs."
+      "nextText": "Why is 1 January no longer in Capricornus? The sky has shifted since the Babylonians named the signs.",
+      "historyNext": "Who came up with the 12 signs, and how did they travel the world?",
+      "galleryTitle": "The faces of the 12 signs",
+      "galleryIntro": "These pictures come from Urania's Mirror, a set of 32 constellation cards engraved by Sidney Hall and first published in 1824. The original cards have holes punched at the stars: hold one up to a light and the constellation appears. Some cards also show neighbouring constellations, including ones no longer used, such as Musca Borealis (the fly) above Aries. Pick a card to see where the sign came from."
     },
     "sky": {
       "title": "The sky has shifted since Babylon",
@@ -2713,8 +3229,8 @@
           "twins": {
             "title": "Dean & Kelly 2003: \"time twins\"",
             "where": "Journal of Consciousness Studies 10 (6–7)",
-            "method": "Used lifelong follow-up data on more than 2,000 people born in London in March 1958, many of them minutes apart and so with nearly identical charts. More than 100 traits were compared: intelligence, personality, occupation, health, marriage…",
-            "result": "People born close together were no more alike than people born far apart. Geoffrey Dean had been an astrologer before doing this research."
+            "method": "Used data on 2,101 people born in London on 3–9 March 1958, on average 4.8 minutes apart, so their charts were nearly identical. It compared 110 traits measured at ages 11, 16 and 23: IQ, personality, physical traits, occupation, marital status…",
+            "result": "People born close together were no more alike than chance: the correlation was effectively zero. Geoffrey Dean had been an astrologer before doing this research."
           },
           "hartmann": {
             "title": "Hartmann and colleagues 2006: over 15,000 people",
@@ -2725,7 +3241,7 @@
           "selfattr": {
             "title": "Eysenck: when people know their sign",
             "where": "Mayo, White & Eysenck 1978; Eysenck & Nias 1982",
-            "method": "The first study, with about 2,000 people, found that those born under \"positive\" signs were slightly more extraverted, as astrology says. Later studies separated people who knew astrology from those who did not.",
+            "method": "The first study, with 2,324 people, found that those born under \"positive\" signs were slightly more extraverted, as astrology says. Later studies separated people who knew astrology from those who did not.",
             "result": "The link appeared only among people who knew the traits of \"their\" sign. They unwittingly described themselves to fit. This is called self-attribution: astrology does have a real effect, but through belief, not through the planets."
           },
           "mars": {
@@ -2752,8 +3268,8 @@
         "title": "3. Birth month has real effects, but not the sign",
         "intro": "Some things really do differ by birth month. The question is whether the sign is responsible, or something else that comes with the month.",
         "boland": {
-          "title": "1.7 million medical records",
-          "text": "Boland and colleagues (2015) examined the records of about 1.7 million patients in New York and found 55 diseases linked to birth month. Many links fit the conditions during pregnancy and infancy: sunlight, pollen, flu season."
+          "title": "1.75 million medical records",
+          "text": "Boland and colleagues (2015) examined the records of about 1.75 million patients in New York and found 55 diseases linked to birth month. The authors suggest that seasonal factors in early development may play a role. These are statistical links, not proof of cause."
         },
         "rae": {
           "title": "The relative age effect",
@@ -2836,6 +3352,244 @@
       "summaryTitle": "In short",
       "summary": "Under controlled tests, signs and charts predict personality or fate no better than guessing. The real effects people attribute to signs come from the season of birth, age-group cut-offs, or the reader's own belief. That does not make the 12 signs less interesting: they are one of humanity's oldest systems for measuring the sky.",
       "sources": "Sources"
+    },
+    "history": {
+      "title": "A history of the 12 zodiac signs",
+      "intro": "The 12 signs grew out of calendar-making and planet-watching in Mesopotamia, then travelled through Egypt, Greece, India, the Islamic world and Europe. Every picture here is a photograph or scan of a real object; none is a reconstruction or AI-generated.",
+      "q": {
+        "aries": {
+          "q": "In the Babylonian star list MUL.APIN, what did the stars of today's Aries represent?",
+          "a": "A ram",
+          "b": "A hired man",
+          "c": "A plough",
+          "answer": "b",
+          "explain": "It was called LÚ.ḪUN.GÁ, \"the Hired Man\" (a farm worker). The ram replaced it later, probably as the constellation became linked with Dumuzi the Shepherd. \"The Plough\" (MUL.APIN) is a different constellation, the first in the list."
+        }
+      },
+      "timelineTitle": "The journey, object by object",
+      "timelineIntro": "In order of the objects' dates. Select a photo to see it larger.",
+      "signsTitle": "The 12 signs: original names and real dates",
+      "signsIntro": "Names in capitals are the MUL.APIN names, written with Sumerian signs used in Babylonian texts. Dates are computed for the current year. Each sign has a Urania's Mirror constellation card (first published in 1824) and a real photo of the sky; the photographer added the lines and the names.",
+      "signDates": "Horoscope dates",
+      "realDates": "Sun in the constellation",
+      "brightest": "Brightest star",
+      "variantsTitle": "Variants",
+      "variantsIntro": "Many civilisations divided the sky or time into parts, but not every system follows the path of the Sun.",
+      "draft": "Dates for many ancient objects are estimates and may still be debated.",
+      "nextText": "The signs went from calendar tool to fortune-telling. How does astrology do when it is put to the test?",
+      "items": {
+        "kudurru": {
+          "when": "12th century BCE",
+          "title": "Divine symbols on a stone",
+          "text": "A kudurru recorded a royal land grant, with symbols of the gods to protect the agreement. A crescent moon, a star and the Sun sit at the top of this one. Some kudurru figures, such as the goat-fish, resemble later constellations, but scholars have not settled whether they stood for constellations."
+        },
+        "mulapin": {
+          "when": "About 1000 BCE",
+          "title": "MUL.APIN: 17 or 18 constellations, not yet 12",
+          "text": "MUL.APIN was compiled around 1000 BCE and lists 66 stars and constellations, with 17 or 18 constellations along the zodiac. It uses an ideal year of 12 months of 30 days, the pattern later copied by the 12 signs of 30°. The earliest copy found dates to 686 BCE."
+        },
+        "twelve": {
+          "when": "About 409–398 BCE",
+          "title": "Twelve equal signs are born",
+          "text": "At the end of the 5th century BCE, when Babylon was under Persian rule, astronomers divided the ecliptic into 12 signs of 30°. Modern calculations place this between 409 and 398 BCE. It is the first known celestial coordinate system, letting planets be recorded and predicted with numbers. The Babylonians tied the signs to fixed stars, not to the spring equinox."
+        },
+        "seleucid": {
+          "when": "About 330–138 BCE",
+          "title": "From omens for kings to individual fates",
+          "text": "This clay tablet from Uruk holds omens: some predict a person's life from their birth, others concern affairs of state. Along with Babylonian horoscopes, texts like this show the zodiac being applied to individuals."
+        },
+        "dendera": {
+          "when": "About 50 BCE",
+          "title": "The Dendera zodiac",
+          "text": "A ceiling relief from a chapel of Osiris in the temple of Hathor. The ram, bull, scorpion and goat-fish look Greco-Roman, while Aquarius is the flood god Hapi pouring water from two vases. Its planets and two eclipses help date it to about 50 BCE. It was removed with saws and gunpowder and taken to Paris in 1821."
+        },
+        "farnese": {
+          "when": "About 150 CE",
+          "title": "The sky on Atlas's shoulders",
+          "text": "One of the oldest surviving images of the celestial sphere with the Greek constellations: the globe shows 41 or 42 of the 48 classical figures, seen from outside the sky. One theory says it used Hipparchus's data, but this is strongly disputed."
+        },
+        "ptolemy": {
+          "when": "2nd century CE",
+          "title": "Ptolemy ties the signs to the seasons",
+          "text": "Ptolemy clearly set out the \"tropical\" zodiac: signs start from the spring equinox, not from the constellations of the same name. He knew about precession through Hipparchus. His Tetrabiblos laid the basis of Western astrology, which still uses this division."
+        },
+        "bethalpha": {
+          "when": "6th century CE",
+          "title": "A zodiac on a synagogue floor",
+          "text": "The mosaic floor at Beth Alpha shows the sun god Helios in a four-horse chariot, ringed by 12 signs labelled in Hebrew, with the four seasons in the corners. Scholars still debate why several synagogues had this design: as a calendar, as belief, or simply as decoration."
+        },
+        "sufi": {
+          "when": "10th-century book, copied 1100–1125",
+          "title": "Al-Sufi's Book of Fixed Stars",
+          "text": "Abbasid-era astronomers translated Greek books into Arabic, then made their own observations to correct Ptolemy. Al-Sufi described 48 constellations, grouped as zodiacal, northern and southern. The pages shown cover Corona Borealis and Boötes. Many stars keep Arabic-derived names, such as Deneb Algedi (\"tail of the goat\")."
+        },
+        "chartres": {
+          "when": "13th century",
+          "title": "Signs in Chartres Cathedral",
+          "text": "This window pairs the signs with the work of each month, like a farming calendar. January is two-faced Janus, looking at both the old and new year. The zodiac served here as a way to mark time."
+        },
+        "prague": {
+          "when": "Since 1410",
+          "title": "The Prague astronomical clock",
+          "text": "The zodiac ring turns to show the Sun's place on the ecliptic. It sits off-centre because the dial uses a stereographic projection from the north pole. The oldest part of the clock dates from 1410."
+        },
+        "tresriches": {
+          "when": "Early 15th century",
+          "title": "The body divided by signs",
+          "text": "In the Très Riches Heures of the Duke of Berry, each sign matches a part of the body, from Aries at the head to Pisces at the feet. Medieval medicine used this scheme, but it has no scientific basis."
+        },
+        "bayer": {
+          "when": "1603",
+          "title": "Ophiuchus in Uranometria",
+          "text": "Johann Bayer drew Ophiuchus, the serpent bearer, in his star atlas Uranometria. It is one of Ptolemy's 48 constellations, so the \"13th\" zodiac constellation has been known for almost 2,000 years. It was never one of the 12 equal signs."
+        },
+        "kepler": {
+          "when": "1608",
+          "title": "Kepler reads a horoscope",
+          "text": "Johannes Kepler, who found the laws of planetary motion, also cast horoscopes. This page is from his first reading for Wallenstein, later a famous general; the margin notes are Wallenstein's own. Astronomy and astrology were not yet fully separate."
+        }
+      },
+      "photos": {
+        "kudurru": "Kudurru of King Meli-Shipak, Louvre (Sb 22)",
+        "mulapin": "Neo-Babylonian fragment of MUL.APIN, Louvre (AO 7540)",
+        "seleucid": "Seleucid clay tablet from Uruk with an incised circular figure, Royal Museums of Art and History, Belgium (O 176)",
+        "dendera": "The Dendera zodiac, Louvre (E 13482)",
+        "farnese": "The Farnese Atlas, National Archaeological Museum, Naples",
+        "bethalpha": "Mosaic floor of the Beth Alpha synagogue, Israel, with the zodiac wheel towards the top",
+        "sufi": "Al-Sufi's Book of Fixed Stars, copied in Iraq, 1100–1125",
+        "chartres": "The Zodiac window, Chartres Cathedral, France",
+        "prague": "Astronomical dial of the Prague clock, Czech Republic",
+        "tresriches": "Anatomical Man by the Limbourg brothers, Très Riches Heures",
+        "bayer": "Ophiuchus in Johann Bayer's Uranometria, 1603",
+        "kepler": "A page from Kepler's horoscope reading for Wallenstein, 1608",
+        "jaipur": "Rashi Yantra instruments at the Jantar Mantar observatory, Jaipur, India",
+        "dunhuang": "The Dunhuang star atlas, about 700 CE, British Library (Or.8210/S.3326)",
+        "suzhou": "Rubbing of the Suzhou star chart, with lines marking the 28 mansions",
+        "tang": "Tang tomb figurines: dragon, snake, goat and rooster, Capital Museum, Beijing",
+        "cat": "Cat statue for the 2011 Year of the Cat, Nguyen Hue Flower Street, Ho Chi Minh City",
+        "ewer": "Brass ewer base inlaid with silver and copper and decorated with zodiac signs, probably made in Iran, first half of the 13th century (The Met 91.1.530); Libra is clearly visible in the centre"
+      },
+      "signs": {
+        "aries": {
+          "meaning": "The Hired Man",
+          "text": "The ram came later, probably through a link with Dumuzi the Shepherd."
+        },
+        "taurus": {
+          "meaning": "The Bull of Heaven",
+          "text": "Also the name of the monster in the Epic of Gilgamesh. MUL.APIN starts its list along the Moon's path with the Pleiades, now part of this constellation."
+        },
+        "gemini": {
+          "meaning": "The Great Twins",
+          "text": "The name goes back to Old Babylonian sources. The Greeks later called its two brightest stars Castor and Pollux."
+        },
+        "cancer": {
+          "meaning": "The Crayfish",
+          "text": "The faintest of the 12. About 2,000 years ago the June solstice Sun was near here, hence the name Tropic of Cancer."
+        },
+        "leo": {
+          "meaning": "The Lion",
+          "text": "The lion has survived almost unchanged from Mesopotamia. Regulus lies so close to the ecliptic that the Moon sometimes covers it."
+        },
+        "virgo": {
+          "meaning": "The Furrow",
+          "text": "The original name comes from farming. Its brightest star, Spica (Latin for an ear of grain), still carries the idea."
+        },
+        "libra": {
+          "meaning": "The Scales",
+          "text": "The Babylonians called it both the scales and the scorpion's claws. Its two main stars still have Arabic names meaning \"southern claw\" and \"northern claw\"."
+        },
+        "scorpio": {
+          "meaning": "The Scorpion",
+          "text": "The scorpion has hardly changed. Its stretch of the ecliptic is so short under the IAU boundaries that the Sun stays only about a week."
+        },
+        "sagittarius": {
+          "meaning": "The god Pabilsag",
+          "text": "Pabilsag was a Mesopotamian god, later drawn as a half-animal archer. The centre of the Milky Way lies in this direction."
+        },
+        "capricorn": {
+          "meaning": "The Goat-Fish",
+          "text": "Half goat, half fish, this symbol of the god Ea appears on a seal from around the 21st century BCE."
+        },
+        "aquarius": {
+          "meaning": "The Great One",
+          "text": "Usually understood as the god Ea with flowing water. At Dendera the figure became the Egyptian flood god Hapi."
+        },
+        "pisces": {
+          "meaning": "The Tails",
+          "text": "This area once held different figures, including the goddess Anunitu. Today the spring equinox lies in Pisces."
+        }
+      },
+      "variants": {
+        "india": {
+          "title": "India: 12 rashis and 27 nakshatras",
+          "text": "India has 12 signs (rashis) with symbols close to the Greek ones, but fixed to the stars, not the seasons. It also has 27 (sometimes 28) nakshatras along the ecliptic, tied to the Moon's path. At Jantar Mantar, 12 Rashi Yantra dials measure ecliptic coordinates, one for each sign."
+        },
+        "mansions": {
+          "title": "China: the 28 mansions",
+          "text": "The 28 mansions (xiu) track the Moon through its roughly 27.3-day cycle against the stars. They vary in width and form four groups of seven: Azure Dragon, Black Tortoise, White Tiger and Vermilion Bird. The Dunhuang chart is regarded as the oldest complete star atlas; the Suzhou chart shows both the ecliptic and the mansions."
+        },
+        "animals": {
+          "title": "The 12 animals: years, not sky",
+          "text": "The 12 animals go with the 12 Earthly Branches, which count years, months and hours; they are not 12 parts of the ecliptic. Sharing the number 12 does not mean a shared origin. The system took shape and was standardised in the Han dynasty."
+        },
+        "cat": {
+          "title": "Vietnam: a cat, not a rabbit",
+          "text": "In Vietnam the year of Mão is the Year of the Cat; in China it is the Rabbit. A popular theory is that Mão (卯) sounds like mèo, \"cat\", but there is no certain explanation."
+        },
+        "islamic": {
+          "title": "The Islamic world: 12 signs, 28 lunar stations and debate",
+          "text": "Astronomers and astrologers used the 12 signs. Arabic tradition also had lunar stations (manāzil al-qamar), with 28 in a common system. Abu Ma'shar's work was translated into Latin from 1133. Scholars including Ibn al-Haytham, al-Biruni and Avicenna argued against astrology for both scientific and religious reasons."
+        }
+      },
+      "table": {
+        "caption": "The systems compared",
+        "system": "System",
+        "parts": "Parts",
+        "follows": "Follows",
+        "anchor": "Anchored to",
+        "rows": {
+          "babylon": {
+            "system": "Babylonian",
+            "parts": "12 × 30°",
+            "follows": "Sun, Moon, planets",
+            "anchor": "Fixed stars"
+          },
+          "west": {
+            "system": "Western (from Ptolemy)",
+            "parts": "12 × 30°",
+            "follows": "Sun, Moon, planets",
+            "anchor": "Spring equinox"
+          },
+          "rashi": {
+            "system": "Indian rashis",
+            "parts": "12 × 30°",
+            "follows": "Sun, Moon, planets",
+            "anchor": "Fixed stars"
+          },
+          "nakshatra": {
+            "system": "Indian nakshatras",
+            "parts": "27 (sometimes 28)",
+            "follows": "Moon",
+            "anchor": "Fixed stars"
+          },
+          "xiu": {
+            "system": "28 mansions",
+            "parts": "28, unequal",
+            "follows": "Moon",
+            "anchor": "Reference stars"
+          },
+          "animals": {
+            "system": "12 animals",
+            "parts": "Cycle of 12",
+            "follows": "Years, months, hours",
+            "anchor": "The calendar, not the sky"
+          }
+        }
+      },
+      "cardLabel": "Urania's Mirror card",
+      "skyLabel": "Photo of the sky",
+      "cardAlt": "{name} on a Urania''s Mirror card",
+      "skyAlt": "Photo of the constellation behind {name}, with lines drawn on"
     }
   }
 }

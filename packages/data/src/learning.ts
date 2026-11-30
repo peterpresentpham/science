@@ -8,5 +8,5 @@ export const ElementSymbol = z.enum(SYMBOLS);
 export const LearningId = z.string().regex(/^[a-z0-9-]+$/);
 export const Grade = z.union([z.literal(10), z.literal(11), z.literal(12)]);
 /** Mảng kiến thức của một mục học liệu; học liệu cũ đều là hoá học */
-export const Domain = z.enum(['chemistry', 'biology']);
+export const Domain = z.enum(['chemistry', 'physics', 'biology', 'astronomy']);
 export type Domain = z.infer<typeof Domain>;

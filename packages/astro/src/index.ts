@@ -4,6 +4,7 @@ export * from './moon';
 export * from './planets';
 export * from './precession';
 export * from './seasons';
+export * from './signs';
 export * from './sky';
 export * from './sun';
 export * from './time';

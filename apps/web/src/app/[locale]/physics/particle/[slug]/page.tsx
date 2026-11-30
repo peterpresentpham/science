@@ -5,8 +5,10 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
+import { PhotoFigure } from '@/components/ui/Photo';
 import { Link } from '@/i18n/navigation';
 import { cn, formatNumber } from '@/lib/format';
+import { findPhoto } from '@/lib/photos';
 import {
   formatMass,
   formatSci,
@@ -68,6 +70,7 @@ export default async function ParticlePage({
   const next = PARTICLES[index + 1];
   const color = kindColor(p.kind);
   const hadrons = p.kind === 'quark' ? hadronsWith(p.slug) : [];
+  const photo = findPhoto('particles', p.slug);
   const unc = formatUncertainty(p.mass, locale);
 
   const stability =
@@ -163,6 +166,16 @@ export default async function ParticlePage({
           {p.discovered.where[l]}
         </p>
       </section>
+
+      {photo && (
+        <PhotoFigure
+          photo={photo}
+          locale={l}
+          alt={t('photoAlt', { name: p.name[l] })}
+          sizes="(min-width: 768px) 46rem, 100vw"
+          className="mx-auto h-auto max-h-[30rem] w-full object-contain"
+        />
+      )}
 
       {hadrons.length > 0 && (
         <section className="space-y-3">

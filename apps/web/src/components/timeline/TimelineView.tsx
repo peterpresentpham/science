@@ -15,6 +15,9 @@ export const TIMELINE_KINDS = [
   'industry',
   'naming',
   'immunology',
+  'astronomy',
+  'botany',
+  'modern-physics',
 ] as const;
 export type TimelineKind = (typeof TIMELINE_KINDS)[number];
 
@@ -42,9 +45,12 @@ export function TimelineView({ items }: { items: TimelineItem[] }) {
   const [kind, setKind] = useState<TimelineKind | 'all'>('all');
   const shown = items.filter((i) => kind === 'all' || i.kind === kind);
 
+  const centuryLabel = (n: number) => (n < 0 ? t('centuryBce', { n: -n }) : t('century', { n }));
+
   const groups = new Map<number, TimelineItem[]>();
   for (const i of shown) {
-    const century = Math.floor(i.year / 100) + 1;
+    // Năm âm là trước Công nguyên: −401 → thế kỷ 5 TCN, ghi là −5
+    const century = i.year < 0 ? -Math.ceil(-i.year / 100) : Math.floor(i.year / 100) + 1;
     groups.set(century, [...(groups.get(century) ?? []), i]);
   }
 
@@ -71,8 +77,8 @@ export function TimelineView({ items }: { items: TimelineItem[] }) {
       </p>
 
       {[...groups].map(([century, list]) => (
-        <section key={century} aria-label={t('century', { n: century })} className="space-y-3">
-          <h2 className="font-display text-lg font-semibold">{t('century', { n: century })}</h2>
+        <section key={century} aria-label={centuryLabel(century)} className="space-y-3">
+          <h2 className="font-display text-lg font-semibold">{centuryLabel(century)}</h2>
           <ol className="space-y-4 border-l-2 border-border pl-5">
             {list.map((i) => (
               <li key={i.id} className="relative">
@@ -84,7 +90,9 @@ export function TimelineView({ items }: { items: TimelineItem[] }) {
                       ? 'bg-[var(--series-1)]'
                       : i.kind === 'immunology'
                         ? 'bg-[var(--series-3)]'
-                        : 'bg-fg'
+                        : i.kind === 'astronomy'
+                          ? 'bg-[var(--series-2)]'
+                          : 'bg-fg'
                   )}
                 />
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
