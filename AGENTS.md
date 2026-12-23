@@ -44,8 +44,8 @@ Instructions for AI coding agents working in this repository. `CLAUDE.md` import
 
 ## Documentation (Vietnamese)
 
-- `docs/kien-truc.md`: packages, URLs, data pipeline, code conventions, how to add a domain or page, SEO, offline, UI theme
-- `docs/tinh-nang.md`: current features, known limitations, pending decisions, ideas not yet built
+- `docs/kien-truc.md`: packages, data pipeline, code conventions, how to add a domain or page, SEO, offline, UI theme
+- `docs/tinh-nang.md`: pages and URL parameters, current features, known limitations, pending decisions, ideas not yet built
 - `docs/noi-dung.md`: content principles and style, data sources and licences, items awaiting review
 
 Keep these up to date when a change affects them. Do not add progress logs or dated plans; record only the current state.

@@ -16,3 +16,4 @@ apps/web/public/images/photos
 apps/web/public/rdkit
 
 .data/
+.analysis/

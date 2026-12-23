@@ -11,6 +11,7 @@ test-results
 # Dữ liệu: snapshot tải về và JSON sinh ra, không format tay
 packages/data/raw
 packages/astro/data
+packages/astro/textures
 packages/photos/data
 packages/photos/images
 apps/web/public/data

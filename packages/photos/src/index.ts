@@ -1,6 +1,7 @@
 import artifacts from '../data/artifacts.json' with { type: 'json' };
 import cells from '../data/cells.json' with { type: 'json' };
 import compounds from '../data/compounds.json' with { type: 'json' };
+import galaxy from '../data/galaxy.json' with { type: 'json' };
 import particles from '../data/particles.json' with { type: 'json' };
 import plants from '../data/plants.json' with { type: 'json' };
 import signs from '../data/signs.json' with { type: 'json' };
@@ -39,6 +40,7 @@ const LISTS = {
   artifacts,
   cells,
   compounds,
+  galaxy,
   particles,
   plants,
   signs,

@@ -1,11 +1,11 @@
 # Khoa học: hoá học, vật lý và sinh học tương tác
 
 Web **hoàn toàn tĩnh** (Next.js static export), không có backend và không cần tài khoản.
-Giải thích khoa học tự nhiên bằng hình ảnh tương tác, chia theo mảng: Hoá học (`/chemistry`), Vật lý (`/physics`), Sinh học (`/biology`).
+Giải thích khoa học tự nhiên bằng hình ảnh tương tác, chia theo mảng: Hoá học (`/chemistry`), Vật lý (`/physics`), Sinh học (`/biology`), Thiên văn (`/astronomy`).
 Tài liệu (tiếng Việt):
 
-- [`docs/kien-truc.md`](docs/kien-truc.md): package, URL, dữ liệu, quy ước, cách thêm mảng, SEO, offline, giao diện
-- [`docs/tinh-nang.md`](docs/tinh-nang.md): tính năng hiện có, hạn chế, việc chờ quyết định, ý tưởng
+- [`docs/kien-truc.md`](docs/kien-truc.md): package, dữ liệu, quy ước, cách thêm mảng, SEO, offline, giao diện
+- [`docs/tinh-nang.md`](docs/tinh-nang.md): các trang và tham số URL, tính năng, hạn chế, việc chờ quyết định, ý tưởng
 - [`docs/noi-dung.md`](docs/noi-dung.md): nguyên tắc nội dung, văn phong, nguồn dữ liệu, mục cần duyệt
 
 ## Cấu trúc

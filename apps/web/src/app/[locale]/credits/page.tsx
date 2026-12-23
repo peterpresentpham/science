@@ -8,6 +8,7 @@ import { CELL_BY_SLUG, cellHref } from '@/lib/bio';
 import { BY_CID, compoundName } from '@/lib/compounds';
 import { readElement } from '@/lib/element-data.server';
 import { ELEMENTS } from '@/lib/elements';
+import type { GalaxyPlaceId } from '@/lib/galaxy';
 import { getPhoto, type Photo, PHOTOS } from '@/lib/photos';
 import { PARTICLE_BY_SLUG, particleHref } from '@/lib/physics';
 import { plantAnchor, PLANTS } from '@/lib/plants';
@@ -108,6 +109,14 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
         photo,
         href: `/chemistry/compound/${photo.id}`,
         name: compoundName(BY_CID.get(Number(photo.id))!, l),
+      })),
+    },
+    {
+      key: 'galaxy' as const,
+      rows: PHOTOS.galaxy.map((photo) => ({
+        photo,
+        href: `/astronomy/milky-way?object=${photo.id}`,
+        name: a(`galaxy.place.${photo.id as GalaxyPlaceId}.name`),
       })),
     },
   ];
@@ -347,6 +356,48 @@ export default async function CreditsPage({ params }: PageProps<'/[locale]/credi
               JPL Solar System Dynamics
             </a>{' '}
             (NASA, public domain): {t('jpl')}
+          </li>
+          <li>
+            <a href="https://www.solarsystemscope.com/textures/" className="hover:underline">
+              Solar System Scope
+            </a>{' '}
+            (
+            <a href="https://creativecommons.org/licenses/by/4.0/" className="hover:underline">
+              CC BY 4.0
+            </a>
+            ): {t('planets')}
+          </li>
+          <li>
+            <a href="https://github.com/nasa/NASA-3D-Resources" className="hover:underline">
+              NASA 3D Resources
+            </a>{' '}
+            (NASA, public domain): {t('moons')}
+          </li>
+          <li>
+            <a href="https://www.eso.org/public/images/eso1339g/" className="hover:underline">
+              NASA/JPL-Caltech/ESO/R. Hurt
+            </a>{' '}
+            (
+            <a href="https://creativecommons.org/licenses/by/4.0/" className="hover:underline">
+              CC BY 4.0
+            </a>
+            ): {t('milkyWay')}
+          </li>
+          <li>
+            <a href="https://github.com/astronexus/HYG-Database" className="hover:underline">
+              HYG Star Database (David Nash)
+            </a>{' '}
+            (
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/" className="hover:underline">
+              CC BY-SA 4.0
+            </a>
+            ): {t('hyg')}
+          </li>
+          <li>
+            <a href="https://physics.mcmaster.ca/~harris/mwgc.dat" className="hover:underline">
+              Harris (1996, 2010): Milky Way Globular Clusters
+            </a>{' '}
+            (AJ 112, 1487): {t('harris')}
           </li>
           <li>
             <a href="https://commons.wikimedia.org/" className="hover:underline">

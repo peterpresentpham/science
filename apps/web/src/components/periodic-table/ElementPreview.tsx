@@ -4,6 +4,8 @@ import { electronConfiguration, shells, toNotation } from '@science/chem';
 import type { ElementLite } from '@science/data';
 import type { LensId } from '@science/data/lenses';
 import { useLocale, useTranslations } from 'next-intl';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 
 import { BohrModel } from '@/components/atom/BohrModel';
 import { ConfigText } from '@/components/ui/ConfigText';
@@ -28,10 +30,12 @@ interface Props {
  * - phần trên, chưa hover: mở đầu (tiêu đề + gợi ý, hoặc giải thích lăng kính đang chọn)
  * - phần trên, đang hover/focus: "thẻ mẫu vật" với mô hình nguyên tử chuyển động
  * - phần dưới, luôn hiện: hàng chip lăng kính (đặt ở đây để không đẩy bảng xuống)
+ * Cuộn xuống khuất vùng này thì thẻ mẫu vật hiện thêm một bản nổi trên màn hình.
  */
 export function ElementPreview({ el, lens, onLens, didYouKnow, wide }: Props) {
   const t = useTranslations();
   const locale = useLocale();
+  const [areaRef, areaHidden] = useScrolledAway<HTMLDivElement>();
 
   return (
     <div
@@ -39,15 +43,72 @@ export function ElementPreview({ el, lens, onLens, didYouKnow, wide }: Props) {
       // Bảng 32 cột: khoảng trống phía trên rộng hơn (cột 3–26), đặt vào giữa
       style={{ gridColumn: wide ? '6 / span 18' : '3 / span 10', gridRow: '1 / span 3' }}
     >
-      <div className="flex min-h-0 flex-1 items-stretch" aria-live="polite">
-        {el ? (
-          <Specimen el={el} t={t} locale={locale} />
-        ) : (
+      <div ref={areaRef} className="relative flex min-h-0 flex-1 items-stretch" aria-live="polite">
+        {/* Phần mở đầu luôn giữ chỗ (chỉ ẩn đi) để chiều cao các hàng của bảng không đổi khi hover */}
+        <div className={cn('flex min-w-0 flex-1', el && 'invisible')}>
           <Hero t={t} lens={lens} onClear={() => onLens(null)} didYouKnow={didYouKnow} />
+        </div>
+        {/* Thẻ mẫu vật phủ lên trên, không tham gia tính chiều cao của lưới */}
+        {el && (
+          <div className="absolute inset-0 flex">
+            <Specimen el={el} t={t} locale={locale} />
+          </div>
         )}
       </div>
       <LensBar active={lens} onChange={onLens} compact className="pl-2" />
+      {el && areaHidden && (
+        <FloatingCard z={el.z}>
+          <Specimen el={el} t={t} locale={locale} />
+        </FloatingCard>
+      )}
     </div>
+  );
+}
+
+/** true khi hơn nửa phần tử đã ra khỏi màn hình (tính cả phần bị header che). */
+function useScrolledAway<E extends Element>() {
+  const ref = useRef<E>(null);
+  const [away, setAway] = useState(false);
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+    const io = new IntersectionObserver(
+      ([entry]) => setAway(!!entry && entry.intersectionRatio < 0.5),
+      { rootMargin: '-72px 0px 0px 0px', threshold: 0.5 }
+    );
+    io.observe(node);
+    return () => io.disconnect();
+  }, []);
+  return [ref, away] as const;
+}
+
+/**
+ * Bản nổi của thẻ mẫu vật, nằm ở nửa màn hình đối diện với ô đang xem để không che ô đó.
+ * Gắn vào body để `position: fixed` không bị ảnh hưởng bởi phần tử cha. Trình đọc màn hình đã đọc
+ * thẻ gốc nên bản này ẩn với chúng.
+ */
+function FloatingCard({ z, children }: { z: number; children: React.ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const card = ref.current;
+    const cell = document.querySelector(`a[data-z="${z}"]`);
+    if (!card || !cell) return;
+    const { top, height } = cell.getBoundingClientRect();
+    const cellInUpperHalf = top + height / 2 < window.innerHeight / 2;
+    card.style.top = cellInUpperHalf ? 'auto' : '5rem';
+    card.style.bottom = cellInUpperHalf ? '1rem' : 'auto';
+  }, [z]);
+
+  return createPortal(
+    <div
+      ref={ref}
+      aria-hidden
+      className="pointer-events-none fixed inset-x-3 top-20 z-40 mx-auto flex h-40 max-w-3xl rounded-2xl shadow-float"
+    >
+      {children}
+    </div>,
+    document.body
   );
 }
 

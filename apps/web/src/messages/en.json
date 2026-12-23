@@ -55,7 +55,7 @@
     "disordersDescription": "Allergy, autoimmunity, immunodeficiency and cytokine storms: an interactive grid of what the immune system targets and how hard; the three steps of an allergy; CD4 counts in HIV with and without treatment.",
     "mythsDescription": "12 things people often say about immunity and vaccines: guess myth or fact, then read the explanation with a source.",
     "astronomy": "Astronomy",
-    "astronomyDescription": "Astronomy through interactive visuals: the Sun's path through the constellations, precession, and the real story behind the 12 zodiac signs.",
+    "astronomyDescription": "Astronomy through interactive visuals: a 3D Solar System, the Sun's path through the constellations, precession, and the real story behind the 12 zodiac signs.",
     "zodiacDescription": "Why there are 12 zodiac signs: the Sun crosses 13 constellations of very unequal width, and the Babylonians split its path into 12 × 30°. Drag the date to see the Sun, Moon and planets against real stars.",
     "zodiacSkyDescription": "Precession moved the spring equinox from Aries into Pisces and changes the pole star. Enter your birthday to compare your horoscope sign with the constellation the Sun was really in, including Ophiuchus.",
     "zodiacTestsDescription": "Astrology has been tested many times: Carlson's double-blind experiment, time twins, the Mars effect, birth month and the southern hemisphere, the doctor's pull versus Mars, and the Forer effect.",
@@ -65,7 +65,10 @@
     "terrariumDescription": "Simulate CO₂, water and temperature in a terrarium over seven days, then choose plants and check whether they suit a closed or open jar.",
     "quantumDescription": "Three interactive quantum simulations: Young's slits with single particles, an electron in a box, and quantum tunnelling.",
     "hadronsDescription": "Combine quarks and antiquarks into baryons or mesons. See why hadrons must be colour-neutral, find their charge and meet the proton, pion and J/psi.",
-    "higgsDescription": "Explore 278 real four-lepton events from CMS open data. Filter them, change the bin width and look for groups near the Z and Higgs boson masses."
+    "higgsDescription": "Explore 278 real four-lepton events from CMS open data. Filter them, change the bin width and look for groups near the Z and Higgs boson masses.",
+    "solarSystemDescription": "A moving 3D model of the Solar System with today's real positions: zoom in to every planet and large moon, change the speed of time, and see it at true scale.",
+    "milkyWayDescription": "A 3D Milky Way with more than 30 marked places: spiral arms, the black hole Sagittarius A*, nebulae, clusters, familiar stars and neighbouring galaxies, with real photos.",
+    "eclipsesDescription": "Simulations of real solar and lunar eclipses from 1900 to 2100: the Moon’s shadow crossing Earth, the corona at totality, the red Moon, and why eclipses do not happen every month."
   },
   "nav": {
     "table": "Periodic table",
@@ -106,7 +109,10 @@
     "terrarium": "Terrariums",
     "quantum": "Quantum",
     "hadrons": "Build hadrons",
-    "higgs": "Hunt for the Higgs"
+    "higgs": "Hunt for the Higgs",
+    "solarSystem": "Solar System",
+    "milkyWay": "Milky Way",
+    "eclipses": "Eclipses"
   },
   "table": {
     "label": "Periodic table of the chemical elements",
@@ -252,7 +258,13 @@
     "plantsIntro": "Photos from Wikimedia Commons and iNaturalist, resized and converted to WebP.",
     "cells": "Immune cell images",
     "particles": "Particle physics photos",
-    "compounds": "Compound photos"
+    "compounds": "Compound photos",
+    "planets": "surface maps of the Sun, planets, the Moon and Saturn’s rings; resized and colour-adjusted",
+    "moons": "maps of Io, Europa, Ganymede, Callisto, Titan, Enceladus, Iapetus, Pluto and Charon; gaps patched and colours adjusted",
+    "galaxy": "Milky Way object photos",
+    "milkyWay": "Milky Way illustration, resized and turned into a 3D volume",
+    "hyg": "positions, brightness and colours of nearby stars; filtered and converted to galactic coordinates (derived file under the same licence)",
+    "harris": "positions of globular clusters"
   },
   "friendly": {
     "roomTemp": "{phase} at room temperature",
@@ -1357,8 +1369,8 @@
     },
     "astronomy": {
       "name": "Astronomy",
-      "eyebrow": "Ecliptic · 13 constellations · precession",
-      "blurb": "The real story behind the 12 zodiac signs: the Sun's path, real stars, and why today's sky differs from the Babylonians'."
+      "eyebrow": "Solar System · ecliptic · precession",
+      "blurb": "Fly past the planets in a 3D model, then find the real story behind the 12 zodiac signs and why today's sky differs from the Babylonians'."
     }
   },
   "home": {
@@ -2967,11 +2979,14 @@
     "hub": {
       "eyebrow": "Astronomy",
       "title": "Astronomy",
-      "intro": "The sky was humanity's first clock and calendar. This section starts with something everyone has heard of but few know the roots of: the 12 signs of the zodiac.",
+      "intro": "The sky was humanity's first clock and calendar. Fly past the planets, then explore something everyone has heard of but few know the roots of: the 12 signs of the zodiac.",
       "zodiacBlurb": "Which band of stars the Sun crosses during the year, why the Babylonians divided it into 12, and where things in the sky really are.",
       "skyBlurb": "Earth's axis wobbles very slowly: the spring equinox has moved into another constellation and the pole star changes too. Enter a birthday to see that day's sky.",
       "testsBlurb": "Scientific tests of astrology: double-blind experiments, time twins, birth month, the doctor's pull and the Forer effect.",
-      "historyBlurb": "From Babylonian clay tablets to Dendera, the 28 mansions and the Year of the Cat, told through photos of real objects."
+      "historyBlurb": "From Babylonian clay tablets to Dendera, the 28 mansions and the Year of the Cat, told through photos of real objects.",
+      "solarBlurb": "A moving 3D model of the Sun, eight planets, Pluto and nine moons. Zoom in to any world, or switch to true scale to see how empty space really is.",
+      "galaxyBlurb": "Our galaxy in 3D: spiral arms, the central black hole, nebulae, clusters and where the Sun sits. Fly to each place and see real photos.",
+      "eclipseBlurb": "Stand in Phan Thiet in 1995 or Egypt in 2027 and watch the sky go dark. Simulations of real eclipses from 1900 to 2100."
     },
     "con": {
       "Ari": "Aries",
@@ -3010,7 +3025,18 @@
       "venus": "Venus",
       "mars": "Mars",
       "jupiter": "Jupiter",
-      "saturn": "Saturn"
+      "saturn": "Saturn",
+      "uranus": "Uranus",
+      "neptune": "Neptune",
+      "io": "Io",
+      "europa": "Europa",
+      "ganymede": "Ganymede",
+      "callisto": "Callisto",
+      "titan": "Titan",
+      "enceladus": "Enceladus",
+      "iapetus": "Iapetus",
+      "pluto": "Pluto",
+      "charon": "Charon"
     },
     "strip": {
       "east": "East",
@@ -3590,6 +3616,422 @@
       "skyLabel": "Photo of the sky",
       "cardAlt": "{name} on a Urania''s Mirror card",
       "skyAlt": "Photo of the constellation behind {name}, with lines drawn on"
+    },
+    "solar": {
+      "title": "The Solar System",
+      "intro": "Eight planets and Pluto where they really are today, in motion. Scroll to zoom in and out; click a world to fly to it.",
+      "label": "3D model of the Solar System. Arrow keys rotate, plus and minus zoom, space pauses.",
+      "loading": "Building the model…",
+      "failed": "The 3D model could not start: this browser has no WebGL support, or you are offline.",
+      "overview": "Overview",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fullscreen": "Full screen",
+      "close": "Close, back to overview",
+      "play": "Play",
+      "pause": "Pause",
+      "today": "Today",
+      "speedLabel": "Speed of time",
+      "speed": {
+        "real": "Real time",
+        "hour": "1 hour/s",
+        "day": "1 day/s",
+        "week": "1 week/s",
+        "month": "1 month/s",
+        "year": "1 year/s"
+      },
+      "trueScale": "True scale",
+      "orbits": "Orbits",
+      "names": "Names",
+      "pickLabel": "Pick a world",
+      "noteNice": "Easy-to-see mode: planets are drawn larger and distances are compressed.",
+      "noteTrue": "True scale: sizes and distances share one ruler. The planets shrink to dots; click a name to fly there.",
+      "help": "Drag to rotate, scroll or pinch to zoom.",
+      "kind": {
+        "star": "Star",
+        "planet": "Planet",
+        "moonOf": "Moon of {name}",
+        "dwarf": "Dwarf planet"
+      },
+      "fact": {
+        "diameter": "Diameter",
+        "fromSun": "Distance from the Sun now",
+        "light": "Sunlight takes",
+        "fromParent": "Distance from its planet",
+        "orbit": "One orbit",
+        "spin": "One rotation",
+        "tilt": "Axial tilt",
+        "gravity": "Gravity"
+      },
+      "unit": {
+        "km": "{v} km",
+        "millionKm": "{v} million km",
+        "au": "{v} AU",
+        "minutes": "{v} min",
+        "hours": "{v} hours",
+        "days": "{v} days",
+        "years": "{v} years",
+        "deg": "{v}°",
+        "ms2": "{v} m/s²"
+      },
+      "retrograde": "spins backwards",
+      "about": {
+        "sun": "A star holding about 99.8% of the system's mass. In its core hydrogen fuses into helium, releasing nearly all the energy the planets receive.",
+        "mercury": "The smallest and fastest planet. With almost no atmosphere to hold heat, days reach about 430 °C and nights drop to −180 °C.",
+        "venus": "The hottest planet, though not the closest to the Sun: thick CO₂ keeps it near 465 °C. It spins backwards, so slowly that one rotation outlasts its year.",
+        "earth": "The only place known to have life. Look at the night side to see city lights.",
+        "mars": "Its red comes from rusted iron in the dust. Here stands Olympus Mons, a volcano about 22 km high.",
+        "jupiter": "Heavier than all the other planets combined. The Great Red Spot is a storm wider than Earth, watched continuously since the 19th century.",
+        "saturn": "Its rings span about 280,000 km yet are mostly only some 10 m thick, made of countless pieces of ice. On average the planet is less dense than water.",
+        "uranus": "It lies almost on its side: with an axis tilted by 98°, each pole gets about 42 years of light, then 42 of darkness.",
+        "neptune": "Found in 1846 by calculation before it was seen. Its true colour is pale blue, not the deep blue of many older images.",
+        "moon": "It always shows Earth the same face because one rotation takes exactly as long as one orbit.",
+        "io": "The most volcanically active world in the Solar System. Jupiter's tides knead and heat its interior.",
+        "europa": "Beneath its cracked ice shell there is very likely an ocean holding more liquid water than all the seas on Earth.",
+        "ganymede": "The largest moon in the Solar System, bigger than Mercury, and the only moon known to have its own magnetic field.",
+        "callisto": "One of the oldest, most heavily cratered surfaces known: almost unchanged for about 4 billion years.",
+        "titan": "The only moon with a thick atmosphere. It has rain, rivers and lakes, but of liquid methane rather than water.",
+        "enceladus": "A white ball of ice only about 500 km wide. From cracks near its south pole, water from a buried ocean sprays straight into space.",
+        "iapetus": "A two-tone moon: one half dark as tar, the other bright as snow. A mountain ridge also runs along its equator.",
+        "pluto": "Classed as a dwarf planet since 2006. New Horizons flew past in 2015 and found a heart-shaped plain of nitrogen ice. Its tilted, stretched orbit sometimes brings it closer to the Sun than Neptune.",
+        "charon": "Half as wide as Pluto. The two always show each other the same face and circle a point that lies between them."
+      },
+      "honestTitle": "What is real and what is drawn for clarity",
+      "honest": {
+        "positions": "Planet positions come from JPL's approximate orbital elements, good for about 1800–2050; the clock stops at those limits. Moons are treated as moving on circles.",
+        "spin": "When time runs fast, rotation and moons are slowed so they do not flicker. Press “Today” to put everything back in its true place.",
+        "maps": "Surfaces are maps stitched from spacecraft images, with some gaps filled in. Europa, Ganymede, Callisto, Enceladus and Iapetus are black-and-white images with colour added; Earth’s clouds are not today’s weather; relief and atmospheric glow are exaggerated.",
+        "detail": "Zoomed in very close, the maps run out of sharpness: the finest rock and cloud detail is then generated by computer to avoid blur and is not real terrain. Shadows of moons on planets are computed; eclipses on Earth and Pluto appear only at true scale.",
+        "sky": "About 5,000 stars have their true positions, with approximate brightness and colour. The Milky Way is in the right place, but its dust clouds are illustrative. The real Sun is white."
+      }
+    },
+    "galaxy": {
+      "title": "The Milky Way",
+      "intro": "Our galaxy seen from outside, with its spiral arms, nebulae, clusters, black holes and neighbouring galaxies in their real places. Click a name to fly there.",
+      "label": "3D model of the Milky Way. Arrow keys rotate, plus and minus zoom, Escape returns to the overview.",
+      "loading": "Building the galaxy…",
+      "failed": "The 3D model could not start: this browser has no WebGL support, or you are offline.",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fullscreen": "Full screen",
+      "close": "Close, back to overview",
+      "viewLabel": "Viewpoint",
+      "view": {
+        "all": "Overview",
+        "top": "From above",
+        "edge": "Edge-on",
+        "earth": "From Earth"
+      },
+      "filterLabel": "Kinds of places shown",
+      "pickLabel": "Pick a place to fly to",
+      "ly": "{v} light-years",
+      "help": "Drag to rotate, scroll or pinch to zoom from a few light-years out to the Andromeda Galaxy. “From Earth” shows why the galaxy looks like a band of light: we sit inside the disk and see it edge-on.",
+      "kind": {
+        "structure": "Structure",
+        "blackhole": "Black holes",
+        "nebula": "Nebulae",
+        "cluster": "Star clusters",
+        "star": "Stars",
+        "galaxy": "Neighbouring galaxies"
+      },
+      "kindOne": {
+        "structure": "Structure",
+        "blackhole": "Black hole",
+        "nebula": "Nebula",
+        "cluster": "Star cluster",
+        "star": "Star",
+        "galaxy": "Galaxy"
+      },
+      "fact": {
+        "fromSun": "Distance from the Sun",
+        "fromCenter": "Distance from the centre",
+        "size": "Width"
+      },
+      "honestTitle": "What is real and what is illustrated",
+      "honest": {
+        "shape": "No one has ever photographed the Milky Way from outside. The arms follow a NASA and ESO illustration based on measurements; the far side of the centre is the least certain. This page adds the thickness and dust clouds.",
+        "places": "Markers sit at their measured direction and distance. Nebula distances can be off by 10% or more, so a marker may fall slightly outside its arm in the picture.",
+        "stars": "About 8,700 stars around the Sun and 157 globular clusters (yellow dots around the disk) come from real catalogues. The other specks merely follow the brightness of the picture: the real galaxy has at least 100 billion stars.",
+        "photos": "The object images are real photos (Cygnus X-1 is an illustration), placed where they belong and always facing you. Black holes and Betelgeuse are drawn many times larger, or they would be invisible."
+      },
+      "place": {
+        "sun": {
+          "name": "Sun",
+          "about": "We are here, in a minor arm about 27,000 light-years from the centre. The Sun takes roughly 220–230 million years to circle the galaxy (orange line): last time it was here, dinosaurs were just appearing."
+        },
+        "sgrA": {
+          "name": "Sagittarius A*",
+          "about": "The supermassive black hole at the very centre, about 4.3 million times the mass of the Sun. The image, released in 2022, came from radio telescopes across the Earth: the ring is hot gas, the dark middle is the black hole’s shadow. Here it is drawn thousands of times larger."
+        },
+        "bar": {
+          "name": "Central bar",
+          "about": "The middle of the galaxy is not a ball but a bar of old, yellow stars some 25,000 light-years long. That makes the Milky Way a barred spiral."
+        },
+        "scutumCentaurus": {
+          "name": "Scutum–Centaurus Arm",
+          "about": "One of the two major arms, starting at the near end of the bar. Spiral arms are not fixed strings of stars: they are more like traffic jams that stars enter and leave."
+        },
+        "perseus": {
+          "name": "Perseus Arm",
+          "about": "The major arm outside our own. The Crab Nebula and the Cassiopeia A remnant both lie in this direction."
+        },
+        "sagittarius": {
+          "name": "Sagittarius Arm",
+          "about": "The next arm inward from us. Looking toward the centre on summer nights, we see its Eagle and Lagoon nebulae."
+        },
+        "norma": {
+          "name": "Norma Arm",
+          "about": "An arm close to the centre, almost entirely hidden by dust in visible light. It was mapped with radio waves."
+        },
+        "outer": {
+          "name": "Outer Arm",
+          "about": "A sparse arm near the edge. Out here the disk of stars is slightly warped, like the rim of an overheated vinyl record."
+        },
+        "orionSpur": {
+          "name": "Orion Spur",
+          "about": "The minor arm that holds the Sun. Nearly every star you can see with the naked eye belongs to it."
+        },
+        "orion": {
+          "name": "Orion Nebula (M42)",
+          "about": "The nearest large star-forming region, visible to the naked eye in Orion’s sword. Thousands of very young stars sit inside this gas."
+        },
+        "carina": {
+          "name": "Carina Nebula",
+          "about": "Much larger and brighter than Orion, best seen from the south. It contains Eta Carinae, a star system of over 100 solar masses that flared up in the 19th century."
+        },
+        "eagle": {
+          "name": "Eagle Nebula (M16)",
+          "about": "At its heart stand the famous Pillars of Creation: columns of gas and dust a few light-years tall where stars are forming."
+        },
+        "lagoon": {
+          "name": "Lagoon Nebula (M8)",
+          "about": "A glowing cloud about 100 light-years across, toward the galactic centre. Under a truly dark sky it is a faint smudge to the naked eye."
+        },
+        "crab": {
+          "name": "Crab Nebula (M1)",
+          "about": "The remains of a stellar explosion recorded by Chinese astronomers in 1054, bright enough to see in daylight. At its centre a neutron star spins about 30 times a second."
+        },
+        "casA": {
+          "name": "Cassiopeia A",
+          "about": "The remnant of an explosion whose light reached Earth in the late 17th century, yet almost no one recorded it. The image combines X-ray, visible and infrared light, so the colours are not natural."
+        },
+        "ring": {
+          "name": "Ring Nebula (M57)",
+          "about": "A shell of gas blown off by a Sun-like star at the end of its life. The white dot in the middle is the leftover core. The Sun will reach its own final stages in about 5 billion years."
+        },
+        "helix": {
+          "name": "Helix Nebula",
+          "about": "One of the closest planetary nebulae. The name is a leftover from the days of small telescopes: it has nothing to do with planets."
+        },
+        "pleiades": {
+          "name": "Pleiades (M45)",
+          "about": "A young cluster about 100 million years old. The eye sees six or seven stars; there are more than a thousand. Vietnamese farmers once used it to time rice planting."
+        },
+        "doubleCluster": {
+          "name": "Double Cluster",
+          "about": "Two very young clusters side by side in the Perseus Arm, only about 14 million years old. They look best through binoculars."
+        },
+        "omegaCen": {
+          "name": "Omega Centauri",
+          "about": "The Milky Way’s largest globular cluster, with about 10 million stars. It may well be the surviving core of a small galaxy the Milky Way swallowed."
+        },
+        "m13": {
+          "name": "Hercules Cluster (M13)",
+          "about": "A ball of several hundred thousand old stars. In 1974 the Arecibo telescope sent a radio message toward it; the signal will take some 23,000 years to arrive."
+        },
+        "cygX1": {
+          "name": "Cygnus X-1",
+          "about": "The first object widely accepted as a black hole, about 21 times the Sun’s mass. It pulls gas from a neighbouring blue star; the gas heats up and shines in X-rays."
+        },
+        "gaiaBH1": {
+          "name": "Gaia BH1",
+          "about": "The closest known black hole to Earth, found in 2022. Nearly 10 solar masses and completely dark, it was given away by a companion star swinging around it."
+        },
+        "betelgeuse": {
+          "name": "Betelgeuse",
+          "about": "The red supergiant at Orion’s shoulder. In the Sun’s place it would swallow the orbit of Mars. It will explode as a supernova, though probably not for some 100,000 years. Its distance is still quite uncertain."
+        },
+        "sirius": {
+          "name": "Sirius",
+          "about": "The brightest star in the night sky, mostly because it is so close. Beside it is a white dwarf, the tiny dot at lower left in the photo."
+        },
+        "alphaCen": {
+          "name": "Alpha Centauri",
+          "about": "The nearest star system, made of three stars. The closest, Proxima, is 4.2 light-years away. At Voyager 1’s present speed that distance would take over 70,000 years."
+        },
+        "polaris": {
+          "name": "Polaris",
+          "about": "It sits almost directly above Earth’s North Pole, so it barely moves all night. It is a supergiant more than a thousand times as luminous as the Sun."
+        },
+        "vega": {
+          "name": "Vega",
+          "about": "The Weaver Girl of East Asian legend. As Earth’s axis slowly wobbles, Vega will be the bright star nearest the north pole in about 12,000 years."
+        },
+        "trappist1": {
+          "name": "TRAPPIST-1",
+          "about": "A tiny red star barely larger than Jupiter, with seven rocky, Earth-sized planets. A few orbit where water could be liquid."
+        },
+        "lmc": {
+          "name": "Large Magellanic Cloud",
+          "about": "A small companion galaxy, visible to the naked eye from the south. In 1987 a star was seen to explode in it, the nearest supernova of the modern telescope era."
+        },
+        "smc": {
+          "name": "Small Magellanic Cloud",
+          "about": "Stars here led Henrietta Leavitt, in 1912, to a way of measuring distance with variable stars. It is how we learned that other galaxies exist."
+        },
+        "sgrDwarf": {
+          "name": "Sagittarius Dwarf Galaxy",
+          "about": "A small galaxy hidden behind the Milky Way’s centre and not found until 1994. It is being torn apart, leaving a long stream of stars around our galaxy."
+        },
+        "andromeda": {
+          "name": "Andromeda Galaxy (M31)",
+          "about": "The nearest large galaxy, visible to the naked eye. The light you see tonight left it about 2.5 million years ago. It is approaching the Milky Way, though whether they will collide is not certain."
+        }
+      }
+    },
+    "eclipse": {
+      "title": "Solar and lunar eclipses",
+      "intro": "A 3D model of the Sun, Earth and Moon during real eclipses. Drag to rotate, scroll to zoom, watch the shadow sweep the ground, and see the sky at that moment in the corner.",
+      "kind": {
+        "solar": "Solar eclipse",
+        "lunar": "Lunar eclipse"
+      },
+      "type": {
+        "total": "Total",
+        "annular": "Annular",
+        "hybrid": "Hybrid",
+        "partial": "Partial",
+        "penumbral": "Penumbral"
+      },
+      "site": {
+        "greatest": "Best place",
+        "phanThiet": "Phan Thiet (Vietnam)",
+        "luxor": "Luxor (Egypt)",
+        "sydney": "Sydney (Australia)",
+        "hanoi": "Hanoi",
+        "hcm": "Ho Chi Minh City"
+      },
+      "north": "N",
+      "south": "S",
+      "east": "E",
+      "west": "W",
+      "skyFrom": "The sky from: {place}",
+      "moonNear": "The Moon through binoculars",
+      "throughFilter": "Seen through a solar filter",
+      "nakedEye": "Naked eye, only during totality",
+      "sunBelow": "Right now the Sun is below the horizon here.",
+      "failed": "The view could not start: this browser has no WebGL support, or you are offline.",
+      "play": "Play",
+      "pause": "Pause",
+      "timeLabel": "Moment",
+      "jump": {
+        "first": "Start",
+        "total": "Totality begins",
+        "ring": "Ring begins",
+        "max": "Maximum",
+        "last": "End"
+      },
+      "fact": {
+        "time": "Universal time",
+        "vnTime": "Vietnam time",
+        "covered": "Sun covered",
+        "sunAlt": "Height of the Sun",
+        "total": "Totality lasts",
+        "ring": "Ring lasts",
+        "inUmbra": "Inside the umbra",
+        "moonAlt": "Height of the Moon, {place}"
+      },
+      "duration": "{m} min {s} s",
+      "solarPhase": {
+        "none": "The Moon has not touched the Sun",
+        "partial": "Partial: a bite out of the Sun",
+        "annular": "Annular: a ring of fire remains",
+        "total": "Total: the corona appears",
+        "night": "The Sun is below the horizon"
+      },
+      "lunarPhase": {
+        "none": "An ordinary full Moon",
+        "penumbral": "In the penumbra: just slightly grey",
+        "partial": "Partial: Earth’s shadow takes a bite",
+        "total": "Total: a red Moon"
+      },
+      "unseen": "This eclipse cannot be seen from {place}. Try “Best place”.",
+      "moonBelow": "Right now the Moon is below the horizon at {place}, so it cannot be seen.",
+      "year": {
+        "title": "Why not every month?",
+        "text": "The Moon’s path is tilted by about 5° to the plane of Earth’s orbit, so in most months it passes above or below. Only when a new or full Moon falls inside the middle band, around two seasons a year, do the three line up.",
+        "label": "How far the Moon strays at each new and full Moon of {year}",
+        "prev": "Previous year",
+        "next": "Next year",
+        "newMoon": "New Moon (may bring a solar eclipse)",
+        "fullMoon": "Full Moon (may bring a lunar eclipse)",
+        "pick": "Eclipses of {year}",
+        "item": "{type} {kind}"
+      },
+      "safety": "Never look straight at the Sun without a proper solar filter (ISO 12312-2), even when it is almost covered: your eyes can be damaged for good without any pain. Sunglasses and X-ray film are not safe. Only during the few minutes of totality may you look with the naked eye. Lunar eclipses are safe to watch.",
+      "factsTitle": "Rarely noticed",
+      "facts": {
+        "vietnam": {
+          "title": "Phan Thiet, 24 October 1995",
+          "text": "Around midday the Moon’s shadow swept over Phan Thiet in Vietnam and the sky went dark for nearly two minutes. By this page’s calculation, Vietnam’s next total solar eclipse is on 11 April 2070."
+        },
+        "coincidence": {
+          "title": "A coincidence",
+          "text": "The Sun is about 400 times wider than the Moon and also about 400 times farther away. In the sky the two disks look almost equal, enough for a snug fit that still reveals the corona."
+        },
+        "red": {
+          "title": "The red of every sunset",
+          "text": "Inside Earth’s shadow, the only light reaching the Moon has filtered through the air around Earth’s edge: the red glow of every sunrise and sunset on the planet at once."
+        },
+        "leaving": {
+          "title": "There will be a last one",
+          "text": "The Moon drifts away from us by about 3.8 cm a year. In some hundreds of millions of years it will look too small to cover the Sun, leaving only annular eclipses."
+        }
+      },
+      "honestTitle": "What is real and what is drawn for clarity",
+      "honest": {
+        "time": "Times, shadow positions and coverage are computed from the positions of the Sun and Moon (Meeus’s algorithms) and stay within about a minute of NASA’s tables. Do not use them to plan a viewing trip. Terrain and refraction are ignored.",
+        "look": "The shadow on Earth has its true shape and size; the cones are redrawn to fit the distances shown. The corona, prominences, clouds and city lights are illustrative: the real corona differs every time.",
+        "moon": "How red the Moon turns depends on dust in the air, so the colour here is only typical. The Moon’s orientation does not turn with your location."
+      },
+      "diamond": "Diamond ring: keep your solar filter on",
+      "label": "3D eclipse model. Arrow keys rotate, plus and minus zoom, Escape returns to the first view.",
+      "loading": "Building the model…",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fullscreen": "Full screen",
+      "viewLabel": "Viewpoint",
+      "view": {
+        "system": "Earth and Moon",
+        "month": "Whole orbit",
+        "all": "With the Sun",
+        "earth": "Earth",
+        "moon": "Moon",
+        "sun": "Sun"
+      },
+      "body": {
+        "sun": "Sun",
+        "earth": "Earth",
+        "moon": "Moon",
+        "shadow": "Shadow centre"
+      },
+      "conesToggle": "Shadow cones",
+      "orbitToggle": "Orbit",
+      "trueScale": "True scale",
+      "standAt": "Watch from:",
+      "trip": "Run to the next one",
+      "tripStop": "Stop",
+      "tripNote": "On most orbits the Moon passes above or below the line from the Sun to the Earth, so the shadow misses.",
+      "noteNice": "Easy-to-see mode: the Moon and Sun are pulled closer, the Sun is shrunk, and the orbit looks more tilted than it is. The shadow on Earth keeps its true place and size.",
+      "noteTrue": "True scale: the Moon is 30 Earth diameters away, the Sun nearly 12,000. The shadow is as thin as a thread, so missing is the normal case.",
+      "help": "Click a body to fly to it; get close to the Earth, then click the ground to choose where to watch a solar eclipse.",
+      "cones": {
+        "title": "Reading the shadow cones",
+        "penumbra": "The blue cone is the penumbra: inside it only part of the Sun is covered.",
+        "umbra": "The orange cone is the umbra: where it touches the ground there is a total solar eclipse.",
+        "annular": "When the Moon is far away, the umbra comes to a point before reaching the ground. The yellow cone beyond it is where an annular eclipse is seen; pick 6 Feb 2027 to look at one.",
+        "lunar": "The Earth has a shadow too, more than twice as wide as the Moon. That is why lunar eclipses last for hours and the whole night side can see them."
+      }
     }
   }
 }

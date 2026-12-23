@@ -69,6 +69,9 @@ export const DOMAINS: readonly Domain[] = [
     href: '/astronomy',
     nav: [
       { href: '/astronomy', key: 'astronomyHome', primary: true },
+      { href: '/astronomy/solar-system', key: 'solarSystem', primary: true },
+      { href: '/astronomy/milky-way', key: 'milkyWay', primary: true },
+      { href: '/astronomy/eclipses', key: 'eclipses' },
       { href: '/astronomy/zodiac', key: 'zodiac', primary: true },
       { href: '/astronomy/zodiac/history', key: 'zodiacHistory' },
       { href: '/astronomy/zodiac/sky-today', key: 'zodiacSky' },

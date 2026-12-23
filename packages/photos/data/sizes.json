@@ -503,5 +503,105 @@
     "file": "Ewer base with Zodiac medallions MET DP145.jpg",
     "w": 1200,
     "h": 1200
+  },
+  "galaxy/sgrA": {
+    "file": "Sag A*.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/orion": {
+    "file": "Orion Nebula - Hubble 2006 mosaic.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/carina": {
+    "file": "Carina Nebula by ESO.jpg",
+    "w": 1200,
+    "h": 1190
+  },
+  "galaxy/eagle": {
+    "file": "Eagle Nebula from ESO.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/lagoon": {
+    "file": "VST images the Lagoon Nebula.jpg",
+    "w": 1200,
+    "h": 820
+  },
+  "galaxy/crab": {
+    "file": "Crab Nebula.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/helix": {
+    "file": "NGC7293 (2004).jpg",
+    "w": 1113,
+    "h": 1200
+  },
+  "galaxy/ring": {
+    "file": "M57 The Ring Nebula.JPG",
+    "w": 1175,
+    "h": 1200
+  },
+  "galaxy/casA": {
+    "file": "Cassiopeia A Spitzer Crop.jpg",
+    "w": 1200,
+    "h": 913
+  },
+  "galaxy/pleiades": {
+    "file": "Pleiades large.jpg",
+    "w": 1200,
+    "h": 865
+  },
+  "galaxy/doubleCluster": {
+    "file": "Double cluster.jpg",
+    "w": 1200,
+    "h": 801
+  },
+  "galaxy/omegaCen": {
+    "file": "Omega Centauri by ESO.jpg",
+    "w": 1200,
+    "h": 1129
+  },
+  "galaxy/m13": {
+    "file": "Heart of M13 Hercules Globular Cluster.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/lmc": {
+    "file": "The Large Magellanic Cloud revealed by VISTA.jpg",
+    "w": 1074,
+    "h": 1200
+  },
+  "galaxy/smc": {
+    "file": "Small Magellanic Cloud (Digitized Sky Survey 2).jpg",
+    "w": 1154,
+    "h": 1200
+  },
+  "galaxy/andromeda": {
+    "file": "Andromeda Galaxy (with h-alpha).jpg",
+    "w": 1200,
+    "h": 788
+  },
+  "galaxy/cygX1": {
+    "file": "Cygnus X-1.png",
+    "w": 1200,
+    "h": 750
+  },
+  "galaxy/betelgeuse": {
+    "file": "Betelgeuse captured by ALMA.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  "galaxy/alphaCen": {
+    "file": "Best image of Alpha Centauri A and B.jpg",
+    "w": 1026,
+    "h": 670
+  },
+  "galaxy/sirius": {
+    "file": "Sirius A and B Hubble photo.jpg",
+    "w": 369,
+    "h": 403
   }
 }

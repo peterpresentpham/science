@@ -2,6 +2,9 @@ import { ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
+import { MiniEclipse } from '@/components/astro/MiniEclipse';
+import { MiniGalaxy } from '@/components/astro/MiniGalaxy';
+import { MiniSolar } from '@/components/astro/MiniSolar';
 import { MiniZodiac } from '@/components/astro/MiniZodiac';
 import { breadcrumbLd, JsonLd } from '@/components/seo/JsonLd';
 import { Link } from '@/i18n/navigation';
@@ -21,13 +24,16 @@ export async function generateMetadata({
   });
 }
 
-/** Trang gốc mảng Thiên văn: lối vào chủ đề 12 cung hoàng đạo. */
+/** Trang gốc mảng Thiên văn: lối vào Hệ Mặt Trời, Dải Ngân Hà, nhật thực nguyệt thực và chủ đề 12 cung hoàng đạo. */
 export default async function AstronomyHomePage({ params }: PageProps<'/[locale]/astronomy'>) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('astronomy');
   const m = await getTranslations('meta');
   const cards = [
+    { href: '/astronomy/solar-system', title: t('solar.title'), blurb: t('hub.solarBlurb') },
+    { href: '/astronomy/milky-way', title: t('galaxy.title'), blurb: t('hub.galaxyBlurb') },
+    { href: '/astronomy/eclipses', title: t('eclipse.title'), blurb: t('hub.eclipseBlurb') },
     { href: '/astronomy/zodiac', title: t('zodiac.title'), blurb: t('hub.zodiacBlurb') },
     {
       href: '/astronomy/zodiac/history',
@@ -63,7 +69,10 @@ export default async function AstronomyHomePage({ params }: PageProps<'/[locale]
               href={c.href}
               className="glow-hover hud-frame group flex h-full flex-col gap-3 rounded-2xl border border-border bg-surface p-5 shadow-card outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              {i === 0 && <MiniZodiac />}
+              {i === 0 && <MiniSolar />}
+              {i === 1 && <MiniGalaxy />}
+              {i === 2 && <MiniEclipse />}
+              {i === 3 && <MiniZodiac />}
               <h2 className="flex items-center gap-2 font-display text-xl font-semibold">
                 {c.title}
                 <ArrowRight className="size-4 transition group-hover:translate-x-1" aria-hidden />

@@ -130,6 +130,24 @@ export default function CommandPalette({
         subtitle: t('nav.astronomyHome'),
       },
       {
+        id: 'p:solar-system',
+        href: `/${locale}/astronomy/solar-system/`,
+        title: t('astronomy.solar.title'),
+        subtitle: t('astronomy.hub.title'),
+      },
+      {
+        id: 'p:milky-way',
+        href: `/${locale}/astronomy/milky-way/`,
+        title: t('astronomy.galaxy.title'),
+        subtitle: t('astronomy.hub.title'),
+      },
+      {
+        id: 'p:eclipses',
+        href: `/${locale}/astronomy/eclipses/`,
+        title: t('astronomy.eclipse.title'),
+        subtitle: t('astronomy.hub.title'),
+      },
+      {
         id: 'p:zodiac',
         href: `/${locale}/astronomy/zodiac/`,
         title: t('astronomy.zodiac.title'),

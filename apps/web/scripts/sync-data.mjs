@@ -26,6 +26,8 @@ await sync(join(data, 'dist', 'learning'), join(pub, 'data', 'learning'));
 await sync(join(data, 'compounds', 'sdf'), join(pub, 'data', 'compounds'));
 // Cấu trúc protein rút gọn (PDB) của @science/bio cho trình xem 3D
 await sync(join(data, '..', 'bio', 'structures'), join(pub, 'data', 'structures'));
+// Bản đồ bề mặt hành tinh và danh sách sao của @science/astro cho trang Hệ Mặt Trời
+await sync(join(data, '..', 'astro', 'textures'), join(pub, 'data', 'textures'));
 // Ảnh thật có ghi công (@science/photos); dừng nếu thiếu ảnh nào trong danh sách
 const photos = join(data, '..', 'photos');
 for (const key of Object.keys(

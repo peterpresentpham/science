@@ -55,7 +55,7 @@
     "disordersDescription": "Dị ứng, tự miễn, suy giảm miễn dịch và bão cytokine: bảng tương tác nhắm vào gì, mạnh cỡ nào; ba bước của dị ứng; số tế bào CD4 khi nhiễm HIV có và không có thuốc.",
     "mythsDescription": "12 câu hay nghe về hệ miễn dịch và vaccine: đoán sự thật hay hiểu lầm, rồi xem giải thích kèm nguồn.",
     "astronomy": "Thiên văn",
-    "astronomyDescription": "Thiên văn học bằng hình ảnh tương tác: đường đi của Mặt Trời qua các chòm sao, tuế sai, và câu chuyện thật phía sau 12 cung hoàng đạo.",
+    "astronomyDescription": "Thiên văn học bằng hình ảnh tương tác: mô hình 3D Hệ Mặt Trời, đường đi của Mặt Trời qua các chòm sao, tuế sai và câu chuyện thật phía sau 12 cung hoàng đạo.",
     "zodiacDescription": "Vì sao có 12 cung hoàng đạo: Mặt Trời đi qua 13 chòm sao rộng hẹp không đều, người Babylon chia đều 12 × 30°. Kéo ngày để xem Mặt Trời, Mặt Trăng, hành tinh trên nền sao thật.",
     "zodiacSkyDescription": "Tuế sai làm điểm xuân phân trôi từ Bạch Dương sang Song Ngư và đổi sao Bắc Cực. Nhập ngày sinh để so cung tử vi với chòm sao Mặt Trời thật sự đứng trước, kể cả chòm thứ 13 Xà Phu.",
     "zodiacTestsDescription": "Chiêm tinh đã được kiểm chứng nhiều lần: thí nghiệm mù đôi của Carlson, cặp song sinh thời gian, hiệu ứng Sao Hoả, tháng sinh và Nam bán cầu, lực hút của bác sĩ so với Sao Hoả, và hiệu ứng Forer.",
@@ -65,7 +65,10 @@
     "terrariumDescription": "Mô phỏng CO₂, nước và nhiệt độ trong bình cây suốt 7 ngày. Chọn cây và kiểm tra chúng có hợp trồng chung trong bình kín hay bình hở không.",
     "quantumDescription": "Ba mô phỏng lượng tử tương tác: thí nghiệm khe Young với từng hạt, electron trong hộp và hiện tượng xuyên hầm.",
     "hadronsDescription": "Ghép quark và phản quark thành baryon hoặc meson. Xem vì sao hadron phải không màu, điện tích của nó và các hạt như proton, pion, J/psi.",
-    "higgsDescription": "Khám phá 278 sự kiện bốn lepton thật từ dữ liệu mở của CMS. Lọc dữ liệu, đổi độ rộng cột và xem các nhóm quanh khối lượng boson Z và Higgs."
+    "higgsDescription": "Khám phá 278 sự kiện bốn lepton thật từ dữ liệu mở của CMS. Lọc dữ liệu, đổi độ rộng cột và xem các nhóm quanh khối lượng boson Z và Higgs.",
+    "solarSystemDescription": "Mô hình 3D Hệ Mặt Trời chuyển động theo vị trí thật của hôm nay: phóng to tới từng hành tinh và vệ tinh lớn, đổi tốc độ thời gian, xem ở tỉ lệ thật.",
+    "milkyWayDescription": "Mô hình 3D Dải Ngân Hà có đánh dấu hơn 30 điểm: các nhánh xoắn, hố đen Sagittarius A*, tinh vân, cụm sao, những ngôi sao quen thuộc và các thiên hà láng giềng, kèm ảnh thật.",
+    "eclipsesDescription": "Mô phỏng nhật thực và nguyệt thực có thật từ 1900 tới 2100: bóng Mặt Trăng quét qua Trái Đất, nhật hoa lúc toàn phần, trăng đỏ, và vì sao không phải tháng nào cũng có."
   },
   "nav": {
     "table": "Bảng tuần hoàn",
@@ -106,7 +109,10 @@
     "terrarium": "Bình cây",
     "quantum": "Lượng tử",
     "hadrons": "Dựng hadron",
-    "higgs": "Đi tìm Higgs"
+    "higgs": "Đi tìm Higgs",
+    "solarSystem": "Hệ Mặt Trời",
+    "milkyWay": "Dải Ngân Hà",
+    "eclipses": "Nhật thực, nguyệt thực"
   },
   "table": {
     "label": "Bảng tuần hoàn các nguyên tố hoá học",
@@ -252,7 +258,13 @@
     "plantsIntro": "Ảnh từ Wikimedia Commons và iNaturalist, đã thu nhỏ và chuyển sang WebP.",
     "cells": "Ảnh tế bào miễn dịch",
     "particles": "Ảnh về hạt cơ bản",
-    "compounds": "Ảnh hợp chất"
+    "compounds": "Ảnh hợp chất",
+    "planets": "bản đồ bề mặt Mặt Trời, hành tinh, Mặt Trăng và vành Sao Thổ; đã thu nhỏ và chỉnh màu",
+    "moons": "bản đồ Io, Europa, Ganymede, Callisto, Titan, Enceladus, Iapetus, Sao Diêm Vương, Charon; đã vá chỗ thiếu và chỉnh màu",
+    "galaxy": "Ảnh thiên thể trong Dải Ngân Hà",
+    "milkyWay": "hình minh hoạ Dải Ngân Hà, đã thu nhỏ và dựng thành khối 3D",
+    "hyg": "vị trí, độ sáng và màu của các sao gần; đã lọc và đổi sang toạ độ thiên hà (tệp dữ liệu dẫn xuất cùng giấy phép)",
+    "harris": "vị trí các cụm sao cầu"
   },
   "friendly": {
     "roomTemp": "{phase} ở nhiệt độ phòng",
@@ -1357,8 +1369,8 @@
     },
     "astronomy": {
       "name": "Thiên văn",
-      "eyebrow": "Hoàng đạo · 13 chòm · tuế sai",
-      "blurb": "Câu chuyện thật phía sau 12 cung hoàng đạo: đường đi của Mặt Trời, sao thật, và vì sao bầu trời hôm nay đã khác thời Babylon."
+      "eyebrow": "Hệ Mặt Trời · hoàng đạo · tuế sai",
+      "blurb": "Bay qua các hành tinh trong mô hình 3D, rồi tìm câu chuyện thật phía sau 12 cung hoàng đạo và vì sao bầu trời hôm nay đã khác thời Babylon."
     }
   },
   "home": {
@@ -2967,11 +2979,14 @@
     "hub": {
       "eyebrow": "Thiên văn",
       "title": "Thiên văn",
-      "intro": "Bầu trời là chiếc đồng hồ và cuốn lịch đầu tiên của loài người. Mảng này bắt đầu từ một thứ ai cũng biết tên mà ít ai biết gốc: 12 cung hoàng đạo.",
+      "intro": "Bầu trời là chiếc đồng hồ và cuốn lịch đầu tiên của loài người. Hãy bay qua các hành tinh, rồi tìm hiểu một thứ ai cũng biết tên mà ít ai biết gốc: 12 cung hoàng đạo.",
       "zodiacBlurb": "Mặt Trời đi qua dải sao nào trong năm, vì sao người Babylon chia thành 12 phần, và những thứ trên trời thật sự nằm ở đâu.",
       "skyBlurb": "Trục Trái Đất lắc rất chậm: điểm xuân phân đã trôi sang chòm khác, sao Bắc Cực cũng đổi. Nhập ngày sinh để xem bầu trời hôm đó.",
       "testsBlurb": "Các phép thử khoa học với chiêm tinh: thí nghiệm mù đôi, song sinh thời gian, tháng sinh, lực hút của bác sĩ và hiệu ứng Forer.",
-      "historyBlurb": "Từ bảng đất sét Babylon tới vòng Dendera, 28 tú và năm con mèo, kể qua ảnh hiện vật thật."
+      "historyBlurb": "Từ bảng đất sét Babylon tới vòng Dendera, 28 tú và năm con mèo, kể qua ảnh hiện vật thật.",
+      "solarBlurb": "Mô hình 3D chuyển động của Mặt Trời, tám hành tinh, Sao Diêm Vương và chín vệ tinh. Phóng to tới từng thiên thể, hoặc bật tỉ lệ thật để thấy vũ trụ trống tới mức nào.",
+      "galaxyBlurb": "Thiên hà của chúng ta trong 3D: các nhánh xoắn, hố đen ở tâm, tinh vân, cụm sao và chỗ của Mặt Trời. Bay tới từng nơi và xem ảnh thật.",
+      "eclipseBlurb": "Đứng ở Phan Thiết năm 1995 hay Ai Cập năm 2027 và xem bầu trời tối dần. Mô phỏng các kỳ nhật thực, nguyệt thực có thật từ 1900 tới 2100."
     },
     "con": {
       "Ari": "Bạch Dương",
@@ -3010,7 +3025,18 @@
       "venus": "Sao Kim",
       "mars": "Sao Hoả",
       "jupiter": "Sao Mộc",
-      "saturn": "Sao Thổ"
+      "saturn": "Sao Thổ",
+      "uranus": "Sao Thiên Vương",
+      "neptune": "Sao Hải Vương",
+      "io": "Io",
+      "europa": "Europa",
+      "ganymede": "Ganymede",
+      "callisto": "Callisto",
+      "titan": "Titan",
+      "enceladus": "Enceladus",
+      "iapetus": "Iapetus",
+      "pluto": "Sao Diêm Vương",
+      "charon": "Charon"
     },
     "strip": {
       "east": "Đông",
@@ -3590,6 +3616,422 @@
       "skyLabel": "Ảnh chụp bầu trời",
       "cardAlt": "{name} trên thẻ Urania''s Mirror",
       "skyAlt": "Ảnh chụp chòm sao ứng với cung {name}, có vẽ thêm đường nối"
+    },
+    "solar": {
+      "title": "Hệ Mặt Trời",
+      "intro": "Tám hành tinh và Sao Diêm Vương ở đúng vị trí của ngày hôm nay và đang chuyển động. Cuộn để phóng to, thu nhỏ; bấm vào một thiên thể để bay tới.",
+      "label": "Mô hình 3D của Hệ Mặt Trời. Phím mũi tên để xoay, dấu cộng và trừ để phóng to, thu nhỏ, phím cách để dừng.",
+      "loading": "Đang dựng mô hình…",
+      "failed": "Không mở được mô hình 3D: trình duyệt không hỗ trợ WebGL hoặc đang mất mạng.",
+      "overview": "Toàn cảnh",
+      "zoomIn": "Phóng to",
+      "zoomOut": "Thu nhỏ",
+      "fullscreen": "Toàn màn hình",
+      "close": "Đóng, về toàn cảnh",
+      "play": "Chạy",
+      "pause": "Dừng",
+      "today": "Hôm nay",
+      "speedLabel": "Tốc độ thời gian",
+      "speed": {
+        "real": "Thời gian thực",
+        "hour": "1 giờ/giây",
+        "day": "1 ngày/giây",
+        "week": "1 tuần/giây",
+        "month": "1 tháng/giây",
+        "year": "1 năm/giây"
+      },
+      "trueScale": "Tỉ lệ thật",
+      "orbits": "Quỹ đạo",
+      "names": "Tên",
+      "pickLabel": "Chọn thiên thể",
+      "noteNice": "Đang ở chế độ dễ nhìn: hành tinh được vẽ to lên và các khoảng cách bị nén lại.",
+      "noteTrue": "Đang ở tỉ lệ thật: kích thước và khoảng cách cùng một thước đo. Các hành tinh nhỏ tới mức chỉ còn là chấm; bấm vào tên để bay tới.",
+      "help": "Kéo để xoay, cuộn hoặc chụm hai ngón để phóng to.",
+      "kind": {
+        "star": "Ngôi sao",
+        "planet": "Hành tinh",
+        "moonOf": "Vệ tinh của {name}",
+        "dwarf": "Hành tinh lùn"
+      },
+      "fact": {
+        "diameter": "Đường kính",
+        "fromSun": "Cách Mặt Trời lúc này",
+        "light": "Ánh sáng Mặt Trời đi tới",
+        "fromParent": "Cách hành tinh mẹ",
+        "orbit": "Một vòng quỹ đạo",
+        "spin": "Một vòng tự quay",
+        "tilt": "Nghiêng trục",
+        "gravity": "Trọng trường"
+      },
+      "unit": {
+        "km": "{v} km",
+        "millionKm": "{v} triệu km",
+        "au": "{v} AU",
+        "minutes": "{v} phút",
+        "hours": "{v} giờ",
+        "days": "{v} ngày",
+        "years": "{v} năm",
+        "deg": "{v}°",
+        "ms2": "{v} m/s²"
+      },
+      "retrograde": "quay ngược chiều",
+      "about": {
+        "sun": "Một ngôi sao chiếm khoảng 99,8% khối lượng của cả hệ. Ở lõi, hydro hợp thành heli và toả ra gần như toàn bộ năng lượng mà các hành tinh nhận được.",
+        "mercury": "Hành tinh nhỏ nhất và chạy nhanh nhất. Gần như không có khí quyển để giữ nhiệt, nên ngày nóng khoảng 430 °C còn đêm lạnh tới −180 °C.",
+        "venus": "Nóng nhất dù không gần Mặt Trời nhất: lớp khí CO₂ dày giữ nhiệt ở khoảng 465 °C. Nó tự quay ngược chiều và chậm tới mức một vòng tự quay dài hơn một năm của nó.",
+        "earth": "Nơi duy nhất được biết là có sự sống. Hãy nhìn phía đêm để thấy ánh đèn thành phố.",
+        "mars": "Màu đỏ đến từ sắt bị gỉ trong bụi đất. Ở đây có Olympus Mons, ngọn núi lửa cao khoảng 22 km.",
+        "jupiter": "Nặng hơn tất cả các hành tinh khác cộng lại. Vết Đỏ Lớn là cơn bão rộng hơn cả Trái Đất, đã được theo dõi suốt từ thế kỷ 19.",
+        "saturn": "Vành trải rộng khoảng 280.000 km nhưng phần lớn chỉ dày chừng 10 m, gồm vô số mảnh băng. Khối lượng riêng trung bình của cả hành tinh còn nhỏ hơn nước.",
+        "uranus": "Nằm nghiêng gần như hoàn toàn: trục lệch 98°, nên mỗi cực có khoảng 42 năm sáng rồi 42 năm tối.",
+        "neptune": "Được tìm ra năm 1846 nhờ tính toán trước khi nhìn thấy. Màu thật của nó là xanh nhạt, không phải xanh đậm như trong nhiều ảnh cũ.",
+        "moon": "Luôn quay cùng một mặt về Trái Đất vì một vòng tự quay đúng bằng một vòng quỹ đạo.",
+        "io": "Nơi có nhiều núi lửa hoạt động nhất trong Hệ Mặt Trời. Lực thuỷ triều của Sao Mộc nhào nặn và nung nóng bên trong nó.",
+        "europa": "Dưới lớp vỏ băng nứt nẻ rất có thể là một đại dương nước lỏng nhiều hơn toàn bộ nước biển trên Trái Đất.",
+        "ganymede": "Vệ tinh lớn nhất Hệ Mặt Trời, to hơn cả Sao Thuỷ, và là vệ tinh duy nhất được biết có từ trường riêng.",
+        "callisto": "Một trong những bề mặt cổ và dày đặc hố va chạm nhất: gần như không đổi trong khoảng 4 tỉ năm.",
+        "titan": "Vệ tinh duy nhất có khí quyển dày. Ở đó có mưa, sông và hồ, nhưng là metan lỏng chứ không phải nước.",
+        "enceladus": "Quả cầu băng trắng rộng chỉ khoảng 500 km. Từ các khe nứt ở cực nam, nước của đại dương ngầm phun thẳng ra vũ trụ.",
+        "iapetus": "Vệ tinh hai màu: một nửa tối như nhựa đường, nửa kia sáng như tuyết. Nó còn có một dãy núi chạy dọc xích đạo.",
+        "pluto": "Được xếp là hành tinh lùn từ năm 2006. Tàu New Horizons bay ngang năm 2015 và thấy một đồng bằng băng nitơ hình trái tim. Quỹ đạo của nó nghiêng và dẹt, có lúc vào gần Mặt Trời hơn cả Sao Hải Vương.",
+        "charon": "To bằng nửa Sao Diêm Vương. Hai thiên thể luôn quay cùng một mặt vào nhau và cùng đi vòng quanh một điểm nằm giữa chúng."
+      },
+      "honestTitle": "Chỗ nào thật, chỗ nào vẽ cho dễ nhìn",
+      "honest": {
+        "positions": "Vị trí hành tinh tính từ phần tử quỹ đạo gần đúng của JPL, dùng tốt trong khoảng 1800–2050; đồng hồ dừng ở hai mốc này. Vệ tinh được coi như đi trên đường tròn.",
+        "spin": "Khi thời gian chạy nhanh, chuyển động tự quay và các vệ tinh được làm chậm lại để không bị nháy. Bấm “Hôm nay” để đặt mọi thứ về đúng chỗ.",
+        "maps": "Bề mặt là bản đồ ghép từ ảnh tàu vũ trụ, có chỗ được tô bù. Ảnh đen trắng của Europa, Ganymede, Callisto, Enceladus, Iapetus được thêm màu; mây Trái Đất không phải thời tiết hôm nay; độ gồ ghề và quầng khí quyển được nhấn mạnh.",
+        "detail": "Khi phóng rất gần, bản đồ hết nét: các chi tiết nhỏ nhất của đất đá và mây lúc đó do máy tính sinh ra cho đỡ nhoè, không phải địa hình thật. Bóng của vệ tinh lên hành tinh được tính thật; riêng nhật thực trên Trái Đất và Sao Diêm Vương chỉ hiện ở tỉ lệ thật.",
+        "sky": "Khoảng 5.000 ngôi sao ở đúng vị trí, độ sáng và màu gần đúng. Dải Ngân Hà nằm đúng chỗ nhưng mây bụi trong đó chỉ để minh hoạ. Mặt Trời thật có màu trắng."
+      }
+    },
+    "galaxy": {
+      "title": "Dải Ngân Hà",
+      "intro": "Thiên hà của chúng ta nhìn từ bên ngoài, với các nhánh xoắn, tinh vân, cụm sao, hố đen và những thiên hà láng giềng ở đúng chỗ của chúng. Bấm vào một cái tên để bay tới.",
+      "label": "Mô hình 3D của Dải Ngân Hà. Phím mũi tên để xoay, dấu cộng và trừ để phóng to, thu nhỏ, phím Escape để về toàn cảnh.",
+      "loading": "Đang dựng thiên hà…",
+      "failed": "Không mở được mô hình 3D: trình duyệt không hỗ trợ WebGL hoặc đang mất mạng.",
+      "zoomIn": "Phóng to",
+      "zoomOut": "Thu nhỏ",
+      "fullscreen": "Toàn màn hình",
+      "close": "Đóng, về toàn cảnh",
+      "viewLabel": "Góc nhìn",
+      "view": {
+        "all": "Toàn cảnh",
+        "top": "Từ trên xuống",
+        "edge": "Nhìn ngang",
+        "earth": "Từ Trái Đất"
+      },
+      "filterLabel": "Loại điểm được hiện",
+      "pickLabel": "Chọn một điểm để bay tới",
+      "ly": "{v} năm ánh sáng",
+      "help": "Kéo để xoay, cuộn hoặc chụm hai ngón để phóng to từ vài năm ánh sáng tới tận thiên hà Tiên Nữ. “Từ Trái Đất” cho thấy vì sao thiên hà trông như một dải sáng: ta đang ở trong đĩa sao nên nhìn nó từ cạnh.",
+      "kind": {
+        "structure": "Cấu trúc",
+        "blackhole": "Hố đen",
+        "nebula": "Tinh vân",
+        "cluster": "Cụm sao",
+        "star": "Sao",
+        "galaxy": "Thiên hà láng giềng"
+      },
+      "kindOne": {
+        "structure": "Cấu trúc",
+        "blackhole": "Hố đen",
+        "nebula": "Tinh vân",
+        "cluster": "Cụm sao",
+        "star": "Ngôi sao",
+        "galaxy": "Thiên hà"
+      },
+      "fact": {
+        "fromSun": "Cách Mặt Trời",
+        "fromCenter": "Cách tâm thiên hà",
+        "size": "Bề ngang"
+      },
+      "honestTitle": "Chỗ nào thật, chỗ nào minh hoạ",
+      "honest": {
+        "shape": "Chưa ai chụp được Dải Ngân Hà từ bên ngoài. Hình dạng các nhánh là hình minh hoạ của NASA và ESO dựa trên đo đạc; phần phía bên kia tâm còn ít chắc chắn nhất. Độ dày và các đám bụi do trang này dựng thêm.",
+        "places": "Các điểm đánh dấu nằm đúng hướng và khoảng cách đo được. Khoảng cách của các tinh vân có thể sai khoảng 10% hoặc hơn, nên một điểm có thể lệch khỏi nhánh trong hình.",
+        "stars": "Khoảng 8.700 ngôi sao quanh Mặt Trời và 157 cụm sao cầu (đốm vàng quanh đĩa) lấy từ danh mục thật. Các hạt sao còn lại chỉ rải theo độ sáng của hình: thiên hà thật có ít nhất 100 tỉ ngôi sao.",
+        "photos": "Ảnh thiên thể là ảnh thật (Cygnus X-1 là hình minh hoạ), được đặt đúng chỗ và luôn quay mặt về phía bạn. Hố đen và Betelgeuse được vẽ to lên nhiều lần, nếu không sẽ không thể thấy."
+      },
+      "place": {
+        "sun": {
+          "name": "Mặt Trời",
+          "about": "Chúng ta ở đây, trong một nhánh nhỏ cách tâm khoảng 27.000 năm ánh sáng. Mặt Trời đi hết một vòng quanh thiên hà (đường màu cam) trong khoảng 220–230 triệu năm: lần trước nó ở chỗ này, khủng long mới bắt đầu xuất hiện."
+        },
+        "sgrA": {
+          "name": "Sagittarius A*",
+          "about": "Hố đen siêu nặng ở đúng tâm thiên hà, nặng bằng khoảng 4,3 triệu Mặt Trời. Ảnh chụp bằng mạng kính vô tuyến khắp Trái Đất, công bố năm 2022: vòng sáng là khí nóng, khoảng tối ở giữa là bóng của hố đen. Ở đây nó được vẽ to lên hàng nghìn lần."
+        },
+        "bar": {
+          "name": "Thanh trung tâm",
+          "about": "Giữa thiên hà không phải một khối tròn mà là một thanh sao già, vàng, dài chừng 25.000 năm ánh sáng. Vì vậy Dải Ngân Hà thuộc loại thiên hà xoắn có thanh."
+        },
+        "scutumCentaurus": {
+          "name": "Nhánh Thuẫn Bài – Bán Nhân Mã",
+          "about": "Một trong hai nhánh lớn nhất, bắt đầu từ đầu gần của thanh trung tâm. Các nhánh xoắn không phải những dải sao cố định: chúng giống chỗ ùn xe, sao đi vào rồi lại đi ra."
+        },
+        "perseus": {
+          "name": "Nhánh Anh Tiên",
+          "about": "Nhánh lớn ở phía ngoài chúng ta. Tinh vân Con Cua và tàn dư Cassiopeia A đều nằm về hướng này."
+        },
+        "sagittarius": {
+          "name": "Nhánh Nhân Mã",
+          "about": "Nhánh ở phía trong, gần chúng ta. Nhìn về hướng tâm thiên hà vào mùa hè, ta thấy các tinh vân Đại Bàng và Đầm Phá của nó."
+        },
+        "norma": {
+          "name": "Nhánh Củ Xích",
+          "about": "Nhánh gần tâm, bị bụi che gần hết khi nhìn bằng ánh sáng thường. Người ta vẽ được nó nhờ sóng vô tuyến."
+        },
+        "outer": {
+          "name": "Nhánh Ngoài",
+          "about": "Nhánh thưa ở rìa thiên hà. Đĩa sao ở đây còn hơi cong vênh, giống mép một chiếc đĩa than bị nóng."
+        },
+        "orionSpur": {
+          "name": "Nhánh Lạp Hộ",
+          "about": "Nhánh nhỏ có Mặt Trời. Hầu hết những ngôi sao bạn thấy bằng mắt thường đều nằm trong nhánh này."
+        },
+        "orion": {
+          "name": "Tinh vân Lạp Hộ (M42)",
+          "about": "Vùng sinh sao lớn gần chúng ta nhất, thấy được bằng mắt thường ở thanh kiếm của chòm Lạp Hộ. Trong đám khí này có hàng nghìn ngôi sao rất trẻ."
+        },
+        "carina": {
+          "name": "Tinh vân Thuyền Để",
+          "about": "Lớn hơn và sáng hơn Tinh vân Lạp Hộ nhiều, chỉ thấy rõ từ phía nam. Trong đó có Eta Carinae, hệ sao nặng hơn 100 Mặt Trời từng bùng sáng vào thế kỷ 19."
+        },
+        "eagle": {
+          "name": "Tinh vân Đại Bàng (M16)",
+          "about": "Ở giữa là “Những cột trụ sáng tạo” nổi tiếng: các cột khí và bụi cao vài năm ánh sáng, nơi sao đang hình thành."
+        },
+        "lagoon": {
+          "name": "Tinh vân Đầm Phá (M8)",
+          "about": "Đám mây khí phát sáng rộng khoảng 100 năm ánh sáng ở hướng tâm thiên hà. Trời thật tối thì mắt thường cũng thấy một vệt mờ."
+        },
+        "crab": {
+          "name": "Tinh vân Con Cua (M1)",
+          "about": "Tàn dư của vụ nổ sao được các nhà thiên văn Trung Hoa ghi lại năm 1054, sáng tới mức thấy được giữa ban ngày. Ở giữa là một sao neutron quay khoảng 30 vòng mỗi giây."
+        },
+        "casA": {
+          "name": "Cassiopeia A",
+          "about": "Tàn dư của một vụ nổ sao mà ánh sáng tới Trái Đất vào khoảng cuối thế kỷ 17, vậy mà gần như không ai ghi lại. Ảnh ghép từ tia X, ánh sáng thường và hồng ngoại nên màu không phải màu thật."
+        },
+        "ring": {
+          "name": "Tinh vân Chiếc Nhẫn (M57)",
+          "about": "Lớp vỏ khí do một ngôi sao gần giống Mặt Trời thổi ra lúc cuối đời. Chấm trắng ở giữa là phần lõi còn lại. Mặt Trời cũng sẽ tới giai đoạn cuối đời sau khoảng 5 tỉ năm nữa."
+        },
+        "helix": {
+          "name": "Tinh vân Xoắn Ốc",
+          "about": "Một trong những tinh vân hành tinh gần chúng ta nhất. Tên gọi “tinh vân hành tinh” chỉ là nhầm lẫn từ thời kính thiên văn còn nhỏ: nó không liên quan tới hành tinh."
+        },
+        "pleiades": {
+          "name": "Tua Rua (M45)",
+          "about": "Cụm sao trẻ khoảng 100 triệu năm tuổi. Mắt thường thấy sáu, bảy ngôi, thật ra có hơn một nghìn. Nông dân Việt Nam xưa nhìn sao Tua Rua để biết mùa cấy."
+        },
+        "doubleCluster": {
+          "name": "Cụm sao Đôi",
+          "about": "Hai cụm sao rất trẻ nằm cạnh nhau trong nhánh Anh Tiên, chỉ khoảng 14 triệu năm tuổi. Nhìn đẹp nhất qua ống nhòm."
+        },
+        "omegaCen": {
+          "name": "Omega Centauri",
+          "about": "Cụm sao cầu lớn nhất của Dải Ngân Hà, khoảng 10 triệu ngôi sao. Rất có thể nó là phần lõi còn sót lại của một thiên hà nhỏ bị Dải Ngân Hà nuốt mất."
+        },
+        "m13": {
+          "name": "Cụm sao Vũ Tiên (M13)",
+          "about": "Quả cầu gồm vài trăm nghìn ngôi sao già. Năm 1974, đài Arecibo gửi một bức điện vô tuyến về hướng này; phải khoảng 23.000 năm nữa tín hiệu mới tới."
+        },
+        "cygX1": {
+          "name": "Cygnus X-1",
+          "about": "Vật thể đầu tiên được thừa nhận rộng rãi là hố đen, nặng khoảng 21 Mặt Trời. Nó hút khí từ ngôi sao xanh bên cạnh, khí nóng lên và phát ra tia X."
+        },
+        "gaiaBH1": {
+          "name": "Gaia BH1",
+          "about": "Hố đen gần Trái Đất nhất được biết tới nay, tìm ra năm 2022. Nó nặng gần 10 Mặt Trời và hoàn toàn tối: người ta chỉ biết nhờ ngôi sao bên cạnh bị kéo đi vòng quanh."
+        },
+        "betelgeuse": {
+          "name": "Betelgeuse",
+          "about": "Ngôi sao đỏ khổng lồ ở vai chòm Lạp Hộ. Nếu đặt vào chỗ Mặt Trời, nó sẽ nuốt cả quỹ đạo Sao Hoả. Nó sẽ nổ thành siêu tân tinh, nhưng có lẽ phải khoảng 100.000 năm nữa. Khoảng cách còn sai số lớn."
+        },
+        "sirius": {
+          "name": "Thiên Lang (Sirius)",
+          "about": "Ngôi sao sáng nhất bầu trời đêm, chủ yếu vì nó ở rất gần. Bên cạnh nó có một sao lùn trắng, chấm nhỏ ở góc dưới trái của ảnh."
+        },
+        "alphaCen": {
+          "name": "Alpha Centauri",
+          "about": "Hệ sao gần Mặt Trời nhất, gồm ba ngôi sao. Ngôi gần nhất, Proxima, cách 4,2 năm ánh sáng. Tàu Voyager 1 bay với tốc độ hiện nay cũng phải mất hơn 70.000 năm mới đi hết quãng đường đó."
+        },
+        "polaris": {
+          "name": "Sao Bắc Cực",
+          "about": "Nằm gần như thẳng trên cực Bắc của Trái Đất nên cả đêm hầu như đứng yên. Nó là sao siêu khổng lồ, sáng hơn Mặt Trời hơn một nghìn lần."
+        },
+        "vega": {
+          "name": "Chức Nữ (Vega)",
+          "about": "Ngôi sao trong chuyện Ngưu Lang – Chức Nữ. Do trục Trái Đất lắc chậm, khoảng 12.000 năm nữa Vega sẽ là ngôi sao sáng gần cực Bắc nhất."
+        },
+        "trappist1": {
+          "name": "TRAPPIST-1",
+          "about": "Ngôi sao đỏ nhỏ xíu, chỉ lớn hơn Sao Mộc một chút, có tới bảy hành tinh đá cỡ Trái Đất. Vài hành tinh nằm ở khoảng cách mà nước có thể ở thể lỏng."
+        },
+        "lmc": {
+          "name": "Đám Mây Magellan Lớn",
+          "about": "Thiên hà nhỏ đi kèm Dải Ngân Hà, thấy được bằng mắt thường ở phía nam. Năm 1987 người ta nhìn thấy một ngôi sao nổ trong đó, siêu tân tinh gần nhất từ khi có kính thiên văn hiện đại."
+        },
+        "smc": {
+          "name": "Đám Mây Magellan Nhỏ",
+          "about": "Từ các ngôi sao ở đây, năm 1912 Henrietta Leavitt công bố cách dùng sao biến quang để đo khoảng cách. Nhờ đó người ta biết có những thiên hà khác ngoài Dải Ngân Hà."
+        },
+        "sgrDwarf": {
+          "name": "Thiên hà lùn Nhân Mã",
+          "about": "Thiên hà nhỏ nằm khuất sau tâm Dải Ngân Hà, tới năm 1994 mới được tìm ra. Nó đang bị xé dần, để lại một dòng sao dài vòng quanh thiên hà của chúng ta."
+        },
+        "andromeda": {
+          "name": "Thiên hà Tiên Nữ (M31)",
+          "about": "Thiên hà lớn gần chúng ta nhất, thấy được bằng mắt thường. Ánh sáng bạn thấy tối nay rời khỏi nó khoảng 2,5 triệu năm trước. Nó đang tiến lại gần Dải Ngân Hà, nhưng có va vào nhau hay không thì chưa chắc."
+        }
+      }
+    },
+    "eclipse": {
+      "title": "Nhật thực và nguyệt thực",
+      "intro": "Mô hình 3D của Mặt Trời, Trái Đất và Mặt Trăng trong các kỳ có thật. Kéo để xoay, cuộn để phóng to, xem bóng quét qua mặt đất và ô nhỏ ở góc cho thấy bầu trời lúc đó.",
+      "kind": {
+        "solar": "Nhật thực",
+        "lunar": "Nguyệt thực"
+      },
+      "type": {
+        "total": "Toàn phần",
+        "annular": "Hình khuyên",
+        "hybrid": "Lai",
+        "partial": "Một phần",
+        "penumbral": "Nửa tối"
+      },
+      "site": {
+        "greatest": "Nơi rõ nhất",
+        "phanThiet": "Phan Thiết",
+        "luxor": "Luxor (Ai Cập)",
+        "sydney": "Sydney (Úc)",
+        "hanoi": "Hà Nội",
+        "hcm": "TP. Hồ Chí Minh"
+      },
+      "north": "Bắc",
+      "south": "Nam",
+      "east": "Đông",
+      "west": "Tây",
+      "skyFrom": "Bầu trời nhìn từ: {place}",
+      "moonNear": "Mặt Trăng qua ống nhòm",
+      "throughFilter": "Nhìn qua kính lọc Mặt Trời",
+      "nakedEye": "Mắt trần, chỉ trong lúc toàn phần",
+      "sunBelow": "Lúc này ở đây Mặt Trời đang ở dưới chân trời.",
+      "failed": "Không mở được hình: trình duyệt không hỗ trợ WebGL hoặc đang mất mạng.",
+      "play": "Chạy",
+      "pause": "Dừng",
+      "timeLabel": "Thời điểm",
+      "jump": {
+        "first": "Bắt đầu",
+        "total": "Bắt đầu toàn phần",
+        "ring": "Bắt đầu hình khuyên",
+        "max": "Cực đại",
+        "last": "Kết thúc"
+      },
+      "fact": {
+        "time": "Giờ quốc tế",
+        "vnTime": "Giờ Việt Nam",
+        "covered": "Mặt Trời bị che",
+        "sunAlt": "Độ cao Mặt Trời",
+        "total": "Toàn phần kéo dài",
+        "ring": "Hình khuyên kéo dài",
+        "inUmbra": "Chìm trong vùng tối",
+        "moonAlt": "Độ cao trăng, {place}"
+      },
+      "duration": "{m} phút {s} giây",
+      "solarPhase": {
+        "none": "Mặt Trăng chưa chạm Mặt Trời",
+        "partial": "Một phần: Mặt Trời bị khuyết",
+        "annular": "Hình khuyên: còn lại một vòng lửa",
+        "total": "Toàn phần: thấy nhật hoa",
+        "night": "Mặt Trời ở dưới chân trời"
+      },
+      "lunarPhase": {
+        "none": "Trăng tròn bình thường",
+        "penumbral": "Vào vùng nửa tối: chỉ hơi xám đi",
+        "partial": "Một phần: bóng Trái Đất cắn dần",
+        "total": "Toàn phần: trăng đỏ"
+      },
+      "unseen": "Kỳ này không thấy được từ {place}. Hãy bấm “Nơi rõ nhất”.",
+      "moonBelow": "Lúc này Mặt Trăng ở dưới chân trời tại {place} nên không thấy được.",
+      "year": {
+        "title": "Vì sao không phải tháng nào cũng có?",
+        "text": "Đường đi của Mặt Trăng nghiêng khoảng 5° so với mặt phẳng quỹ đạo Trái Đất, nên phần lớn các tháng nó đi qua phía trên hoặc phía dưới. Chỉ khi trăng non hoặc trăng tròn rơi vào dải giữa, khoảng hai đợt mỗi năm, ba thiên thể mới thẳng hàng.",
+        "label": "Độ lệch của Mặt Trăng ở mỗi lần trăng non và trăng tròn trong năm {year}",
+        "prev": "Năm trước",
+        "next": "Năm sau",
+        "newMoon": "Trăng non (có thể thành nhật thực)",
+        "fullMoon": "Trăng tròn (có thể thành nguyệt thực)",
+        "pick": "Các kỳ trong năm {year}",
+        "item": "{kind} {typeLower}"
+      },
+      "safety": "Đừng bao giờ nhìn thẳng vào Mặt Trời khi không có kính lọc chuyên dụng (chuẩn ISO 12312-2), kể cả khi nó đã bị che gần hết: mắt có thể hỏng vĩnh viễn mà không thấy đau. Kính râm và phim chụp X-quang không đủ an toàn. Chỉ trong vài phút toàn phần mới được nhìn bằng mắt trần. Nguyệt thực thì nhìn thoải mái.",
+      "factsTitle": "Ít ai để ý",
+      "facts": {
+        "vietnam": {
+          "title": "Phan Thiết, 24/10/1995",
+          "text": "Giữa trưa hôm đó, bóng Mặt Trăng quét qua Phan Thiết và trời tối sầm trong gần hai phút. Theo tính toán của trang này, lần tới Việt Nam có nhật thực toàn phần là ngày 11/4/2070."
+        },
+        "coincidence": {
+          "title": "Một sự trùng hợp",
+          "text": "Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng, và cũng ở xa hơn khoảng 400 lần. Vì vậy trên trời hai đĩa trông gần bằng nhau, đủ để che khít mà vẫn lộ nhật hoa."
+        },
+        "red": {
+          "title": "Màu đỏ của mọi hoàng hôn",
+          "text": "Khi trăng ở trong bóng Trái Đất, thứ ánh sáng duy nhất tới được nó là ánh sáng đã lọt qua khí quyển quanh rìa Trái Đất: ánh đỏ của tất cả bình minh và hoàng hôn trên hành tinh cùng lúc."
+        },
+        "leaving": {
+          "title": "Sẽ có lần cuối cùng",
+          "text": "Mặt Trăng rời xa chúng ta khoảng 3,8 cm mỗi năm. Sau chừng vài trăm triệu năm nữa nó sẽ trông quá nhỏ để che kín Mặt Trời, và chỉ còn nhật thực hình khuyên."
+        }
+      },
+      "honestTitle": "Chỗ nào thật, chỗ nào vẽ cho dễ nhìn",
+      "honest": {
+        "time": "Giờ, vị trí bóng và độ che được tính từ vị trí Mặt Trời, Mặt Trăng (thuật toán của Meeus), lệch bảng của NASA dưới khoảng một phút. Đừng dùng để lên kế hoạch đi quan sát. Địa hình và khúc xạ không được tính.",
+        "look": "Bóng trên Trái Đất có hình dạng và kích thước thật; nón bóng vẽ lại theo khoảng cách đang hiện. Nhật hoa, tai lửa, mây và đèn đêm là minh hoạ: nhật hoa thật mỗi kỳ một khác.",
+        "moon": "Độ đỏ của trăng thay đổi theo bụi trong khí quyển nên màu ở đây chỉ là điển hình. Hướng của Mặt Trăng trong khung không xoay theo nơi đứng xem."
+      },
+      "diamond": "Nhẫn kim cương: vẫn phải đeo kính lọc",
+      "label": "Mô hình 3D nhật thực, nguyệt thực. Phím mũi tên để xoay, dấu cộng và trừ để phóng to, thu nhỏ, phím Escape để về góc nhìn đầu.",
+      "loading": "Đang dựng mô hình…",
+      "zoomIn": "Phóng to",
+      "zoomOut": "Thu nhỏ",
+      "fullscreen": "Toàn màn hình",
+      "viewLabel": "Góc nhìn",
+      "view": {
+        "system": "Trái Đất – Mặt Trăng",
+        "month": "Cả quỹ đạo",
+        "all": "Cả Mặt Trời",
+        "earth": "Trái Đất",
+        "moon": "Mặt Trăng",
+        "sun": "Mặt Trời"
+      },
+      "body": {
+        "sun": "Mặt Trời",
+        "earth": "Trái Đất",
+        "moon": "Mặt Trăng",
+        "shadow": "Tâm bóng"
+      },
+      "conesToggle": "Nón bóng",
+      "orbitToggle": "Quỹ đạo",
+      "trueScale": "Tỉ lệ thật",
+      "standAt": "Đứng xem ở:",
+      "trip": "Chạy tới kỳ sau",
+      "tripStop": "Dừng",
+      "tripNote": "Mỗi vòng, Mặt Trăng thường đi trên hoặc dưới đường thẳng nối Mặt Trời với Trái Đất nên bóng trượt ra ngoài.",
+      "noteNice": "Đang ở chế độ dễ nhìn: Mặt Trăng và Mặt Trời được kéo lại gần, Mặt Trời được thu nhỏ, độ nghiêng quỹ đạo trông lớn hơn thật. Vết bóng trên Trái Đất vẫn đúng vị trí và kích thước.",
+      "noteTrue": "Đang ở tỉ lệ thật: Mặt Trăng cách 30 lần đường kính Trái Đất, Mặt Trời cách gần 12.000 lần. Bóng mảnh như sợi chỉ, nên trượt là chuyện thường.",
+      "help": "Bấm vào một thiên thể để bay tới; lại gần Trái Đất rồi bấm lên mặt đất để chọn nơi đứng xem nhật thực.",
+      "cones": {
+        "title": "Đọc các nón bóng",
+        "penumbra": "Nón xanh là bóng nửa tối: ở trong đó chỉ thấy một phần Mặt Trời bị che.",
+        "umbra": "Nón cam là bóng tối: nơi nó chạm mặt đất có nhật thực toàn phần.",
+        "annular": "Khi Mặt Trăng ở xa, bóng tối nhọn lại trước khi tới mặt đất. Phần nón vàng nối tiếp là nơi thấy nhật thực hình khuyên; hãy chọn kỳ 6/2/2027 để xem.",
+        "lunar": "Trái Đất cũng có bóng, rộng gấp hơn hai lần Mặt Trăng. Vì vậy nguyệt thực kéo dài hàng giờ và cả nửa Trái Đất đang là ban đêm đều thấy."
+      }
     }
   }
 }

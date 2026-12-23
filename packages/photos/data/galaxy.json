@@ -1,0 +1,22 @@
+[
+  {"id": "sgrA", "file": "Sag A*.jpg", "author": "EHT Collaboration", "license": "CC BY 4.0"},
+  {"id": "orion", "file": "Orion Nebula - Hubble 2006 mosaic.jpg", "author": "NASA, ESA, M. Robberto (STScI/ESA), Hubble Orion Treasury Project Team", "license": "Public domain"},
+  {"id": "carina", "file": "Carina Nebula by ESO.jpg", "author": "ESO", "license": "CC BY 4.0"},
+  {"id": "eagle", "file": "Eagle Nebula from ESO.jpg", "author": "ESO", "license": "CC BY 4.0"},
+  {"id": "lagoon", "file": "VST images the Lagoon Nebula.jpg", "author": "ESO/VPHAS+ team", "license": "CC BY 4.0"},
+  {"id": "crab", "file": "Crab Nebula.jpg", "author": "NASA, ESA, J. Hester, A. Loll (Arizona State University)", "license": "Public domain"},
+  {"id": "helix", "file": "NGC7293 (2004).jpg", "author": "NASA, ESA, C.R. O'Dell (Vanderbilt University), M. Meixner, P. McCullough (STScI)", "license": "Public domain"},
+  {"id": "ring", "file": "M57 The Ring Nebula.JPG", "author": "The Hubble Heritage Team (AURA/STScI/NASA)", "license": "Public domain"},
+  {"id": "casA", "file": "Cassiopeia A Spitzer Crop.jpg", "author": "NASA/JPL-Caltech, O. Krause (Steward Observatory)", "license": "Public domain"},
+  {"id": "pleiades", "file": "Pleiades large.jpg", "author": "NASA, ESA, AURA/Caltech, Palomar Observatory", "license": "Public domain"},
+  {"id": "doubleCluster", "file": "Double cluster.jpg", "author": "Taavi Niittee", "license": "CC0"},
+  {"id": "omegaCen", "file": "Omega Centauri by ESO.jpg", "author": "ESO", "license": "CC BY 4.0"},
+  {"id": "m13", "file": "Heart of M13 Hercules Globular Cluster.jpg", "author": "ESA/Hubble, NASA", "license": "Public domain"},
+  {"id": "lmc", "file": "The Large Magellanic Cloud revealed by VISTA.jpg", "author": "ESO/VMC Survey", "license": "CC BY 4.0"},
+  {"id": "smc", "file": "Small Magellanic Cloud (Digitized Sky Survey 2).jpg", "author": "ESA/Hubble, Digitized Sky Survey 2", "license": "CC BY 4.0"},
+  {"id": "andromeda", "file": "Andromeda Galaxy (with h-alpha).jpg", "author": "Adam Evans", "license": "CC BY 2.0"},
+  {"id": "cygX1", "file": "Cygnus X-1.png", "author": "ESA, Hubble", "license": "Public domain", "note": {"vi": "Hình minh hoạ, không phải ảnh chụp.", "en": "Artist's illustration, not a photo."}},
+  {"id": "betelgeuse", "file": "Betelgeuse captured by ALMA.jpg", "author": "ALMA (ESO/NAOJ/NRAO), E. O’Gorman, P. Kervella", "license": "CC BY 4.0"},
+  {"id": "alphaCen", "file": "Best image of Alpha Centauri A and B.jpg", "author": "ESA/Hubble, NASA", "license": "CC BY 4.0"},
+  {"id": "sirius", "file": "Sirius A and B Hubble photo.jpg", "author": "NASA, ESA, H. Bond (STScI), M. Barstow (University of Leicester)", "license": "Public domain"}
+]

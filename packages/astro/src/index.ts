@@ -1,4 +1,6 @@
 export * from './chance';
+export * from './eclipse';
+export * from './galaxy';
 export * from './gravity';
 export * from './moon';
 export * from './planets';
@@ -6,6 +8,7 @@ export * from './precession';
 export * from './seasons';
 export * from './signs';
 export * from './sky';
+export * from './solar-system';
 export * from './sun';
 export * from './time';
 export * from './zodiac';
